@@ -1,0 +1,26 @@
+# Gravity v15.1626 — Bicone common/differential tidal channels and imbalance obstruction
+
+2026-11-28 Eastern. Parent v15.1625 6e2516bab1d542e0c09e74865d9d5ce744fe446d; no newer Audit observed at start. Source 3b347cd0825860b97f2b4eed5425c8e6e0e8f978. Gates 1588–1592. Independent Audit pending. Additive only.
+
+## Geometry and conditional physical tensor map
+Recovered v14.863 seat-to-bicone relative Larmor angle (explicit orientation lock and exchange postulates), v15.1118 spin-2 two-component tilt, v15.1128/1151 tidal torque/polarimetry and v15.1124 causal vs Larmor cone distinction. Fixed-T mirror directions n±=(±x,sqrt(1-x²)), x=delta/u, 0<=x<=1, relative angle 2 asin x. This is a fixed-circle path, not a trajectory along a fixed-factor parabola. Conditional radial harmonic completion of v15.1625 yields STF orientation tensor T±=2 n± n±^T-I=(2x²-1)T1±2x sqrt(1-x²)T2. Exact sum/difference: (T++T-)/2=(2x²-1)T1, (T+-T-)/2=2x sqrt(1-x²)T2; commutator [T+,T-]=8x sqrt(1-x²)(2x²-1)J, J=[[0,-1],[1,0]]. SymPy assertions passed. This is standard spin-2 projection of mirror directions, not derived physical coupling to gravity. Equal simultaneous contributions cancel cross channel and leave diagonal evolution and zero optical polar rotation even if magnitude changes or sign reverses. Noncommuting directions necessary, not sufficient. A time-ordered alternation is a separate possible model not tested here.
+
+## Relative imbalance and exact parity
+Postulate convex linear branch weights (1-zeta)/2,(1+zeta)/2, -1<=zeta<=1. Complex control E_zeta=2x²-1-2i zeta x sqrt(1-x²). Unit cap follows from |E|²=(2x²-1)²+4 zeta² x²(1-x²)<=1. For full prescribed x scan 0->1, endpoints -1,+1 independent of zeta. For nonzero zeta the locus is half an ellipse in complex tidal space, physical endpoint axes perpendicular; at zeta=0 it crosses zero and orientation undefined there. Endpoints alone do not imply rotation. Conjugation E_-zeta=conj E_zeta gives D_-zeta=T1 D_zeta T1, hence exact opposite optical rotation on continuous principal branch near eta=0, same determinant/deficit. No handedness selector. At leading order, E=f+i zeta g, real f,g, K real antisymmetric H real symmetric imply P=zeta P1, H=H0+zeta² H2. No mixed H term. 
+
+## Executed nonlinear checks
+Local /mnt/data/cone1588.py, OPENBLAS_NUM_THREADS=1, solve_ivp rtol2e-12 atol2e-14, normalized regular apex duration 1. Fixed control E=1; equal mirror x=t; single minus branch x=t ('linear') or x=sin(pi t/2) ('angle', uniform physical orientation angle). Both scan clocks prescribed, not derived from bicone. eta=.025,.1, corresponding to factor-four curvature at matched duration (conditional common scale v15.1625). Results (mode, normalized psi/eta² at eta=.1, normalized deficit/eta² at eta=.1, raw psi ratio .1/.025, raw deficit ratio):
+fixed,0,.005555665791023844,undefined,16.000297636905742
+equal,0,.0014285793029977787,undefined,16.00008268403557
+linear,.0054400750031729185,.0050050194123074645,15.999285820359164,16.000255371612244
+angle,.0061092260789479295,.004676262548275466,15.999510894486987,16.000228811550134.
+At eta=.1, zeta=.5 linear P=.002720121851427045 H=.002322679963617791; angle P=.0030547085352146054 H=.0017270127394386492; opposite signs of zeta reverse P exactly to displayed precision, H identical. zeta=0 P=0 for both, H=.001428579302997779/.0007439450696034022. Finite nonlinear replay numerical, not interval certified; eta ratio 4 imposed via common scale, not independently measured coupling.
+
+## Restricted clock-budget comparison
+Weak-order numerical integration of exact Volterra moments (same tolerance, no interval bounds). For fixed scan and constant zeta allow common amplitude scale a<=1; objective a² zeta P1 and deficit a²(H0+zeta²H2). For positive P1, maximize over 0<=zeta<=1 by considering endpoints, budget junction sqrt((b-H0)/H2) if real and within range, and scaled-region stationary sqrt(H0/H2) if in that region; evaluating extra clipped candidates harmless. At b=.003:
+linear P1=.005440334027908036 H0=.0014285714285712744 H2=.003576362776544459 best zeta=.6628672149260166 a²=1 P=.0036062190653466377, 27.6267% below prior approximate unrestricted candidate .004982805057208081.
+angle P1=.00610942528876913 H0=.0007439452791796643 H2=.003932245938205779 best zeta=.7574508868176746 a²=1 P=.004627589602924505, 7.1288% below prior approximate unrestricted candidate.
+Best in these two restricted constant-weight scan families (up to numerical moment accuracy), not independent selection of zeta from Cone; the budget is imposed. At b=.003 neither family reaches previous unrestricted candidate. No strict nonlinear budget claim for these leading-order results; sampled .1 replay may differ. Committed source matches executed script text (except possible trailing newline), separate clean-checkout replay pending.
+
+## Next
+Test equal-weight but time-ordered interactions with controlled dwell schedules as a distinct hypothesis, and recover physical Larmor phase/readout rules to determine whether any independently fixed weighting or ordering survives. Need physical affine clock and scale, source/curvature dynamics, and independent orientation selector; no G-free law, Casimir or quarter-grid weld. Existing certified objects untouched.
