@@ -1,0 +1,114 @@
+{
+  "S1a_helmert_orthonormal": {
+    "pass": true,
+    "detail": "",
+    "residual": ""
+  },
+  "S1b_hessian_pullback_matrix": {
+    "pass": true,
+    "detail": "Mnew=[[3, 0, 0, 0], [0, -1, 0, 0], [0, 0, -1, 0], [0, 0, 0, -1]]",
+    "residual": ""
+  },
+  "S1c_inertia_1_plus_3": {
+    "pass": true,
+    "detail": "eigenvals(J-I)={'3': 1, '-1': 3}",
+    "residual": ""
+  },
+  "S2_tau_form_coefficients": {
+    "pass": true,
+    "detail": "P*(3/4)dr^2 = dtau^2 coeff 3/(4P); tau=sqrt(3)sqrt(P) => P = tau^2/3, spatial coeff tau^2/3 (v14.955 a=tau/sqrt3)",
+    "residual": "residual=0"
+  },
+  "S2b_ricci_scalar": {
+    "value": "-6/tau**2",
+    "v14.955_claim": "-6/tau^2 (their sign convention)"
+  },
+  "A1_pythagoras_identity": {
+    "pass": true,
+    "detail": "AM^2 - GM^2 = offset^2 identically for every split",
+    "residual": "residual=0"
+  },
+  "A2_tilt_law_fixed_product": {
+    "pass": true,
+    "detail": "under T_delta: AM^2 - GM^2 = rho^2 sinh^2(psi+delta)",
+    "residual": "residual=0"
+  },
+  "A3_consecutive_split_quarter": {
+    "pass": true,
+    "detail": "at the consecutive split (delta=0): AM^2 - GM^2 = 1/4 identically in j",
+    "residual": "residual=0"
+  },
+  "A4_counterexample": {
+    "j=1,delta=ln2": "49/16",
+    "equals_1/4": false
+  },
+  "A4_quarter_not_tilt_invariant": {
+    "pass": true,
+    "detail": "tilted value is exactly 49/16, so the constant 1/4 is NOT invariant under T_delta",
+    "residual": "residual=0"
+  },
+  "A5_diameter_slide_identity": {
+    "pass": true,
+    "detail": "under diameter slide: AM^2 - GM^2 = (offset+delta)^2, AM fixed, offset IS the tilt coordinate",
+    "residual": "residual=0"
+  },
+  "B1_gamma_cosh_law": {
+    "pass": true,
+    "detail": "gamma(delta) = cosh(psi + delta): tilt is rapidity addition, exactly",
+    "residual": "residual=0"
+  },
+  "B2_rapidity_addition": {
+    "pass": true,
+    "detail": "cosh(psi+delta) = cosh psi cosh delta + sinh psi sinh delta",
+    "residual": "residual=0"
+  },
+  "B3_GM_invariant_AM_law": {
+    "pass": true,
+    "detail": "GM^2 = rho^2 fixed under T_delta; AM^2 = rho^2 cosh^2(psi+delta)",
+    "residual": "residual=0"
+  },
+  "B4_K4_pairtilt_affine_cosh": {
+    "pass": true,
+    "detail": "K4 gamma_4 under an embedded pair tilt: affine in cosh(s+delta), intercept (c+d)/(4 rho_4)",
+    "residual": "residual=0"
+  },
+  "B5_general_tilt_series": {
+    "gamma4(delta)": "-sqrt(6)*t**3/144 + t**2/8 + 1",
+    "cubic_coeff": "-sqrt(6)/144"
+  },
+  "B5_no_general_cosh_law": {
+    "pass": true,
+    "detail": "gamma_4(delta) != gamma_4(-delta) along a generic shape tilt: no cosh law off the pair sector",
+    "residual": "residual=0"
+  },
+  "C1_r_invariant_under_tilt": {
+    "pass": true,
+    "detail": "Delta r = sum delta_i = 0 under the product-preserving constraint",
+    "residual": "residual=0"
+  },
+  "C2_shape_translations_killing": {
+    "pass": true,
+    "detail": "g components are z-independent => shape translations are Killing (v14.955)",
+    "residual": ""
+  },
+  "C3_pair_fixed_product_line": {
+    "pass": true,
+    "detail": "2 du dv at fixed product = -2n ds^2 (pair slice; x cd factor gives -2 P4 ds^2, v14.952)",
+    "residual": "residual=0"
+  },
+  "D1_section_flat_and_tilt_invariant": {
+    "pass": true,
+    "detail": "tau=const section metric has constant z-coefficients: flat, and unchanged by z-translations (tilts)",
+    "residual": ""
+  },
+  "numeric_50digit": {
+    "gamma_law": "2.1382e-50",
+    "AM2mGM2_law": "3.2235e-47",
+    "quarter": "5.681e-46"
+  },
+  "N1_numeric_confirmation": {
+    "pass": true,
+    "detail": "pair laws hold to <1e-40 at 50-digit precision",
+    "residual": ""
+  }
+}
