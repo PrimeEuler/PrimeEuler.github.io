@@ -1,0 +1,10 @@
+Direct pointwise test: on the claimed circle for launch angle theta,
+E must be tangent to the circle, i.e. E . (P - C) = 0 with C=(0,cot theta).
+theta=  20  centre=(0,+2.7475) R=2.9238  max |cos(E,radius)| over 25 pts = 9.501e-13
+theta=  30  centre=(0,+1.7321) R=2.0000  max |cos(E,radius)| over 25 pts = 6.020e-13
+theta=  45  centre=(0,+1.0000) R=1.4142  max |cos(E,radius)| over 25 pts = 2.260e-13
+theta=  60  centre=(0,+0.5774) R=1.1547  max |cos(E,radius)| over 25 pts = 7.782e-14
+theta=  90  centre=(0,+0.0000) R=1.0000  max |cos(E,radius)| over 25 pts = 5.680e-15
+theta= 120  centre=(0,-0.5774) R=1.1547  max |cos(E,radius)| over 25 pts = 1.321e-14
+theta= 150  centre=(0,-1.7321) R=2.0000  max |cos(E,radius)| over 25 pts = 1.354e-12
+WORST over all lines: 1.354e-12   (0 = E exactly tangent to the claimed circles)
