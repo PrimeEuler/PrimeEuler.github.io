@@ -1,0 +1,35 @@
+A1  dist^2 - (r1+r2)^2 - (det^2-1)/(q^2 q'^2)  simplifies to: 0
+    => Ford circles tangent iff |det| = 1 (Farey neighbours). [classical]
+A2  tangency point:  x_t = (p*q + pp*qp)/(q**2 + qp**2) ,  y_t = 1/(q**2 + qp**2)
+A3  integer pair: x_t = j + 1/2 (= AM: True),  y_t = 1/2
+A4  mediant (2j+1)/2 value = j + 1/2 (= AM: True); Ford radius at q=2: 1/8
+A5  Descartes gap curvature k3 = 8 -> radius 1/8
+A6  centre distance integer->mediant circle: 5/8 (5/8: True)
+B1  r_left  = (GM-j)^2/2   = (sqrt(j)*sqrt(j + 1) - j)**2/2 ;  j*(AM-GM) residual: 0
+B2  r_right = ((j+1)-GM)^2/2 = (-sqrt(j)*sqrt(j + 1) + j + 1)**2/2 ;  (j+1)*(AM-GM) residual: 0
+B3  r_right / r_left = (-sqrt(j)*sqrt(j + 1) + j + 1)**2/(sqrt(j)*sqrt(j + 1) - j)**2  (=(j+1)/j: True); equal iff AM = GM, never (AM^2-GM^2 = 1/4)
+    => no single axis-tangent circle at GM touches both neighbours. FALSE as posed.
+B4  at x0 = AM: r = (1/2)^2/2 = 1/8 from both sides (mediant circle recovered).
+C1  gamma_j^2 - (1 + 1/(4 j (j+1))) simplifies to: 0
+    => gamma_j strictly decreasing in j, gamma_j -> 1.
+C2  integer-pair Ford invariants (independent of j by translation z -> z + j):
+    radii 1/2, 1/2, 1/8 ; centre distances 1, 5/8, 5/8 ; tangency heights 1/2, 1/5, 1/5 ;
+    hyperbolic centre distance of the pair: cosh d = 1 + 1/(2*(1/2)*(1/2)) = 3, d = arcosh 3.
+    j= 1  gamma_j = 1.06066017178
+    j= 2  gamma_j = 1.02062072616
+    j= 3  gamma_j = 1.01036297108
+    j=10  gamma_j = 1.00113571871
+    => no invariant of the translated configuration can equal gamma_j. OBSTRUCTION.
+D1  reciprocal pair tangency: x_t = (2*j + 1)/(j**2 + (j + 1)**2) , y_t = 1/(j**2 + (j + 1)**2)
+D2  x_t / y_t = 2*j + 1  (= 2j+1 = 2*AM)
+D3  mediant(1/j, 1/(j+1)) = 2/(2j+1) = 1/AM ;  axis separation 1/j - 1/(j+1) = 1/(j(j+1)),
+    so gamma_j^2 = 1 + (axis separation)/4 exactly -- the 1/4 is our offset constant,
+    the Ford side contributes only the reciprocal placement. Weak contact, not an invariant.
+D4  scan j=1..50, 12 natural Ford quantities vs gamma_j:
+    quantities holding as identities in j: []
+    (none expected; gamma_j is not among the natural Ford quantities of either pair)
+E1  psi_j = (1/2) ln((j+1)/j); horocycle Im z = c to Im z = ((j+1)/j) c has
+    hyperbolic distance ln((j+1)/j) = 2 psi_j. Exact, but generic log-ratio
+    bookkeeping -- framing [I], not a Ford theorem.
+
+ALL SYMBOLIC ASSERTIONS PASSED
