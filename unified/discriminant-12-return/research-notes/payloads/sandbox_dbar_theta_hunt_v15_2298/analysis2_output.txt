@@ -1,0 +1,20 @@
+
+=== a=1.0,lam=-0.5 (lambda1_fem -4.144e-04) ===
+  GATE theta=0.70: rectangle 25; real 13 pos + 12 neg = 25; MATCH=True
+  GATE theta=3.14: rectangle 24; real 12 pos + 12 neg = 24; MATCH=True
+  r-statistic over theta grid: min 0.6811 max 0.8209 mean 0.7483
+  detrended unfolded var:     min 0.0275 max 0.0917 mean 0.0552
+
+=== a=2.0,lam=0.0 (lambda1_fem -5.258e-02) ===
+  GATE theta=0.70: rectangle 49; real 25 pos + 24 neg = 49; MATCH=True
+  GATE theta=3.14: rectangle 50; real 25 pos + 25 neg = 50; MATCH=True
+  r-statistic over theta grid: min 0.5738 max 0.7482 mean 0.6644
+  detrended unfolded var:     min 0.0731 max 0.2029 mean 0.1312
+
+=== a=2.0,lam=-0.5 (lambda1_fem -5.258e-02) ===
+  GATE theta=0.70: rectangle 51; real 26 pos + 25 neg = 51; MATCH=True
+  GATE theta=3.14: rectangle 50; real 25 pos + 25 neg = 50; MATCH=True
+  r-statistic over theta grid: min 0.6715 max 0.7914 mean 0.7297
+  detrended unfolded var:     min 0.0471 max 0.0964 mean 0.0710
+
+wrote analysis_summary_part2.json
