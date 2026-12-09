@@ -1,0 +1,22 @@
+gamma r-statistic (first 12 gaps): 0.6124
+gamma detrended var: 0.0922
+
+=== a=0.5,lam=0.0 (lambda1_fem -1.071e-05) ===
+  GATE theta=0.70: rectangle 11; real zeros in [-40,40]: 6 positive + 5 negative = 11; F(0)=2.04e+04; MATCH=True
+  GATE theta=3.14: rectangle 10; real zeros in [-40,40]: 5 positive + 5 negative = 10; F(0)=5.96e+04; MATCH=True
+  r-statistic over theta grid: min 0.7544 max 0.8117 mean 0.7803
+  detrended unfolded var:     min 0.0244 max 0.0878 mean 0.0474
+  theta=pi zeros (full precision): [14.1395, 21.1502, 25.5129, 31.7271, 38.0008, 43.0395, 49.6281, 55.9511]
+  gammas:                          [14.134725141734695, 21.022039638771556, 25.01085758014569, 30.424876125859512, 32.93506158773919, 37.586178158825675, 40.9187190121475, 43.327073280915]
+
+=== a=1.0,lam=0.0 (lambda1_fem -4.144e-04) ===
+  GATE theta=0.70: rectangle 23; real zeros in [-40,40]: 12 positive + 11 negative = 23; F(0)=7.08e+05; MATCH=True
+  GATE theta=3.14: rectangle 22; real zeros in [-40,40]: 11 positive + 11 negative = 22; F(0)=2.06e+06; MATCH=True
+  r-statistic over theta grid: min 0.6371 max 0.6602 mean 0.6479
+  detrended unfolded var:     min 0.1071 max 0.1210 mean 0.1120
+  theta=pi zeros (full precision): [3.3199, 6.6533, 10.0321, 14.1348, 16.3024, 21.0225, 22.8832, 25.0103]
+  gammas:                          [14.134725141734695, 21.022039638771556, 25.01085758014569, 30.424876125859512, 32.93506158773919, 37.586178158825675, 40.9187190121475, 43.327073280915]
+
+=== a=1.0,lam=-0.5 (lambda1_fem -4.144e-04) ===
+  GATE theta=0.70: rectangle 25; real zeros in [-40,40]: 13 positive + 12 negative = 25; F(0)=1.55e+00; MATCH=True
+  GATE theta=3.14: rectangle 24; real zeros in [-40,40]: 12 positive + 12 negative = 24; F(0)=4.53e+00; MATCH=True
