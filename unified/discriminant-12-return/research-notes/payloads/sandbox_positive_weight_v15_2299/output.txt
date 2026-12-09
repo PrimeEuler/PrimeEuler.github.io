@@ -1,0 +1,40 @@
+arc 1543: x=1.000000000000000  |B^4| nnz=2793323
+arc 1542: x=0.999466059562504  |B^4| nnz=2793323
+arc 1544: x=1.000533940437496  |B^4| nnz=2793323
+
+anchor one-update weight sha256 = d797b9a6667cf39637cec8d8943a48d31f07aa156a24abfa18d465c6f028f127
+  (v15.800 ledgered: b104024d01727dff5acf95909653d161266ea67230a4a7ac3e9fbd351244ef47)
+  weight condition = 19.210785 (ledgered 19.210785)
+
+arc 1543: rho(|B^4|) in [81.6235, 81.6235]  (target 282.5761)
+  CW bracket at anchor weight: [49.6896, 96.6316]
+  ||A||_w [flat                  ] =   196.6535   fourth root 3.7448   pass=True
+  ||A||_w [anchor (base method)  ] =    96.6316   fourth root 3.1353   pass=True
+  ||A||_w [own one-update        ] =    96.6316   fourth root 3.1353   pass=True
+  ||A||_w [own two-update        ] =    86.9440   fourth root 3.0536   pass=True
+  ||A||_w [perron (12 updates)   ] =    81.6235   fourth root 3.0058   pass=True
+  anchor x lognormal(sigma=0.05): bound min 102.50 median 106.31 max 112.46; pass 20/20
+  anchor x lognormal(sigma=0.2): bound min 146.67 median 164.08 max 205.65; pass 20/20
+  anchor x lognormal(sigma=0.5): bound min 370.77 median 498.33 max 780.10; pass 0/20
+
+arc 1542: rho(|B^4|) in [81.6414, 81.6414]  (target 282.5761)
+  CW bracket at anchor weight: [48.0772, 115.2971]
+  ||A||_w [flat                  ] =   196.6591   fourth root 3.7448   pass=True
+  ||A||_w [anchor (base method)  ] =   115.2971   fourth root 3.2768   pass=True
+  ||A||_w [own one-update        ] =    96.7555   fourth root 3.1363   pass=True
+  ||A||_w [own two-update        ] =    87.0148   fourth root 3.0542   pass=True
+  ||A||_w [perron (12 updates)   ] =    81.6414   fourth root 3.0059   pass=True
+  anchor x lognormal(sigma=0.05): bound min 108.46 median 117.16 max 135.80; pass 20/20
+  anchor x lognormal(sigma=0.2): bound min 149.35 median 168.11 max 217.16; pass 20/20
+  anchor x lognormal(sigma=0.5): bound min 356.63 median 505.84 max 873.76; pass 0/20
+
+arc 1544: rho(|B^4|) in [81.6414, 81.6414]  (target 282.5761)
+  CW bracket at anchor weight: [48.0772, 115.2971]
+  ||A||_w [flat                  ] =   196.6591   fourth root 3.7448   pass=True
+  ||A||_w [anchor (base method)  ] =   115.2971   fourth root 3.2768   pass=True
+  ||A||_w [own one-update        ] =    96.7555   fourth root 3.1363   pass=True
+  ||A||_w [own two-update        ] =    87.0148   fourth root 3.0542   pass=True
+  ||A||_w [perron (12 updates)   ] =    81.6414   fourth root 3.0059   pass=True
+  anchor x lognormal(sigma=0.05): bound min 105.93 median 113.90 max 133.91; pass 20/20
+  anchor x lognormal(sigma=0.2): bound min 147.83 median 165.04 max 196.98; pass 20/20
+  anchor x lognormal(sigma=0.5): bound min 387.79 median 480.58 max 669.25; pass 0/20
