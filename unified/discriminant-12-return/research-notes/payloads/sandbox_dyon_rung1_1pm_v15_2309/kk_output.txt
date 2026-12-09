@@ -1,0 +1,6 @@
+== KK-sector amplitude condition: arithmetic ==
+  [PASS] quarter-lattice points give cross combination in (1/4)Z
+  [PASS] sanity: EM template factor (eg in (1/2)Z) arithmetic consistent
+
+  assertion failures: none
+  rung1_1PM = PARTIAL (see module docstring / RESULTS.md)
