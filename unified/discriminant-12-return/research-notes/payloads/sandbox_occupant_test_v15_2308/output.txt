@@ -1,0 +1,45 @@
+== Part 0: Gate 1101 reproduced (v15.1183) ==
+  [PASS] Y_h^2 = j(j+h) - m^2 identically
+  [PASS] Q_h = h^2/4 identically (state-independent)
+  [PASS] h=1/2 closed refined ladder: Q = 1/16 at every state, L=1..8
+
+== Part 1: the pair's own Casimir deficit level ==
+  [PASS] deficit D(j,k) = s^2 = k^2/4, independent of j
+  [PASS] minimal nonzero deficit = 1/4 (the EM level 1/4, h=1 sheet)
+  [PASS] k^2/4 = 1/16 has NO integer solution (k^2 = 1/4)
+
+== Part 2: pair product vs sheet levels ==
+  P(k) = (k/4)^2: {0: '0', 1: '1/16', 2: '1/4', 3: '9/16', 4: '1', 5: '25/16', 6: '9/4'}
+  [PASS] P(k) = 1/16 only at k = +/-1
+  [PASS] P is not constant in k (takes every quarter-square value)
+  A sheet level is ONE constant for all states of a ladder;
+  P varies with the charge label k and is not a function on
+  the ladder state space (j, m) at all -> wrong kind of object.
+
+== Part 3: seat offset under the v15.2112 treatment ==
+  [PASS] budget offset is s^2 = (2 eps l)^2; (eps l)^2 appears only as the charge product, in no quadratic level
+  seat +: X=1/4, Y_G^2=143/16 (on the cone by construction; offset is in X, not in Q)
+  seat -: X=-1/4, Y_G^2=143/16 (on the cone by construction; offset is in X, not in Q)
+  [PASS] seat offset displaces X (a position), it does not set a level Q
+
+== Part 4: does the pair carry any h = 1/2 Gate-1101 ladder? ==
+  [PASS] pair's SU(2) transitions give Q = 1/4 at every state (h=1 sheet)
+  at (j,m)=(2,1): pair weight A_+^2 = 4, formal h=1/2 weight = 7/2 -- different objects
+  [PASS] formal h=1/2 weights != pair's transition weights
+  The pair's 1/4-steps live in its CHARGE lattice (eps l in (1/4)Z,
+  the Misner/fiber quantisation) -- a set of allowed charge values,
+  not a transition step of any ladder the pair carries.
+
+== Verdict ==
+  EMPTY SLOT: neither candidate occupies the 1/16 sheet.
+  (i) pair product: the number 1/16 at k=+/-1, but a charge
+      product -- k-dependent, not a state-space quadratic level.
+  (ii) seat offset: enters linearly as an X-displacement (seat
+      positions) and quadratically only as s^2 = (2 eps l)^2 in
+      (1/4) Z -- the EM (h=1) level; 1/16 is unreachable.
+  The dyon occupies the slots its own note claims: the
+  diameter-secant offset slot (Lambda law) at the h=1 deficit
+  level. The 1/16 coincidence is the dyadic depth-2 mechanism
+  ((1/2)^{2*2}, note sec.4) appearing in two different slots.
+
+  assertion failures: none
