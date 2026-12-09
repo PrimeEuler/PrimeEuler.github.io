@@ -1,0 +1,52 @@
+
+=== case a=0.5 N=1200 lam=0.0 ===
+lambda1_fem = -1.070508e-05
+zeros in (0,60.0]: 8..10; mean spacing 6.0781 (pi/a = 6.2832); unfolded var: min 0.0217 max 0.1893 mean 0.0803
+max-var theta = 0.262 rad, var = 0.1893
+theta=pi zeros head: [14.14, 21.15, 25.513, 31.727, 38.001, 43.039]
+gammas head:         [14.135, 21.022, 25.011, 30.425, 32.935, 37.586]
+zeta unfolded var (same count): 0.1510 (GUE ~0.178)
+GATE theta=3.14: rectangle count 10, real-axis count (|z|<=40) 10 (positive 5); match=True
+GATE theta=0.70: rectangle count 11, real-axis count (|z|<=40) 12 (positive 6); match=False
+
+=== case a=1.0 N=1200 lam=0.0 ===
+lambda1_fem = -4.144236e-04
+zeros in (0,60.0]: 18..19; mean spacing 3.2835 (pi/a = 3.1416); unfolded var: min 0.0982 max 0.1112 mean 0.1041
+max-var theta = 2.618 rad, var = 0.1112
+theta=pi zeros head: [3.32, 6.653, 10.032, 14.135, 16.302, 21.022]
+gammas head:         [14.135, 21.022, 25.011, 30.425, 32.935, 37.586]
+zeta unfolded var (same count): 0.1491 (GUE ~0.178)
+GATE theta=3.14: rectangle count 22, real-axis count (|z|<=40) 22 (positive 11); match=True
+GATE theta=0.70: rectangle count 23, real-axis count (|z|<=40) 24 (positive 12); match=False
+
+=== case a=1.0 N=1200 lam=-0.5 ===
+lambda1_fem = -4.144236e-04
+zeros in (0,60.0]: 18..19; mean spacing 3.1653 (pi/a = 3.1416); unfolded var: min 0.0283 max 0.0763 mean 0.0502
+max-var theta = 6.021 rad, var = 0.0763
+theta=pi zeros head: [1.598, 4.795, 7.995, 11.207, 14.189, 17.606]
+gammas head:         [14.135, 21.022, 25.011, 30.425, 32.935, 37.586]
+zeta unfolded var (same count): 0.1491 (GUE ~0.178)
+GATE theta=3.14: rectangle count 24, real-axis count (|z|<=40) 24 (positive 12); match=True
+GATE theta=0.70: rectangle count 25, real-axis count (|z|<=40) 26 (positive 13); match=False
+
+=== case a=2.0 N=1200 lam=0.0 ===
+lambda1_fem = -5.257884e-02
+zeros in (0,60.0]: 35..38; mean spacing 1.5937 (pi/a = 1.5708); unfolded var: min 0.0666 max 0.2892 mean 0.1378
+max-var theta = 4.451 rad, var = 0.2892
+theta=pi zeros head: [1.577, 3.154, 4.731, 6.309, 7.887, 9.465]
+gammas head:         [14.135, 21.022, 25.011, 30.425, 32.935, 37.586]
+zeta unfolded var (same count): 0.1491 (GUE ~0.178)
+GATE theta=3.14: rectangle count 50, real-axis count (|z|<=40) 50 (positive 25); match=True
+GATE theta=0.70: rectangle count 49, real-axis count (|z|<=40) 50 (positive 25); match=False
+
+=== case a=2.0 N=1200 lam=-0.5 ===
+lambda1_fem = -5.257884e-02
+zeros in (0,60.0]: 38..39; mean spacing 1.5756 (pi/a = 1.5708); unfolded var: min 0.0424 max 0.0994 mean 0.0705
+max-var theta = 2.094 rad, var = 0.0994
+theta=pi zeros head: [0.791, 2.374, 3.957, 5.541, 7.127, 8.717]
+gammas head:         [14.135, 21.022, 25.011, 30.425, 32.935, 37.586]
+zeta unfolded var (same count): 0.1491 (GUE ~0.178)
+GATE theta=3.14: rectangle count 50, real-axis count (|z|<=40) 50 (positive 25); match=True
+GATE theta=0.70: rectangle count 51, real-axis count (|z|<=40) 52 (positive 26); match=False
+
+wrote sweep_results.json
