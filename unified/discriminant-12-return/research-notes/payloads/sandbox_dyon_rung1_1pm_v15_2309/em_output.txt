@@ -1,0 +1,20 @@
+== Computation 1: open-trajectory string phase ==
+  azimuthal sweep int phi'(t) dt = -pi  (phi: pi -> 0)
+  [PASS] sweep = -pi
+  Phi(string -z) = -pi*e1*g2,  Phi(string +z) = pi*e1*g2
+  placement difference dPhi = -2*pi*e1*g2 = -2 pi e1 g2
+  [PASS] dPhi = -2 pi e1 g2 (pure string artifact, trajectory-independent of b and v)
+
+== Computation 2: closed-loop single-valuedness ==
+  gauge function chi = 2 g phi winds by 4*pi*g = 4 pi g
+  e^{i e chi} single-valued  <=>  e * 4 pi g in 2 pi Z  <=>  e g in (1/2) Z  [Dirac]
+  [PASS] winding = 4 pi g
+
+== Assembly ==
+  Phi_str (winding sector) = -2*pi*(e1*g2 - e2*g1)
+  String independence of the two-dyon eikonal amplitude:
+  Phi_str in 2 pi Z for all windings  <=>  e1 g2 - e2 g1 in (1/2) Z
+  -- the Dirac-Zwanziger condition, i.e. Input 1's EM half-lattice
+     (alpha alpha_m = (1/2)^2 minimal) at AMPLITUDE level [D here].
+
+  assertion failures: none
