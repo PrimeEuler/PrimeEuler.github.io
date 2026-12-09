@@ -1,0 +1,13 @@
+== B (remainder). lambda_1(a) curves, a = 2.2, 2.6, 3.0 (N=1800) ==
+       a          chi         arch          abs         zeta
+  2.2000    -0.000302    -1.220304    -7.937240    -0.118749
+  2.6000    -0.002828    -1.442649   -12.993318    -0.175046
+  3.0000    -0.018674    -1.624345   -20.334806    -0.156000
+  refinement spot-checks (chi):
+    a=1.0 N=2400: lambda_1^chi = 0.023016
+    a=2.2 N=3600: lambda_1^chi = -0.000302
+
+== C. FEM-level additivity: Q_K vs Q_zeta + Q_chi (a=1.0, N=800) ==
+  max|Q_K - (Q_z + Q_chi)| = 1.563e-12   max|Q_K| = 1.688e-02
+  lambda_1^K (sec.7 build) = 0.02730751   lambda_1 (Q_z+Q_chi) = 0.02730751   diff = 7.01e-16
+DONE
