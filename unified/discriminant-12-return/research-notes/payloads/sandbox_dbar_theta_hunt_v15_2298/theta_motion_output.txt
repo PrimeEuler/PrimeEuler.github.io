@@ -1,0 +1,36 @@
+
+=== a=0.5 lam=0.0 (lambda1_fem -1.071e-05) ===
+zeros tracked: 8; displacement across theta: median 8.6866, max 14.0755, first-6 [14.0755  7.351   5.2411  7.2555  8.1544  9.2187]
+distance from gamma_k to nearest W zero, min/max over theta:
+  gamma_1 = 14.1347: min 0.00045  max 0.07298
+  gamma_2 = 21.0220: min 0.01918  max 0.46324
+  gamma_3 = 25.0109: min 0.10528  max 1.21881
+  gamma_4 = 30.4249: min 0.25380  max 1.72778
+  gamma_5 = 32.9351: min 0.78241  max 1.83125
+  gamma_6 = 37.5862: min 0.06254  max 2.81987
+theta=0   zeros head: [14.137  21.0821 25.2754 31.447  37.095  42.1195 48.7101 54.1443]
+theta=pi  zeros head: [14.1395 21.1502 25.5129 31.7271 38.0008 43.0395 49.6281 55.9511]
+
+=== a=1.0 lam=0.0 (lambda1_fem -4.144e-04) ===
+zeros tracked: 18; displacement across theta: median 3.2805, max 5.4154, first-6 [3.6541 3.1272 3.265  3.9297 2.3856 4.4996]
+distance from gamma_k to nearest W zero, min/max over theta:
+  gamma_1 = 14.1347: min 0.00000  max 0.00010
+  gamma_2 = 21.0220: min 0.00025  max 0.00044
+  gamma_3 = 25.0109: min 0.00056  max 0.00079
+  gamma_4 = 30.4249: min 0.00054  max 0.00060
+  gamma_5 = 32.9351: min 0.00020  max 0.00027
+  gamma_6 = 37.5862: min 0.00137  max 0.00148
+theta=0   zeros head: [ 3.7829  6.9291 10.2018 14.1348 16.5203 21.0224 23.2668 25.0102]
+theta=pi  zeros head: [ 3.3199  6.6533 10.0321 14.1348 16.3024 21.0225 22.8832 25.0103]
+
+=== a=1.0 lam=-0.5 (lambda1_fem -4.144e-04) ===
+zeros tracked: 18; displacement across theta: median 3.1695, max 4.4258, first-6 [3.1326 3.146  3.193  3.8294 1.7586 3.9654]
+distance from gamma_k to nearest W zero, min/max over theta:
+  gamma_1 = 14.1347: min 0.01094  max 0.78828
+  gamma_2 = 21.0220: min 0.00253  max 0.83558
+  gamma_3 = 25.0109: min 0.00200  max 0.79167
+  gamma_4 = 30.4249: min 0.00926  max 0.97636
+  gamma_5 = 32.9351: min 0.01317  max 1.03105
+  gamma_6 = 37.5862: min 0.00978  max 1.00854
+theta=0   zeros head: [ 3.233   6.4789  9.771  13.6967 15.5308 19.7141 21.5308 25.1275]
+theta=pi  zeros head: [ 1.5979  4.7947  7.9949 11.2065 14.1888 17.6059 20.9902 24.707 ]
