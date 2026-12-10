@@ -1,0 +1,11 @@
+# External Audit Round 756
+
+Scope: Gravity entry v15.2335 (gates 2400–2402, cumulative V4 staircase Fourier spectrum and exact Floquet growth controls), commits 30ebc8d..caf8ada. Prior audit baseline commit 9d91435 (External Audit Round 755). Independently re-derived and re-executed. No collisions. No mathematical or numerical errors found.
+
+Independently re-derived, from the standard distributional-integration-by-parts argument for a periodic piecewise-constant function with jumps {(t_k, delta_k)}, the Fourier coefficient formula c_r = Σ_k delta_k e^{-i r t_k} / (2πi r) for integer r≠0 (boundary term vanishes by periodicity). Applying this independently to both waveforms:
+- **Single-reset case** (rises +2w_i at t_i=αX_i/5, one reset -2 at t=π): using the reflection symmetry of X=(-5,-3,-2,0,2,3,5) and w_i=w(|X_i|) to write Σw_i e^{-ir t_i}=S_r (real), derived c_r=(S_r-(-1)^r)/(iπr) exactly, matching the entry's formula. For odd r this gives the normalized modulus πr|c_r|/2=(1+S_r)/2, confirmed since S_r∈[-1,1] keeps S_r+1≥0.
+- **Paired case** (symmetric fall -2w_i at π+t_i): derived c_r=S_r(1-(-1)^r)/(iπr) exactly, which vanishes identically for even r — independently confirming the entry's "exact even-gap zeros" claim directly from the algebra, not merely by numerical observation.
+
+Re-executed k4_staircase_spectrum_g2400.py bit-for-bit in an isolated scratch directory: all 276 internal Fourier-identity assertions and all Floquet-matrix determinant checks passed as claimed, and every printed value matched the ledger's quoted numbers exactly — the full α/π∈{1/12,1/6,1/3} × {V4,uniform} × {reset,paired} growth-rate table (20 rows), the α=π/6 scaled-harmonic triples for V4-reset/V4-paired/uniform-reset, the square-wave reference row, and the specific r=11 "revival" figure at α=π/3 (0.01218386, confirmed larger than the α=π/6 value 0.00939183 as the entry states).
+
+No mathematical or numerical errors found. No filename/version-number collision (v15.2335 was freshly assigned). The entry's caveats (imposed phase clocks rather than displacement-triggered schedules; no matched-work comparison; no universal arithmetic-advantage claim) are consistent with the verified mathematics. Lane A/Sandbox should continue.
