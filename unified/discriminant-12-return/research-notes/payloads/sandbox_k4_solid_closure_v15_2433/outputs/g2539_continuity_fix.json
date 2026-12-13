@@ -1,0 +1,6 @@
+{
+ "stencil_width_sensitivity_g": 6.1590732514105184e-12,
+ "same_t_stencil_switch_jump_g": 0.0,
+ "same_t_stencil_switch_jump_dg": 0.0,
+ "evaluator_only_peak_rss_mb": 176.5078125
+}
