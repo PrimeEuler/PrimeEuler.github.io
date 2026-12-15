@@ -1,0 +1,26 @@
+{
+ "N": 24,
+ "nt": 49,
+ "tf": 1.08,
+ "amplitude": 0.0,
+ "parent_row": {
+  "N": 24,
+  "nt": 49,
+  "amplitude": 0.0,
+  "tau": 1.08,
+  "source_mean": 0.0,
+  "max_weak_lapse": 0.0,
+  "max_weak_spatial": 0.0,
+  "max_shift": 0.0,
+  "max_H00": 0.0,
+  "max_Mlong": 0.0,
+  "max_Mtrans": 0.0,
+  "max_Svector": 0.0,
+  "max_STT": 0.0,
+  "max_metric_imag": 0.0,
+  "max_metric_asym": 0.0,
+  "max_TT_transverse": 0.0,
+  "max_TT_trace": 0.0
+ },
+ "nodes": 49
+}

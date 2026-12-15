@@ -1,0 +1,8 @@
+peak speed 0.05 one-arm angle deg 0.3090398018399214 relative angle deg 0.6180796036798428
+peak speed 0.2 one-arm angle deg 5.060379279226083 relative angle deg 10.120758558452167
+peak speed 0.4 one-arm angle deg 21.915195182297236 relative angle deg 43.83039036459447
+peak speed 0.6 one-arm angle deg 57.63872643001204 relative angle deg 115.27745286002408
+peak speed 0.8 one-arm angle deg 139.03915212674033 relative angle deg 278.07830425348067
+FLRW runs 40 flat runs 10 analytic error 4.631850458736153e-12 matched flat difference 1.3510026430907374e-14 Gram error 4.06241706940591e-12 endpoint time component 9.277752177627718e-13
+sample proper clocks FLRW 0.074640425704248 flat 0.07463907871370731
+sha256 63e63539c9a4bbf88d7579488ba3e46e66632f8194e4367da001ddcb8dadb417
