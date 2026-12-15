@@ -1,0 +1,7 @@
+[case] st_offc_N24_a0.0_b0.04_ax0_nt49: rel_angle=0.000000000 deg wall=32.9s
+[case] st_offc_N24_a0.1_b0.04_ax0_nt49: rel_angle=0.000023537 deg wall=51.8s
+[case] st_offc_N24_a0.0_b0.04_ax1_nt49: rel_angle=0.000000000 deg wall=41.4s
+[case] st_offc_N24_a0.1_b0.04_ax1_nt49: rel_angle=0.000000000 deg wall=37.4s
+[case] st_offc_N24_a0.0_b0.04_ax2_nt49: rel_angle=0.000000000 deg wall=29.5s
+[case] st_offc_N24_a0.1_b0.04_ax2_nt49: rel_angle=0.000000000 deg wall=51.3s
+NT49_RERUN_DONE

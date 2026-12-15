@@ -1,0 +1,4 @@
+[stage2] a0.1_nt25: tau_f=0.039973472 gram=5.90e-11 jerk routes agree max=6.671e-06 j_sin2=[-0.001128  0.038825  0.030184] wall=39s
+[stage2] a0.0_nt25: tau_f=0.040000000 gram=7.77e-16 jerk routes agree max=0.000e+00 j_sin2=[0. 0. 0.] wall=32s
+[stage2] a0.1_nt49: tau_f=0.039973472 gram=5.01e-12 jerk routes agree max=6.199e-07 j_sin2=[-0.001128  0.038825  0.030184] wall=53s
+STAGE2_DONE

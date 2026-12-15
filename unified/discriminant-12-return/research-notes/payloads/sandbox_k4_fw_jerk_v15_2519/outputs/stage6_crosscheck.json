@@ -1,0 +1,52 @@
+{
+ "per_axis": {
+  "ax0": {
+   "jerk_int_xi_cross_j": [
+    -1.992904120338455e-12,
+    -6.153191789743553e-07,
+    7.913840529402591e-07
+   ],
+   "jerk_int_a_cross_dxi": [
+    -1.9930007856580135e-12,
+    -6.153166810018976e-07,
+    7.913809921725319e-07
+   ],
+   "parts_agreement_maxabs": 3.0607677272469295e-12,
+   "accel_pair_mean_vs_central_maxabs": 1.7793087210824388e-05,
+   "accel_pair_mean_vs_central_rel": 0.003123601105773347,
+   "accel_asym_maxabs": 12.839271786073951
+  },
+  "ax1": {
+   "jerk_int_xi_cross_j": [
+    6.153073886596632e-07,
+    5.879831670277871e-12,
+    2.301360511926075e-08
+   ],
+   "jerk_int_a_cross_dxi": [
+    6.153048906722758e-07,
+    5.879894926824792e-12,
+    2.3013561188811693e-08
+   ],
+   "parts_agreement_maxabs": 2.4979873874235323e-12,
+   "accel_pair_mean_vs_central_maxabs": 5.179436256525904e-05,
+   "accel_pair_mean_vs_central_rel": 0.009092572090763836,
+   "accel_asym_maxabs": 12.839195146491454
+  },
+  "ax2": {
+   "jerk_int_xi_cross_j": [
+    -7.913839410909446e-07,
+    -2.3022412182102225e-08,
+    1.0689821114475732e-12
+   ],
+   "jerk_int_a_cross_dxi": [
+    -7.913808803342432e-07,
+    -2.302236855593881e-08,
+    1.0690039969235397e-12
+   ],
+   "parts_agreement_maxabs": 3.060756701419055e-12,
+   "accel_pair_mean_vs_central_maxabs": 1.9882616346204472e-05,
+   "accel_pair_mean_vs_central_rel": 0.003490420839779273,
+   "accel_asym_maxabs": 12.839282664736125
+  }
+ }
+}
