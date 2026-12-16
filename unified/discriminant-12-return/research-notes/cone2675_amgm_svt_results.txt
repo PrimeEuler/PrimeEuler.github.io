@@ -1,0 +1,26 @@
+transverse quadratic energy coefficient -(-alpha*e**2 + v**2)/d speed squared alpha midpoint 1/2
+longitudinal quadratic energy coefficient -(-2*alpha*d*e**2 + 2*alpha*e**2 + d*e**2 + d*v**2 - 2*e**2)/d**2 speed squared (2*alpha*d - 2*alpha - d + 2)/d midpoint 1/d
+matched eta = alpha*d/2 midpoint eta = d/4
+frozen family transverse speed squared 2*eta/d
+frozen family longitudinal speed squared -(d**2 - 4*d*eta - 2*d + 4*eta)/d**2
+outer mean arithmetic first slope 1/2 second slope 0
+outer mean geometric first slope 1/2 second slope -1/4
+outer mean harmonic first slope 1/2 second slope -1/2
+arithmetic quadratic,cubic coefficient [2, 4/3]
+geometric quadratic,cubic coefficient [2, 4/3]
+harmonic quadratic,cubic coefficient [2, 4/3]
+frozen cubic mismatch 4*z**3 + 2*z**2 + 1
+midpoint finite longitudinal c^2, x=stretch²: (d**3*x - d**3 - d**2*x + 3*d**2 + d*x**2 + 2*d*x - 3*d + x**2 - 2*x + 1)/(d*(d + x - 1)*(d*x + d + x - 1))
+d=3: (2*x**2 + 11*x - 4)/(3*(x + 2)*(2*x + 1)) roots numerator [-11/4 + 3*sqrt(17)/4]
+midpoint compression instability threshold stretch= 0.5850890694699785
+stretch² 1/100 c_L² -2161/3417 -0.6324261047702663
+stretch² 1/4 c_L² -1/9 -0.1111111111111111
+stretch² 1 c_L² 1/3 0.3333333333333333
+stretch² 4 c_L² 4/9 0.4444444444444444
+stretch² 9 c_L² 257/627 0.4098883572567783
+stretch² 25 c_L² 169/459 0.3681917211328976
+stretch² 100 c_L² 1172/3417 0.34299092771436934
+whole-family match lambda = 2 - 2*alpha gap identity (d-2)*(T-V)=d*(V-S)
+stable-but-negative finite directional AMGM control alpha=0.4,d=3,r=4: -245.27936657840263
+exact rational STF projection, multiplicity and negative controls: d=2..10 PASS
+rotated random tests 100 quadratic form max error 3.3306690738754696e-16 finite-h AMGM gap max error 4.121653318645002e-08
