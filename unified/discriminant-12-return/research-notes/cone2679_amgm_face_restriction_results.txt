@@ -1,0 +1,20 @@
+rational deletion, nesting, frame, block and rank controls 246 PASS
+K4 omitted factor 1 normal (scaled sqrt3) [1, 1, 1] projector [[2/3, -1/3, -1/3], [-1/3, 2/3, -1/3], [-1/3, -1/3, 2/3]]
+K4 omitted factor 2 normal (scaled sqrt3) [1, -1, -1] projector [[2/3, 1/3, 1/3], [1/3, 2/3, -1/3], [1/3, -1/3, 2/3]]
+K4 omitted factor 3 normal (scaled sqrt3) [-1, 1, -1] projector [[2/3, 1/3, -1/3], [1/3, 2/3, 1/3], [-1/3, 1/3, 2/3]]
+K4 omitted factor 4 normal (scaled sqrt3) [-1, -1, 1] projector [[2/3, -1/3, 1/3], [-1/3, 2/3, 1/3], [1/3, 1/3, 2/3]]
+all 24 factor permutations are signed spatial permutations
+tetrahedral-covariant quadratic extension obstruction PASS: correction zero on all four faces, nonzero on Cartesian axis
+K4 squared speeds T,V,S for centered face: 1 1/2 1/3
+K4 uncentered omission: 1 5/8 1/2 equivalent eta 15/16
+K4 two-sided face restriction: 1 0 1/3
+inversion-even shape energy along diag(2,-1,-1), quadratic coeff 4*alpha , eta=3 alpha/2
+reciprocal counterexample AM,G,AM_inverse,H: 31/18 1 41/18 18/41
+K4 retained factors 4 squared-symbol spectrum/multiplicity {1: 5}
+K4 retained factors 3 squared-symbol spectrum/multiplicity {1: 2, 1/2: 2, 1/3: 1}
+K4 retained factors 2 squared-symbol spectrum/multiplicity {0: 2, 1/2: 2, 2/3: 1}
+K4 retained factors 1 squared-symbol spectrum/multiplicity {0: 5}
+6 axis + 12 edge + 8 face-normal oriented directions; nonzero coordinate amplitudes 1,1/sqrt2,1/sqrt3
+positive native-direction spherical moment weights per point {w_a: 1/21, w_b: 4/105, w_c: 9/280} all monomials total degree <=7: 120 PASS
+equal-weight x^4 22/117 vs spherical 1/5
+25 exact arbitrary STF directional-invariant controls PASS (quadratic 2/15, cubic 8/105)
