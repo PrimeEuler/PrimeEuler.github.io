@@ -1,0 +1,60 @@
+{
+ "items": {
+  "jacobi /home/hatch/workspace/d12/lane_b/sandbox/runs/2026-12-12-v152436-radar-convergence/outputs/snaps_n24 n24 origin": {
+   "rc": 0,
+   "secs": 45.409974098205566,
+   "stdout_tail": [
+    "[n24_origin_a1s-1] checkpoint hit",
+    "[n24_origin_a2s+1] done 22s",
+    "[n24_origin_a2s-1] done 22s",
+    "[n24_origin] estimates written"
+   ],
+   "stderr_tail": []
+  },
+  "jacobi /home/hatch/workspace/d12/lane_b/sandbox/runs/2026-12-12-v152436-radar-convergence/outputs/snaps_n32 n32 origin": {
+   "rc": 0,
+   "secs": 257.13277649879456,
+   "stdout_tail": [
+    "[n32_origin_a1s-1] done 42s",
+    "[n32_origin_a2s+1] done 41s",
+    "[n32_origin_a2s-1] done 42s",
+    "[n32_origin] estimates written"
+   ],
+   "stderr_tail": []
+  },
+  "radar /home/hatch/workspace/d12/lane_b/sandbox/runs/2026-12-12-v152436-radar-convergence/outputs/snaps_n24 n24 origin axes_full": {
+   "rc": 0,
+   "secs": 853.9893047809601,
+   "stdout_tail": [
+    "[n24_origin_z_L0.0025] c=+2.788902e-03 (41s)",
+    "[n24_origin_x_L0.01_neg] c=+2.772282e-02 (108s)",
+    "[n24_origin_y_L0.01_neg] c=-8.721048e-02 (82s)",
+    "[n24_origin_z_L0.01_neg] c=+1.197875e-03 (81s)"
+   ],
+   "stderr_tail": []
+  },
+  "radar /home/hatch/workspace/d12/lane_b/sandbox/runs/2026-12-12-v152436-radar-convergence/outputs/snaps_n24 n24 origin diag_mid": {
+   "rc": 0,
+   "secs": 948.3207893371582,
+   "stdout_tail": [
+    "[n24_origin_x+z_L0.01_neg] c=+1.445861e-02 (54s)",
+    "[n24_origin_x-z_L0.01_neg] c=+1.445861e-02 (56s)",
+    "[n24_origin_y+z_L0.01_neg] c=-4.300278e-02 (56s)",
+    "[n24_origin_y-z_L0.01_neg] c=-4.300278e-02 (57s)"
+   ],
+   "stderr_tail": []
+  },
+  "radar /home/hatch/workspace/d12/lane_b/sandbox/runs/2026-12-12-v152436-radar-convergence/outputs/snaps_n32 n32 origin axes_full": {
+   "rc": 0,
+   "secs": 1669.6362817287445,
+   "stdout_tail": [
+    "[n32_origin_z_L0.0025] c=-1.093391e-02 (87s)",
+    "[n32_origin_x_L0.01_neg] c=+2.706389e-02 (219s)",
+    "[n32_origin_y_L0.01_neg] c=-5.017670e-02 (157s)",
+    "[n32_origin_z_L0.01_neg] c=-1.247203e-02 (155s)"
+   ],
+   "stderr_tail": []
+  }
+ },
+ "started": 1797369891.9214938
+}

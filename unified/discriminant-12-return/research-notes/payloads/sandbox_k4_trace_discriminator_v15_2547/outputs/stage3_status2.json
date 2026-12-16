@@ -1,0 +1,93 @@
+{
+ "items": {
+  "jacobi /home/hatch/workspace/d12/lane_b/sandbox/runs/2026-12-15-gate2638-trace-discriminator/outputs/snaps_n48nt17 n48 origin": {
+   "rc": 0,
+   "secs": 1.0260510444641113,
+   "stdout_tail": [
+    "[n48_origin_a1s-1] checkpoint hit",
+    "[n48_origin_a2s+1] checkpoint hit",
+    "[n48_origin_a2s-1] checkpoint hit",
+    "[n48_origin] estimates written"
+   ],
+   "stderr_tail": []
+  },
+  "jacobi /home/hatch/workspace/d12/lane_b/sandbox/runs/2026-12-15-gate2638-trace-discriminator/outputs/snaps_n64nt9 n64 origin": {
+   "rc": 0,
+   "secs": 0.6348509788513184,
+   "stdout_tail": [
+    "[n64_origin_a1s-1] checkpoint hit",
+    "[n64_origin_a2s+1] checkpoint hit",
+    "[n64_origin_a2s-1] checkpoint hit",
+    "[n64_origin] estimates written"
+   ],
+   "stderr_tail": []
+  },
+  "radar /home/hatch/workspace/d12/lane_b/sandbox/runs/2026-12-15-gate2638-trace-discriminator/outputs/snaps_n48nt17 n48 origin axes_9": {
+   "rc": 0,
+   "secs": 76.8775987625122,
+   "stdout_tail": [
+    "[n48_origin_z_L0.005] checkpoint hit",
+    "[n48_origin_x_L0.01_neg] checkpoint hit",
+    "[n48_origin_y_L0.01_neg] checkpoint hit",
+    "[n48_origin_z_L0.01_neg] checkpoint hit"
+   ],
+   "stderr_tail": []
+  },
+  "radar /home/hatch/workspace/d12/lane_b/sandbox/runs/2026-12-15-gate2638-trace-discriminator/outputs/snaps_n48nt17 n48 origin diag_p001": {
+   "rc": 0,
+   "secs": 79.18749475479126,
+   "stdout_tail": [
+    "[n48_origin_x+z_L0.01] checkpoint hit",
+    "[n48_origin_x-z_L0.01] checkpoint hit",
+    "[n48_origin_y+z_L0.01] checkpoint hit",
+    "[n48_origin_y-z_L0.01] checkpoint hit"
+   ],
+   "stderr_tail": []
+  },
+  "radar /home/hatch/workspace/d12/lane_b/sandbox/runs/2026-12-15-gate2638-trace-discriminator/outputs/snaps_n64nt9 n64 origin axes_p001": {
+   "rc": 0,
+   "secs": 1552.1140940189362,
+   "stdout_tail": [
+    "[n64_origin_x_L0.01] checkpoint hit",
+    "[n64_origin_y_L0.01] checkpoint hit",
+    "[n64_origin_z_L0.01] c=-2.356696e-02 (1306s)"
+   ],
+   "stderr_tail": []
+  },
+  "jacobi /home/hatch/workspace/d12/lane_b/sandbox/runs/2026-12-12-v152436-radar-convergence/outputs/snaps_n32 n32 offcenter": {
+   "rc": 0,
+   "secs": 248.96149802207947,
+   "stdout_tail": [
+    "[n32_offcenter_a1s-1] done 41s",
+    "[n32_offcenter_a2s+1] done 41s",
+    "[n32_offcenter_a2s-1] done 41s",
+    "[n32_offcenter] estimates written"
+   ],
+   "stderr_tail": []
+  },
+  "jacobi /home/hatch/workspace/d12/lane_b/sandbox/runs/2026-12-12-v152436-radar-convergence/outputs/snaps_n32 n32 generic": {
+   "rc": 0,
+   "secs": 248.16416478157043,
+   "stdout_tail": [
+    "[n32_generic_a1s-1] done 41s",
+    "[n32_generic_a2s+1] done 41s",
+    "[n32_generic_a2s-1] done 41s",
+    "[n32_generic] estimates written"
+   ],
+   "stderr_tail": []
+  },
+  "radar /home/hatch/workspace/d12/lane_b/sandbox/runs/2026-12-12-v152436-radar-convergence/outputs/snaps_n32 n32 generic ctrl_mix": {
+   "rc": 0,
+   "secs": 1352.5960190296173,
+   "stdout_tail": [
+    "[n32_generic_x+z_L0.01] c=+9.452538e-03 (137s)",
+    "[n32_generic_x-z_L0.01] c=+1.236551e-02 (137s)",
+    "[n32_generic_y+z_L0.01] c=-3.597905e-02 (138s)",
+    "[n32_generic_y-z_L0.01] c=-4.137971e-02 (140s)"
+   ],
+   "stderr_tail": []
+  }
+ },
+ "started": 1797375923.427874,
+ "finished": 1797392940.0009005
+}

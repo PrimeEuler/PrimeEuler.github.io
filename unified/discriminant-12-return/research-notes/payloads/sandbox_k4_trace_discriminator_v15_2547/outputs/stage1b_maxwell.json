@@ -1,0 +1,86 @@
+{
+ "g2643": {
+  "n24": {
+   "closure_STF_diag_norm": 1.1096246959237153e-08,
+   "gate_closure": 1.1096246959237153e-08,
+   "solid_over_maxwell_STFdiag": 0.0005451021975451196,
+   "gate_ratio": 0.0005451021975451196,
+   "maxwell_STFdiag_norm": 0.06913540507993605,
+   "solid_STFdiag_norm": 3.7685861237245165e-05
+  },
+  "n32": {
+   "closure_STF_diag_norm": 2.602589910135175e-09,
+   "gate_closure": 2.602589910135175e-09,
+   "solid_over_maxwell_STFdiag": 0.0008153432064520016,
+   "gate_ratio": 0.0008153432064520016,
+   "maxwell_STFdiag_norm": 0.036227163802592104,
+   "solid_STFdiag_norm": 2.9537571895467332e-05
+  }
+ },
+ "g2644": {
+  "n48nt17": {
+   "epsdiff_Ric_STFdiag_norm": 0.00800774651613309
+  },
+  "n64nt9": {
+   "epsdiff_Ric_STFdiag_norm": 0.004610438240322229
+  },
+  "gate_epsdiff": {
+   "n48nt17": 0.00800774651613309,
+   "n64nt9": 0.004610438240322229
+  }
+ },
+ "retained_vs_full_STFP": {
+  "n24nt25": {
+   "retained_maxwell_STFdiag": 0.06913540507993635,
+   "full_STFP_norm": 0.06923295089837814,
+   "ratio_full_over_retained": 1.0014109386981822
+  },
+  "n32nt25": {
+   "retained_maxwell_STFdiag": 0.0362271638025915,
+   "full_STFP_norm": 0.03632078335118106,
+   "ratio_full_over_retained": 1.0025842362129067
+  },
+  "n48nt17": {
+   "retained_maxwell_STFdiag": 0.008009535938033939,
+   "full_STFP_norm": 0.00807588253405121,
+   "ratio_full_over_retained": 1.0082834506930944
+  },
+  "n64nt9": {
+   "retained_maxwell_STFdiag": 0.004611133058975333,
+   "full_STFP_norm": 0.004746653230408739,
+   "ratio_full_over_retained": 1.0293897768075946
+  }
+ },
+ "g2645": {
+  "xi": 0.03429915660033359,
+  "Bz": -0.025630663344560007,
+  "gate_Bz": -0.025630663344560007,
+  "STF_norm": 0.004459805157110814,
+  "gate_STF_norm": 0.004459805157110815,
+  "a": 0.5888972745734183,
+  "STF_diag": [
+   0.0018207078311924096,
+   0.0018207078311924096,
+   -0.003641415662384819
+  ],
+  "gate_D_maxwell_only_N64": 0.09151018986472384
+ },
+ "maxwell_only_D": {
+  "n24nt25": {
+   "D_maxwell_only": 0.06726619989081692,
+   "D_observed": 1.0442244336024706
+  },
+  "n32nt25": {
+   "D_maxwell_only": 0.08365422224214226,
+   "D_observed": 0.681282427243246
+  },
+  "n48nt17": {
+   "D_maxwell_only": 0.09010824331179969,
+   "D_observed": 0.16316936787597838
+  },
+  "n64nt9": {
+   "D_maxwell_only": 0.0915101898647237,
+   "D_observed": 0.09739598996699285
+  }
+ }
+}

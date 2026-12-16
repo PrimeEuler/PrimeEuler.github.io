@@ -1,0 +1,618 @@
+{
+ "n24nt25": {
+  "field": {
+   "origin_vs_stage1": {
+    "d_trER": 0.0,
+    "d_trK": 0.0,
+    "d_Q": 0.0,
+    "d_D_balance": 0.0,
+    "d_W_norm": 0.0,
+    "d_STFP": 0.0,
+    "parent_source_mean": 8.18402450095887e-06
+   },
+   "checks_all_events": {
+    "origin": {
+     "K_direct_minus_identity": 3.3306690738754696e-16,
+     "M_identity_resid": 3.0814879110195774e-33,
+     "trER_minus_Ric00": -6.938893903907228e-18,
+     "trK_direct_minus_identity": 0.0,
+     "opt_identity_max": 4.440892098500626e-16,
+     "antisym_first_pair": 5.128276275856436e-17,
+     "antisym_second_pair": 0.0,
+     "pair_symmetry": 5.128276275856436e-17,
+     "algebraic_bianchi": 3.094453550170008e-33,
+     "ricci_contraction_consistency": 3.0814879110195774e-33,
+     "weyl_trace": 1.0668549377257364e-16
+    },
+    "offcenter": {
+     "K_direct_minus_identity": 3.3306690738754696e-16,
+     "M_identity_resid": 8.673617379884035e-19,
+     "trER_minus_Ric00": 0.0,
+     "trK_direct_minus_identity": -4.440892098500626e-16,
+     "opt_identity_max": 2.220446049250313e-16,
+     "antisym_first_pair": 9.71445146547012e-17,
+     "antisym_second_pair": 0.0,
+     "pair_symmetry": 9.71445146547012e-17,
+     "algebraic_bianchi": 1.5085423636201857e-19,
+     "ricci_contraction_consistency": 1.1102230246251565e-16,
+     "weyl_trace": 1.1535911115245767e-16
+    },
+    "generic": {
+     "K_direct_minus_identity": 2.220446049250313e-16,
+     "M_identity_resid": 3.0899761915836876e-18,
+     "trER_minus_Ric00": 2.0816681711721685e-17,
+     "trK_direct_minus_identity": 0.0,
+     "opt_identity_max": 4.440892098500626e-16,
+     "antisym_first_pair": 8.803721640582296e-17,
+     "antisym_second_pair": 0.0,
+     "pair_symmetry": 8.803721640582296e-17,
+     "algebraic_bianchi": 2.337743725997099e-18,
+     "ricci_contraction_consistency": 2.220446049250313e-16,
+     "weyl_trace": 6.956241138666996e-16
+    }
+   },
+   "M_norms": {
+    "origin": 1.9094056947807063e-17,
+    "offcenter": 0.0039053322365173787,
+    "generic": 0.0068292220332967215
+   },
+   "scalars_all_events": {
+    "origin": {
+     "trER": 0.04417408365588712,
+     "trK": 2.9182968903154594,
+     "Q": -0.015136939563099774,
+     "D_balance": 1.0442244336024706,
+     "W_norm": 0.03315041703225203,
+     "STFP_norm": 0.06923295089837814,
+     "cosine_minusER_dK": -0.37473401974782694
+    },
+    "offcenter": {
+     "trER": 0.06914722421712134,
+     "trK": 2.9436333928908365,
+     "Q": -0.023490433416103608,
+     "D_balance": 1.1787184062032008,
+     "W_norm": 0.047378923429291134,
+     "STFP_norm": 0.11169281822439507,
+     "cosine_minusER_dK": -0.5685433782917011
+    },
+    "generic": {
+     "trER": 0.04576576145693767,
+     "trK": 2.9212776634727367,
+     "Q": -0.0156663510727469,
+     "D_balance": 1.1901096015354742,
+     "W_norm": 0.028824937464881004,
+     "STFP_norm": 0.06860966968122899,
+     "cosine_minusER_dK": -0.5887439665826394
+    }
+   }
+  },
+  "background": {
+   "origin": {
+    "ER_max": 7.004730129267499e-12,
+    "K_minus_I_over_t2_max": 8.471001677889944e-14,
+    "M_max": 0.0,
+    "E_max": 0.0,
+    "B_max": 0.0,
+    "Ric00": 2.10141903878025e-11,
+    "Ric_ii": [
+     1.922337562468797,
+     1.922337562468797,
+     1.922337562468797
+    ],
+    "Ric_ii_expected": 1.9223375624759709,
+    "Rsc": 5.767012687385376,
+    "Rsc_expected": 5.767012687427913,
+    "opt_trO_even": {
+     "x": 1.922337562489811,
+     "y": 1.922337562489811,
+     "z": 1.922337562489811
+    },
+    "opt_expected": 1.9223375624759709,
+    "parent_source_mean": 0.0
+   },
+   "checks_all_events": {
+    "origin": {
+     "K_direct_minus_identity": 0.0,
+     "M_identity_resid": 0.0,
+     "trER_minus_Ric00": -3.2311742677852644e-27,
+     "trK_direct_minus_identity": -4.440892098500626e-16,
+     "opt_identity_max": 4.440892098500626e-16,
+     "antisym_first_pair": 1.6919798895584007e-17,
+     "antisym_second_pair": 0.0,
+     "pair_symmetry": 1.6919798895584007e-17,
+     "algebraic_bianchi": 0.0,
+     "ricci_contraction_consistency": 3.2311742677852644e-27,
+     "weyl_trace": 8.003337836109835e-17
+    },
+    "offcenter": {
+     "K_direct_minus_identity": 0.0,
+     "M_identity_resid": 0.0,
+     "trER_minus_Ric00": -3.2311742677852644e-27,
+     "trK_direct_minus_identity": -4.440892098500626e-16,
+     "opt_identity_max": 4.440892098500626e-16,
+     "antisym_first_pair": 1.6919798895584007e-17,
+     "antisym_second_pair": 0.0,
+     "pair_symmetry": 1.6919798895584007e-17,
+     "algebraic_bianchi": 0.0,
+     "ricci_contraction_consistency": 3.2311742677852644e-27,
+     "weyl_trace": 8.003337836109835e-17
+    },
+    "generic": {
+     "K_direct_minus_identity": 0.0,
+     "M_identity_resid": 0.0,
+     "trER_minus_Ric00": -3.2311742677852644e-27,
+     "trK_direct_minus_identity": -4.440892098500626e-16,
+     "opt_identity_max": 4.440892098500626e-16,
+     "antisym_first_pair": 1.6919798895584007e-17,
+     "antisym_second_pair": 0.0,
+     "pair_symmetry": 1.6919798895584007e-17,
+     "algebraic_bianchi": 0.0,
+     "ricci_contraction_consistency": 3.2311742677852644e-27,
+     "weyl_trace": 8.003337836109835e-17
+    }
+   }
+  }
+ },
+ "n32nt25": {
+  "field": {
+   "origin_vs_stage1": {
+    "d_trER": 0.0,
+    "d_trK": 0.0,
+    "d_Q": 0.0,
+    "d_D_balance": 0.0,
+    "d_W_norm": 0.0,
+    "d_STFP": 0.0,
+    "parent_source_mean": 7.676608970155844e-06
+   },
+   "checks_all_events": {
+    "origin": {
+     "K_direct_minus_identity": 6.661338147750939e-16,
+     "M_identity_resid": 1.8488927466117464e-32,
+     "trER_minus_Ric00": -1.0408340855860843e-17,
+     "trK_direct_minus_identity": 0.0,
+     "opt_identity_max": 6.661338147750939e-16,
+     "antisym_first_pair": 1.5959455978986625e-16,
+     "antisym_second_pair": 0.0,
+     "pair_symmetry": 1.5959455978986625e-16,
+     "algebraic_bianchi": 3.886434358421164e-34,
+     "ricci_contraction_consistency": 1.0408340855860843e-17,
+     "weyl_trace": 4.2934406030425976e-16
+    },
+    "offcenter": {
+     "K_direct_minus_identity": 4.440892098500626e-16,
+     "M_identity_resid": 1.5178830414797062e-18,
+     "trER_minus_Ric00": 1.3877787807814457e-17,
+     "trK_direct_minus_identity": 4.440892098500626e-16,
+     "opt_identity_max": 4.440892098500626e-16,
+     "antisym_first_pair": 1.0581813203458523e-16,
+     "antisym_second_pair": 0.0,
+     "pair_symmetry": 1.0581813203458523e-16,
+     "algebraic_bianchi": 3.0814879110195774e-33,
+     "ricci_contraction_consistency": 1.1102230246251565e-16,
+     "weyl_trace": 1.491862189340054e-16
+    },
+    "generic": {
+     "K_direct_minus_identity": 7.771561172376096e-16,
+     "M_identity_resid": 2.6020852139652106e-18,
+     "trER_minus_Ric00": -6.938893903907228e-18,
+     "trK_direct_minus_identity": 0.0,
+     "opt_identity_max": 8.881784197001252e-16,
+     "antisym_first_pair": 1.5092094240998222e-16,
+     "antisym_second_pair": 0.0,
+     "pair_symmetry": 1.5092094240998222e-16,
+     "algebraic_bianchi": 2.588099787005441e-18,
+     "ricci_contraction_consistency": 1.734723475976807e-18,
+     "weyl_trace": 2.5847379792054426e-16
+    }
+   },
+   "M_norms": {
+    "origin": 9.054956565474942e-17,
+    "offcenter": 0.0011001016622784229,
+    "generic": 0.01239813447562779
+   },
+   "scalars_all_events": {
+    "origin": {
+     "trER": 0.0261866972645762,
+     "trK": 2.900900004305005,
+     "Q": -0.009027094083117141,
+     "D_balance": 0.681282427243246,
+     "W_norm": 0.026656186846144087,
+     "STFP_norm": 0.03632078335118106,
+     "cosine_minusER_dK": 0.2627409679531484
+    },
+    "offcenter": {
+     "trER": 0.09786676264361475,
+     "trK": 2.971989043331945,
+     "Q": -0.03292971852073006,
+     "D_balance": 1.253087249072395,
+     "W_norm": 0.06359394808570977,
+     "STFP_norm": 0.1593775309287495,
+     "cosine_minusER_dK": -0.6294383819108506
+    },
+    "generic": {
+     "trER": 0.054801911077989304,
+     "trK": 2.9303084459732203,
+     "Q": -0.018701755152532543,
+     "D_balance": 1.237100952919302,
+     "W_norm": 0.03579376140296349,
+     "STFP_norm": 0.08856099268034454,
+     "cosine_minusER_dK": -0.6246113924754064
+    }
+   }
+  },
+  "background": {
+   "origin": {
+    "ER_max": 7.004730129267499e-12,
+    "K_minus_I_over_t2_max": 8.471001677889944e-14,
+    "M_max": 0.0,
+    "E_max": 0.0,
+    "B_max": 0.0,
+    "Ric00": 2.10141903878025e-11,
+    "Ric_ii": [
+     1.922337562468797,
+     1.922337562468797,
+     1.922337562468797
+    ],
+    "Ric_ii_expected": 1.9223375624759709,
+    "Rsc": 5.767012687385376,
+    "Rsc_expected": 5.767012687427913,
+    "opt_trO_even": {
+     "x": 1.922337562489811,
+     "y": 1.922337562489811,
+     "z": 1.922337562489811
+    },
+    "opt_expected": 1.9223375624759709,
+    "parent_source_mean": 0.0
+   },
+   "checks_all_events": {
+    "origin": {
+     "K_direct_minus_identity": 0.0,
+     "M_identity_resid": 0.0,
+     "trER_minus_Ric00": -3.2311742677852644e-27,
+     "trK_direct_minus_identity": -4.440892098500626e-16,
+     "opt_identity_max": 4.440892098500626e-16,
+     "antisym_first_pair": 1.6919798895584007e-17,
+     "antisym_second_pair": 0.0,
+     "pair_symmetry": 1.6919798895584007e-17,
+     "algebraic_bianchi": 0.0,
+     "ricci_contraction_consistency": 3.2311742677852644e-27,
+     "weyl_trace": 8.003337836109835e-17
+    },
+    "offcenter": {
+     "K_direct_minus_identity": 0.0,
+     "M_identity_resid": 0.0,
+     "trER_minus_Ric00": -3.2311742677852644e-27,
+     "trK_direct_minus_identity": -4.440892098500626e-16,
+     "opt_identity_max": 4.440892098500626e-16,
+     "antisym_first_pair": 1.6919798895584007e-17,
+     "antisym_second_pair": 0.0,
+     "pair_symmetry": 1.6919798895584007e-17,
+     "algebraic_bianchi": 0.0,
+     "ricci_contraction_consistency": 3.2311742677852644e-27,
+     "weyl_trace": 8.003337836109835e-17
+    },
+    "generic": {
+     "K_direct_minus_identity": 0.0,
+     "M_identity_resid": 0.0,
+     "trER_minus_Ric00": -3.2311742677852644e-27,
+     "trK_direct_minus_identity": -4.440892098500626e-16,
+     "opt_identity_max": 4.440892098500626e-16,
+     "antisym_first_pair": 1.6919798895584007e-17,
+     "antisym_second_pair": 0.0,
+     "pair_symmetry": 1.6919798895584007e-17,
+     "algebraic_bianchi": 0.0,
+     "ricci_contraction_consistency": 3.2311742677852644e-27,
+     "weyl_trace": 8.003337836109835e-17
+    }
+   }
+  }
+ },
+ "n48nt17": {
+  "field": {
+   "origin_vs_stage1": {
+    "d_trER": 0.0,
+    "d_trK": 0.0,
+    "d_Q": 0.0,
+    "d_D_balance": 0.0,
+    "d_W_norm": 0.0,
+    "d_STFP": 0.0,
+    "parent_source_mean": 7.786954245360614e-06
+   },
+   "checks_all_events": {
+    "origin": {
+     "K_direct_minus_identity": 5.551115123125783e-16,
+     "M_identity_resid": 6.162975822039155e-33,
+     "trER_minus_Ric00": 8.538092108323347e-19,
+     "trK_direct_minus_identity": 0.0,
+     "opt_identity_max": 4.440892098500626e-16,
+     "antisym_first_pair": 6.071532165918825e-17,
+     "antisym_second_pair": 0.0,
+     "pair_symmetry": 6.071532165918825e-17,
+     "algebraic_bianchi": 7.703719777548943e-34,
+     "ricci_contraction_consistency": 3.851859888774472e-34,
+     "weyl_trace": 4.111294638065033e-16
+    },
+    "offcenter": {
+     "K_direct_minus_identity": 4.440892098500626e-16,
+     "M_identity_resid": 8.673617379884035e-19,
+     "trER_minus_Ric00": 5.551115123125783e-17,
+     "trK_direct_minus_identity": 0.0,
+     "opt_identity_max": 4.440892098500626e-16,
+     "antisym_first_pair": 8.153200337090993e-17,
+     "antisym_second_pair": 0.0,
+     "pair_symmetry": 8.153200337090993e-17,
+     "algebraic_bianchi": 8.491303829652114e-20,
+     "ricci_contraction_consistency": 2.220446049250313e-16,
+     "weyl_trace": 1.97758476261356e-16
+    },
+    "generic": {
+     "K_direct_minus_identity": 4.440892098500626e-16,
+     "M_identity_resid": 1.734723475976807e-18,
+     "trER_minus_Ric00": -1.3877787807814457e-17,
+     "trK_direct_minus_identity": 0.0,
+     "opt_identity_max": 4.440892098500626e-16,
+     "antisym_first_pair": 9.020562075079397e-17,
+     "antisym_second_pair": 0.0,
+     "pair_symmetry": 9.020562075079397e-17,
+     "algebraic_bianchi": 1.734723475976807e-18,
+     "ricci_contraction_consistency": 2.220446049250313e-16,
+     "weyl_trace": 2.8796409701215e-16
+    }
+   },
+   "M_norms": {
+    "origin": 5.147266403635345e-17,
+    "offcenter": 0.006844915517095047,
+    "generic": 0.016654147921848845
+   },
+   "scalars_all_events": {
+    "origin": {
+     "trER": -7.951807559080162e-05,
+     "trK": 2.8752782343873764,
+     "Q": 2.7655784626263903e-05,
+     "D_balance": 0.16316936787597838,
+     "W_norm": 0.024746932096315774,
+     "STFP_norm": 0.00807588253405121,
+     "cosine_minusER_dK": 0.9351709970083931
+    },
+    "offcenter": {
+     "trER": 0.11346005379257149,
+     "trK": 2.9871224085959285,
+     "Q": -0.03798306137909575,
+     "D_balance": 1.2757152115656918,
+     "W_norm": 0.07242985156066199,
+     "STFP_norm": 0.18479972681476312,
+     "cosine_minusER_dK": -0.6439986217720575
+    },
+    "generic": {
+     "trER": 0.06324242753669251,
+     "trK": 2.938565732163241,
+     "Q": -0.021521528970575812,
+     "D_balance": 1.2751024751950313,
+     "W_norm": 0.03977225797965508,
+     "STFP_norm": 0.10142740918790705,
+     "cosine_minusER_dK": -0.6501078297088368
+    }
+   }
+  },
+  "background": {
+   "origin": {
+    "ER_max": 1.407385319396326e-11,
+    "K_minus_I_over_t2_max": 6.661338147750939e-16,
+    "M_max": 0.0,
+    "E_max": 0.0,
+    "B_max": 0.0,
+    "Ric00": -4.222155958188978e-11,
+    "Ric_ii": [
+     1.9223375624900463,
+     1.9223375624900463,
+     1.9223375624900463
+    ],
+    "Ric_ii_expected": 1.9223375624759709,
+    "Rsc": 5.76701268751236,
+    "Rsc_expected": 5.767012687427913,
+    "opt_trO_even": {
+     "x": 1.9223375624478245,
+     "y": 1.9223375624478245,
+     "z": 1.9223375624478245
+    },
+    "opt_expected": 1.9223375624759709,
+    "parent_source_mean": 0.0
+   },
+   "checks_all_events": {
+    "origin": {
+     "K_direct_minus_identity": 2.220446049250313e-16,
+     "M_identity_resid": 0.0,
+     "trER_minus_Ric00": 0.0,
+     "trK_direct_minus_identity": -4.440892098500626e-16,
+     "opt_identity_max": 2.220446049250313e-16,
+     "antisym_first_pair": 6.119549311671954e-17,
+     "antisym_second_pair": 0.0,
+     "pair_symmetry": 6.119549311671954e-17,
+     "algebraic_bianchi": 0.0,
+     "ricci_contraction_consistency": 0.0,
+     "weyl_trace": 5.551115123125783e-17
+    },
+    "offcenter": {
+     "K_direct_minus_identity": 2.220446049250313e-16,
+     "M_identity_resid": 0.0,
+     "trER_minus_Ric00": 0.0,
+     "trK_direct_minus_identity": -4.440892098500626e-16,
+     "opt_identity_max": 2.220446049250313e-16,
+     "antisym_first_pair": 6.119549311671954e-17,
+     "antisym_second_pair": 0.0,
+     "pair_symmetry": 6.119549311671954e-17,
+     "algebraic_bianchi": 0.0,
+     "ricci_contraction_consistency": 0.0,
+     "weyl_trace": 5.551115123125783e-17
+    },
+    "generic": {
+     "K_direct_minus_identity": 2.220446049250313e-16,
+     "M_identity_resid": 0.0,
+     "trER_minus_Ric00": 0.0,
+     "trK_direct_minus_identity": -4.440892098500626e-16,
+     "opt_identity_max": 2.220446049250313e-16,
+     "antisym_first_pair": 6.119549311671954e-17,
+     "antisym_second_pair": 0.0,
+     "pair_symmetry": 6.119549311671954e-17,
+     "algebraic_bianchi": 0.0,
+     "ricci_contraction_consistency": 0.0,
+     "weyl_trace": 5.551115123125783e-17
+    }
+   }
+  }
+ },
+ "n64nt9": {
+  "field": {
+   "origin_vs_stage1": {
+    "d_trER": 0.0,
+    "d_trK": 0.0,
+    "d_Q": 0.0,
+    "d_D_balance": 0.0,
+    "d_W_norm": 0.0,
+    "d_STFP": 0.0,
+    "parent_source_mean": 7.796066301232189e-06
+   },
+   "checks_all_events": {
+    "origin": {
+     "K_direct_minus_identity": 3.3306690738754696e-16,
+     "M_identity_resid": 9.244463733058732e-33,
+     "trER_minus_Ric00": 1.734723475976807e-18,
+     "trK_direct_minus_identity": 0.0,
+     "opt_identity_max": 4.440892098500626e-16,
+     "antisym_first_pair": 1.5439038936193583e-16,
+     "antisym_second_pair": 0.0,
+     "pair_symmetry": 1.5439038936193583e-16,
+     "algebraic_bianchi": 1.925929944387236e-34,
+     "ricci_contraction_consistency": 3.0814879110195774e-33,
+     "weyl_trace": 1.3704315460216776e-16
+    },
+    "offcenter": {
+     "K_direct_minus_identity": 4.440892098500626e-16,
+     "M_identity_resid": 2.6020852139652106e-18,
+     "trER_minus_Ric00": -1.3877787807814457e-17,
+     "trK_direct_minus_identity": 0.0,
+     "opt_identity_max": 4.440892098500626e-16,
+     "antisym_first_pair": 1.3010426069826053e-16,
+     "antisym_second_pair": 0.0,
+     "pair_symmetry": 1.3010426069826053e-16,
+     "algebraic_bianchi": 7.703719777548943e-34,
+     "ricci_contraction_consistency": 2.220446049250313e-16,
+     "weyl_trace": 9.020562075079397e-17
+    },
+    "generic": {
+     "K_direct_minus_identity": 6.661338147750939e-16,
+     "M_identity_resid": 3.469446951953614e-18,
+     "trER_minus_Ric00": 6.938893903907228e-18,
+     "trK_direct_minus_identity": 0.0,
+     "opt_identity_max": 8.881784197001252e-16,
+     "antisym_first_pair": 2.706168622523819e-16,
+     "antisym_second_pair": 0.0,
+     "pair_symmetry": 2.706168622523819e-16,
+     "algebraic_bianchi": 1.8091674143546296e-18,
+     "ricci_contraction_consistency": 1.1102230246251565e-16,
+     "weyl_trace": 1.5612511283791264e-16
+    }
+   },
+   "M_norms": {
+    "origin": 4.853763030702156e-17,
+    "offcenter": 0.005801214184529786,
+    "generic": 0.016677311313329585
+   },
+   "scalars_all_events": {
+    "origin": {
+     "trER": 0.0025555705011814835,
+     "trK": 2.877861477568487,
+     "Q": -0.0008880102538294136,
+     "D_balance": 0.09739598996699285,
+     "W_norm": 0.024367806272195407,
+     "STFP_norm": 0.004746653230408739,
+     "cosine_minusER_dK": 0.9860355102539607
+    },
+    "offcenter": {
+     "trER": 0.11523907852877038,
+     "trK": 2.9888602843871537,
+     "Q": -0.03855619452362572,
+     "D_balance": 1.278978255918006,
+     "W_norm": 0.07354258803075646,
+     "STFP_norm": 0.18811874195054665,
+     "cosine_minusER_dK": -0.6459532980786317
+    },
+    "generic": {
+     "trER": 0.061676443012933554,
+     "trK": 2.937015381043426,
+     "Q": -0.02099970037985362,
+     "D_balance": 1.269725448551205,
+     "W_norm": 0.03906721836305345,
+     "STFP_norm": 0.09920928271935184,
+     "cosine_minusER_dK": -0.6465175617958266
+    }
+   }
+  },
+  "background": {
+   "origin": {
+    "ER_max": 1.435851437747715e-12,
+    "K_minus_I_over_t2_max": 0.0,
+    "M_max": 0.0,
+    "E_max": 1.600667567221967e-16,
+    "B_max": 0.0,
+    "Ric00": -4.307554313243145e-12,
+    "Ric_ii": [
+     1.9223375624774068,
+     1.9223375624774068,
+     1.9223375624774068
+    ],
+    "Ric_ii_expected": 1.9223375624759709,
+    "Rsc": 5.767012687436528,
+    "Rsc_expected": 5.767012687427913,
+    "opt_trO_even": {
+     "x": 1.9223375624730992,
+     "y": 1.9223375624730992,
+     "z": 1.9223375624730992
+    },
+    "opt_expected": 1.9223375624759709,
+    "parent_source_mean": 0.0
+   },
+   "checks_all_events": {
+    "origin": {
+     "K_direct_minus_identity": 1.1102230246251565e-16,
+     "M_identity_resid": 0.0,
+     "trER_minus_Ric00": 0.0,
+     "trK_direct_minus_identity": 0.0,
+     "opt_identity_max": 2.220446049250313e-16,
+     "antisym_first_pair": 3.7259084706357084e-17,
+     "antisym_second_pair": 0.0,
+     "pair_symmetry": 3.7259084706357084e-17,
+     "algebraic_bianchi": 0.0,
+     "ricci_contraction_consistency": 0.0,
+     "weyl_trace": 4.802002701665901e-16
+    },
+    "offcenter": {
+     "K_direct_minus_identity": 1.1102230246251565e-16,
+     "M_identity_resid": 0.0,
+     "trER_minus_Ric00": 0.0,
+     "trK_direct_minus_identity": 0.0,
+     "opt_identity_max": 2.220446049250313e-16,
+     "antisym_first_pair": 3.7259084706357084e-17,
+     "antisym_second_pair": 0.0,
+     "pair_symmetry": 3.7259084706357084e-17,
+     "algebraic_bianchi": 0.0,
+     "ricci_contraction_consistency": 0.0,
+     "weyl_trace": 4.802002701665901e-16
+    },
+    "generic": {
+     "K_direct_minus_identity": 1.1102230246251565e-16,
+     "M_identity_resid": 0.0,
+     "trER_minus_Ric00": 0.0,
+     "trK_direct_minus_identity": 0.0,
+     "opt_identity_max": 2.220446049250313e-16,
+     "antisym_first_pair": 3.7259084706357084e-17,
+     "antisym_second_pair": 0.0,
+     "pair_symmetry": 3.7259084706357084e-17,
+     "algebraic_bianchi": 0.0,
+     "ricci_contraction_consistency": 0.0,
+     "weyl_trace": 4.802002701665901e-16
+    }
+   }
+  }
+ }
+}

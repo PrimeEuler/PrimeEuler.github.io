@@ -1,0 +1,13 @@
+{
+ "snapdir": "/home/hatch/workspace/d12/lane_b/sandbox/runs/2026-12-12-v152436-radar-convergence/outputs/snaps_n24",
+ "npts": 10,
+ "max_dg_gdg": 1.1102230246251565e-16,
+ "max_ddg_gdg": 6.591949208711867e-16,
+ "max_dg_full": 1.3552527156068805e-19,
+ "max_ddg_full": 6.591949208711867e-16,
+ "max_dddg_full": 2.5951463200613034e-13,
+ "slow_metric_s": 0.173919677734375,
+ "fast_metric_s": 0.18553566932678223,
+ "slow_gdg_s": 0.011355161666870117,
+ "fast_gdg_s": 0.006179332733154297
+}
