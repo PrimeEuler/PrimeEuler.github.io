@@ -1,0 +1,6 @@
+J 64 t 1.02 cancellation all-band physical W remainder cap 0.00135726202
+J 64 t 1.04 cancellation all-band physical W remainder cap 0.003111967376
+J 64 t 1.06 cancellation all-band physical W remainder cap 0.007443173283
+J 128 t 1.02 cancellation all-band physical W remainder cap 0.000366177603
+J 128 t 1.04 cancellation all-band physical W remainder cap 0.00167120983
+J 128 t 1.06 cancellation all-band physical W remainder cap 0.006793561659

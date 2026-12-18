@@ -1,0 +1,15 @@
+1D l1 cap a,m 1 0 1.028945261494
+1D l1 cap a,m 1 1 2.311815227239
+1D l1 cap a,m 2 0 1.027745459484
+1D l1 cap a,m 2 1 1.14277636067
+field joint l1 cap 0.365462004914
+J 23 omitted pair cap 0.010988684021 W cap s<=.06 0.059338893713
+J 31 omitted pair cap 0.00517039914 W cap s<=.06 0.027920155352
+J 47 omitted pair cap 0.001998382549 W cap s<=.06 0.010791265761
+J 63 omitted pair cap 0.00102527204 W cap s<=.06 0.005536469011
+J 95 omitted pair cap 0.000422083509 W cap s<=.06 0.002279250947
+J 127 omitted pair cap 0.000229401173 W cap s<=.06 0.001238766333
+J 191 omitted pair cap 9.8710341e-05 W cap s<=.06 0.000533035839
+J 255 omitted pair cap 5.4682921e-05 W cap s<=.06 0.000295287772
+J 511 omitted pair cap 1.3368635e-05 W cap s<=.06 7.2190625e-05
+J 1024 omitted pair cap 3.393266e-06 W cap s<=.06 1.8323635e-05

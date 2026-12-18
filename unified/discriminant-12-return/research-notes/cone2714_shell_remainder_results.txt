@@ -1,0 +1,9 @@
+J 32 t 1.02 all-band dynamic anchor remainder cap 0.007331617956
+J 32 t 1.04 all-band dynamic anchor remainder cap 0.020920910882
+J 32 t 1.06 all-band dynamic anchor remainder cap 0.047279800486
+J 64 t 1.02 all-band dynamic anchor remainder cap 0.002837950562
+J 64 t 1.04 all-band dynamic anchor remainder cap 0.013437334952
+J 64 t 1.06 all-band dynamic anchor remainder cap 0.03964374139
+J 128 t 1.02 all-band dynamic anchor remainder cap 0.001853770528
+J 128 t 1.04 all-band dynamic anchor remainder cap 0.012507044097
+J 128 t 1.06 all-band dynamic anchor remainder cap 0.039424422233

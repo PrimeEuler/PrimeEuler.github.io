@@ -1,0 +1,6 @@
+J 32 sharp reference bound 0.005432885711
+J 47 sharp reference bound 0.001088693975
+J 64 sharp reference bound 0.000334739109
+J 96 sharp reference bound 6.5274324e-05
+J 128 sharp reference bound 2.052978e-05
+J 256 sharp reference bound 1.333209e-06

@@ -1,0 +1,2 @@
+100 full-tensor ODE cancellation max absolute discrepancy 1.942890293094024e-15
+100 polarized pair conservation checks max 4.440892098500626e-15
