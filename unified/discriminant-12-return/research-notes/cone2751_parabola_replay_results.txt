@@ -1,0 +1,4 @@
+Both no-fit model root brackets inside old wide windows; log model rejected at first 3 points, reciprocal model rejected at 1.01 through 1.04 sampled points.
+Remote disjoint copy changes C0 with unchanged local Q0 and operator.
+1/3 true first crossing (1.037,1.0391); reciprocal model root strictly later.
+Other independent root tests: [(4, 'unresolved'), (3, 'unresolved'), (2, 'unresolved'), (1, 'unresolved')]

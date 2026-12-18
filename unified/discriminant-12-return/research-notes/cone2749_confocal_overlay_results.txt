@@ -1,0 +1,11 @@
+common focus, signed gap and exact half-to-quarter similarity PASS
+n 9 normalized signed xA/h -8/9 half-grid xA -4/9 quarter-grid xA -2/9
+n 4 normalized signed xA/h -3/4 half-grid xA -3/8 quarter-grid xA -3/16
+n 3 normalized signed xA/h -2/3 half-grid xA -1/3 quarter-grid xA -1/6
+n 2 normalized signed xA/h -1/2 half-grid xA -1/4 quarter-grid xA -1/8
+n 1 normalized signed xA/h 0 half-grid xA 0 quarter-grid xA 0
+t 1.064 h 0.5 conditional xA interval [-0.19807936880196442, -0.022426764774715814]
+t 1.064 h 0.25 conditional xA interval [-0.09903968440098221, -0.011213382387357907]
+t 1.085 h 0.5 conditional xA interval [0.004545297541028478, 1.0161976768673118]
+t 1.085 h 0.25 conditional xA interval [0.002272648770514239, 0.5080988384336559]
+contractive projection identification of D excluded at t=1.085
