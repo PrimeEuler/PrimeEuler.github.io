@@ -1,0 +1,16 @@
+integer l1 caps [(1, 'F', 3), (1, 'D', 13), (1, 'qF', 11), (2, 'F', 2), (2, 'D', 3), (2, 'qF', 4)]
+J 32 exact rational physical W norm tail cap numerical 0.1842647112548724 coarse rounded UP 0.184264711255
+J 64 exact rational physical W norm tail cap numerical 0.0059988267630906875 coarse rounded UP 0.005998826764
+J 128 exact rational physical W norm tail cap numerical 0.00027394268993825827 coarse rounded UP 0.00027394269
+J 256 exact rational physical W norm tail cap numerical 1.4694414809546238e-05 coarse rounded UP 1.4694415e-05
+J 512 exact rational physical W norm tail cap numerical 8.51768039688868e-07 coarse rounded UP 8.51769e-07
+J 1024 exact rational physical W norm tail cap numerical 5.128274732864275e-08 coarse rounded UP 5.1283e-08
+E0 unweighted l1 cap 15/2
+ideal dynamic residual physical W cap J 23 393.2555296086677
+ideal dynamic residual physical W cap J 31 153.322335193295
+ideal dynamic residual physical W cap J 47 47.07329863869805
+ideal dynamic residual physical W cap J 64 20.439279244411736
+ideal dynamic residual physical W cap J 128 4.021810606508224
+ideal dynamic residual physical W cap J 256 0.889031042041438
+ideal dynamic residual physical W cap J 512 0.20881981363395788
+ideal dynamic residual physical W cap J 1024 0.050591617910034865

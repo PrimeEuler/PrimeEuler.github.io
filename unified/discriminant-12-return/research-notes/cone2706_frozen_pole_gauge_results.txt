@@ -1,0 +1,11 @@
+exact divergence closure: C A = (3 L I/2 - qq^T/2) C
+exact scalar double-divergence eigenvalue L
+equality numerator d0*o - d0*w - d1*o + d1*w + g*w coefficient equations (constant, linear) [d0*o - d1*o, -d0 + d1 + g]
+pole example lambda,k²,Omega² 1/3 1 1/3 frozen omega² 0.6666666666666666 extended omega² [0.14614906239705658, 1.52051760426961] positive residues [0.13619656244550052, 0.8638034375544995]
+pole example lambda,k²,Omega² 1/2 4 1/3 frozen omega² 2.3333333333333335 extended omega² [0.1730864338640466, 4.49358023280262] positive residues [0.03708995011372426, 0.9629100498862758]
+pole example lambda,k²,Omega² 1/3 9 1 frozen omega² 3.3333333333333335 extended omega² [0.3333333333333333, 10.0] positive residues [0.06896551724137932, 0.9310344827586208]
+pole example lambda,k²,Omega² 1/2 1 4 frozen omega² 0.8333333333333334 extended omega² [0.7230160350515665, 4.610317298281767] positive residues [0.8429971702850177, 0.15700282971498228]
+exact su3/sl3 compact dual: 64 brackets checked, all 8 independent, commutators span 8
+invariant metric; principal STF/vector grading commutator ranks [0, 0, 0, 6, 4, 6, 6, 6]
+adjoint centralizer dimension 1
+100 shifted frozen-gap comparator 8D eigencontrols max 8.881784197001252e-15
