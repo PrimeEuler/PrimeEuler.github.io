@@ -1,0 +1,2 @@
+100 full-tensor differentiated ODE controls max absolute 1.244689065179817e-13
+100 positive derivative-envelope integration controls max excess 1.3877787807814457e-17

@@ -1,0 +1,8 @@
+joint envelope total mass and weighted mass cap 0.365462004914 2.612778058568
+omitted pair weighted mass cap J128 0.029986153688
+t 1.01 derivative physical W delta cap 0.019261885503
+t 1.02 derivative physical W delta cap 0.038147981873
+t 1.03 derivative physical W delta cap 0.067617826731
+t 1.04 derivative physical W delta cap 0.113065155165
+t 1.05 derivative physical W delta cap 0.178381981916
+t 1.06 derivative physical W delta cap 0.266721901796

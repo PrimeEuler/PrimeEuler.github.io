@@ -1,0 +1,2 @@
+t 1.04 parity pair all-band value remainder cap 0.000940956018
+t 1.06 parity pair all-band value remainder cap 0.002610994861

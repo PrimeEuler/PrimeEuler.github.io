@@ -1,0 +1,6 @@
+J 32 reference derivative tail cap 0.133285508564
+J 47 reference derivative tail cap 0.032377749731
+J 64 reference derivative tail cap 0.011759693093
+J 96 reference derivative tail cap 0.002998101209
+J 128 reference derivative tail cap 0.001168387715
+J 256 reference derivative tail cap 0.000137638923

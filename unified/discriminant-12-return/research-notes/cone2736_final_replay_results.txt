@@ -1,0 +1,4 @@
+t 1.04 parity-refined D enclosure 0.340872365 0.382913125
+t 1.06 parity-refined D enclosure 0.676741645 0.908194063
+uniform D upper by strict monotonicity 0.908194063
+endpoint enclosure straddles 1/sqrt(2), crossing remains unresolved True

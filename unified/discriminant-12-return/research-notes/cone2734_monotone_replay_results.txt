@@ -1,0 +1,4 @@
+entire rational coverage, slabs 15 minimum alpha 0.26422862383180984 Wnorm lower upper 0.01643728531638232 0.028174236429312476
+D over (t-1)^2 lower upper 145.52522796515973 377.2077680066137
+D_t over (t-1) lower 36.27540633777789
+rounded uniform consequences: 145 < D/(t-1)^2 < 378; D_t/(t-1)>36
