@@ -1,0 +1,8 @@
+t 1.06 new physical W_s dynamic error 0.1624695348729902
+t 1.065 new physical W_s dynamic error 0.19248634975272746
+t 1.07 new physical W_s dynamic error 0.2256160685485341
+t 1.075 new physical W_s dynamic error 0.2619308404509843
+t 1.08 new physical W_s dynamic error 0.3014368697579835
+t 1.085 new physical W_s dynamic error 0.3442340849970862
+t 1.09 new physical W_s dynamic error 0.3903368176419508
+t 1.1 new physical W_s dynamic error 0.49257857845350517

@@ -1,0 +1,4 @@
+direct iv shell control J6 gap upper 1.4158777594644621e-15
+rational replay J6 1.06 positive excess (6.208833060241772e-16, 1.3812257704089668e-14)
+rational replay J6 1.1 positive excess (9.979184245514747e-16, 2.3379504582018018e-14)
+100 inversion ball support controls max error 1.7763568394002505e-15
