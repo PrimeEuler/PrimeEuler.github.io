@@ -1,0 +1,25 @@
+exact tetra face Gram 8/3 I; uniform and difference blocks 16/9 I, 8/9 I; normal probe spectrum 0x2,8/9x3
+exact row-curl Gram identity
+100 rotated q controls; spectrum max error 1.2212453270876722e-15 full oscillator eig max error 1.4210854715202004e-14 Schur max error 2.437438961788735e-15
+illustrative normalized direction r=1; zero frequencies [1.15470054 1.22474487 1.41421356]
+low-frequency c_i^2 [0.25       0.33333333 0.5       ] relative to T [0.5        0.66666667 1.        ]
+fixed-normal frequency 0.9 m_eff S,V,T [2.75438596 3.63157895 6.26315789]
+fixed-normal frequency 1.01 m_eff S,V,T [-15.58374793 -23.87562189 -48.75124378]
+fixed-normal frequency 1.2 m_eff S,V,T [ 0.24242424 -0.13636364 -1.27272727]
+fixed-normal frequency 1.3 m_eff S,V,T [ 0.51690821  0.27536232 -0.44927536]
+fixed-normal frequency 1.6 m_eff S,V,T [0.78632479 0.67948718 0.35897436]
+local delta 0.5625 common gap 0.8 1 front-speed T 1.25
+local k 0.01 low S,V,T [0.00577345 0.00707097 0.00999972] high S,V,T [1.00000938 1.00001406 1.00002813] T high/k 100.00281274170473
+local k 0.1 low S,V,T [0.0576808  0.07061095 0.09971713] high S,V,T [1.00094019 1.0014123  1.00283672] T high/k 10.028367234847098
+local k 1 low S,V,T [0.51530842 0.59087532 0.69300047] high S,V,T [1.1203975  1.19671064 1.44300047] T high/k 1.4430004681646913
+local k 10 low S,V,T [0.79721565 0.7981481  0.79907622] high S,V,T [ 7.24208399  8.85934307 12.51445073] T high/k 1.2514450734777165
+local k 100 low S,V,T [0.79997235 0.79998157 0.79999078] high S,V,T [ 72.17127807  88.39038426 125.00144005] T high/k 1.2500144005068847
+local k 1000 low S,V,T [0.79999972 0.79999982 0.79999991] high S,V,T [ 721.6880859   883.88368013 1250.000144  ] T high/k 1.2500001440000508
+local fixed freq 0.3 k² S,V,T [0.28590545 0.19060364 0.09530182]
+local fixed freq 0.79 k² S,V,T [28.32895879 18.88597253  9.44298626]
+local fixed freq 0.81 k² S,V,T [-26.90776129 -17.93850753  -8.96925376]
+local fixed freq 0.9 k² S,V,T [-1.73816471 -1.15877647 -0.57938824]
+local fixed freq 0.99 k² S,V,T [-0.11010779 -0.0734052  -0.0367026 ]
+local fixed freq 1.01 k² S,V,T [0.10357195 0.06904797 0.03452398]
+local fixed freq 1.3 k² S,V,T [2.13229714 1.42153143 0.71076571]
+local fixed freq 2.0 k² S,V,T [6.85714286 4.57142857 2.28571429]

@@ -1,0 +1,20 @@
+500 full 8D controls: eig max error 2.1316282072803006e-14 Gram complement 5.0242958677880805e-15 saturated principal error 5.0242958677880805e-15
+delta 0.25 lower gap edges (S,V; T uncoupled) [0.81649658 0.89442719] front speeds [0.70710678 0.79056942 1.        ]
+delta 0.5 lower gap edges (S,V; T uncoupled) [0.70710678 0.81649658] front speeds [0.81649658 0.8660254  1.        ]
+delta 1.0 lower gap edges (S,V; T uncoupled) [0.57735027 0.70710678] front speeds [1. 1. 1.]
+delta 1.5 lower gap edges (S,V; T uncoupled) [0.5        0.63245553] front speeds [1.15470054 1.11803399 1.        ]
+delta=1 k 0.001 S roots [5.77350077e-04 1.00000033e+00] V roots [7.07106604e-04 1.00000025e+00] T 0.001
+delta=1 k 0.01 S roots [0.00577331 1.00003333] V roots [0.00707089 1.000025  ] T 0.01
+delta=1 k 0.1 S roots [0.0575429  1.00333883] V roots [0.07053368 1.00250935] T 0.1
+delta=1 k 1 S roots [0.42837299 1.34777468] V roots [0.5411961  1.30656296] T 1
+delta=1 k 10 S roots [ 0.57542901 10.03338833] V roots [ 0.70533684 10.02509351] T 10
+delta=1 k 100 S roots [  0.57733102 100.00333339] V roots [  0.7070891  100.00250009] T 100
+delta=1 k 1000 S roots [5.77350077e-01 1.00000033e+03] V roots [7.07106604e-01 1.00000025e+03] T 1000
+delta=1 fixed frequency 0.5 k² S,V,T [2.25 0.75 0.25] propagating [ True  True  True]
+delta=1 fixed frequency 0.6 k² S,V,T [-8.64        1.64571429  0.36      ] propagating [False  True  True]
+delta=1 fixed frequency 0.7 k² S,V,T [-1.59510638 24.99        0.49      ] propagating [False  True  True]
+delta=1 fixed frequency 0.8 k² S,V,T [-0.75130435 -1.64571429  0.64      ] propagating [False False  True]
+delta=1 fixed frequency 0.9 k² S,V,T [-0.32286713 -0.49645161  0.81      ] propagating [False False  True]
+delta=1 fixed frequency 1.01 k² S,V,T [0.02985586 0.03942321 1.0201    ] propagating [ True  True  True]
+delta=1 fixed frequency 1.2 k² S,V,T [0.57253012 0.67404255 1.44      ] propagating [ True  True  True]
+symbolic determinant and inversion controls exact
