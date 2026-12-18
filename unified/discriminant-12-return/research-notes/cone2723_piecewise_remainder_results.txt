@@ -1,0 +1,9 @@
+t 1.02 n 1 piecewise remainder cap 0.000341694325
+t 1.02 n 8 piecewise remainder cap 0.000341684336
+t 1.02 n 32 piecewise remainder cap 0.000341683378
+t 1.04 n 1 piecewise remainder cap 0.001106679521
+t 1.04 n 8 piecewise remainder cap 0.001055157906
+t 1.04 n 32 piecewise remainder cap 0.001053587852
+t 1.06 n 1 piecewise remainder cap 0.004033330794
+t 1.06 n 8 piecewise remainder cap 0.003244517253
+t 1.06 n 32 piecewise remainder cap 0.003231145634

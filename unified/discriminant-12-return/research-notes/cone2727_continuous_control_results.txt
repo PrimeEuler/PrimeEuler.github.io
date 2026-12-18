@@ -1,0 +1,6 @@
+100 kernel integral identity max error 6.661338147750939e-16 max quadratic cap ratio 0.9928107556450254
+100 independent segment majorant controls max excess 5.204170427930421e-18
+exact apex Q(0) = (81/16)*(1,1,-2)
+exact rational endpoint coverage: 12 positivity slabs; 17 subunit slabs; uniform upper 0.9839299724814761
+strict crossing bracket 1/3 1.035 1.04
+strict crossing bracket 1/2 1.045 1.05

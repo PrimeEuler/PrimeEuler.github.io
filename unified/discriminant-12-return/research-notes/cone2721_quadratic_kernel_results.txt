@@ -1,0 +1,6 @@
+J 64 t 1.02 quadratic-screen remainder cap 0.001344832048
+J 64 t 1.04 quadratic-screen remainder cap 0.002818034853
+J 64 t 1.06 quadratic-screen remainder cap 0.005558155776
+J 128 t 1.02 quadratic-screen remainder cap 0.000345753659
+J 128 t 1.04 quadratic-screen remainder cap 0.001170287896
+J 128 t 1.06 quadratic-screen remainder cap 0.004479030061
