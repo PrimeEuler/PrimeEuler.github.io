@@ -1,0 +1,2 @@
+24 independent integer metric Hessian jets: exact electric/spatial double-dual split, signed product, 26-direction mixed moment PASS
+normalized cos(A,B) numerator 1-D^2; denominator sqrt((1+D^2)^2-4D^2 rho^2)

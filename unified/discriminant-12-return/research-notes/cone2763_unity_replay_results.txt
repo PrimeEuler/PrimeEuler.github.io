@@ -1,0 +1,6 @@
+orientation: 14 slabs, sin lower >.3008, nonzero A,R at unity
+signed F_s positive on [1.07,1.075]
+root transversality [1.07,1.08]: 13 slabs
+root transversality or positive exclusion [1.08,1.085]: 5 slabs
+root-free positive [1.085,1.10]: 7 slabs, radial separation lower 2.8365789309329e-05
+exactly one unity root on [1,1.10], in 1.0655 1.0792

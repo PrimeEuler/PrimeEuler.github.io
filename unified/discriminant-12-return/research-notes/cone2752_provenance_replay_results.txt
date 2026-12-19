@@ -1,0 +1,6 @@
+clean prefix bytes 4418 sha256 db08842d65fcf01cf747f208a3504b492c8cda08d735d2511aeaa7711a31da73
+unchanged G2745 replay byte-identical with archived output
+positive slabs 16 W lower 0.004069918234750262 Q lower 7.125832006140329
+monotone slabs 5 alpha lower 0.12774228194959678
+unique within [1,1.07]: 1/sqrt(2) in (1.054,1.06)
+existing unity crossing (1.064,1.085); first crossing after 1.064; uniqueness not certified
