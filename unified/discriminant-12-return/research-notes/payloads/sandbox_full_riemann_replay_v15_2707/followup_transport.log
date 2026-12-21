@@ -1,0 +1,23 @@
+=== (C) frame transport, N=48 ===
+timelike transport propagator (real parts):
+[[ 9.99538364e-01  3.54029439e-21  1.32249642e-20  3.06370723e-21]
+ [-1.27863717e-20  9.43419664e-01  1.08634443e-11  7.48208161e-12]
+ [ 4.66503037e-20 -1.33145497e-11  9.43418653e-01  4.80212929e-14]
+ [-6.00330790e-21  6.08533709e-11  1.00405970e-12  9.43605871e-01]]
+bg-Gram residual vs eta_bg: 4.118e-02
+spatial-block antisymmetric norm (rotation measure) = 4.144e-11
+time-leg leakage into spatial legs: 1.322e-20
+null ray: lambda, t, z, ||deltaGamma||, screen residuals
+lam=0.0013 t=1.061249 z=0.002040 |dG|=1.231e-02 screen gram-I max=2.354e-03 k.k=0.000e+00
+lam=0.0025 t=1.062497 z=0.004075 |dG|=1.238e-02 screen gram-I max=4.697e-03 k.k=-4.441e-16
+lam=0.0037 t=1.063743 z=0.006106 |dG|=1.245e-02 screen gram-I max=7.030e-03 k.k=1.110e-16
+lam=0.0050 t=1.064988 z=0.008132 |dG|=1.251e-02 screen gram-I max=9.351e-03 k.k=-1.110e-16
+lam=0.0063 t=1.066232 z=0.010153 |dG|=1.257e-02 screen gram-I max=1.166e-02 k.k=-1.110e-16
+lam=0.0075 t=1.067474 z=0.012169 |dG|=1.263e-02 screen gram-I max=1.396e-02 k.k=-2.220e-16
+lam=0.0088 t=1.068714 z=0.014181 |dG|=1.269e-02 screen gram-I max=1.625e-02 k.k=2.220e-16
+lam=0.0100 t=1.069953 z=0.016188 |dG|=1.275e-02 screen gram-I max=1.853e-02 k.k=1.110e-16
+transported screen at L=0.01 (coordinate comps):
+[[-2.02592638e-12  2.52254749e-15]
+ [ 9.90691096e-01  4.02593178e-12]
+ [-2.07913982e-12  9.90691550e-01]
+ [ 2.00151320e-11  2.10428587e-13]]
