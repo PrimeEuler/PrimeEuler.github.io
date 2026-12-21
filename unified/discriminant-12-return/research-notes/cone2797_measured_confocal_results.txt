@@ -1,0 +1,12 @@
+{"H": 1e-08, "k": 1.0, "active_slabs": 22, "D_minus_one": 8.2288656e-05, "x_A_over_h": 0.00016391067, "AMGM_deficit": 2.6867e-08, "cos_AB": 0.000272480317, "both_secant_products_positive": true}
+{"H": 1e-08, "k": 0.5, "active_slabs": 22, "D_minus_one": 8.2179756e-05, "x_A_over_h": 0.000163693754, "AMGM_deficit": 2.6796e-08, "cos_AB": 0.000272119693, "both_secant_products_positive": true}
+{"H": 1e-07, "k": 1.0, "active_slabs": 22, "D_minus_one": 0.000738535762, "x_A_over_h": 0.001471088464, "AMGM_deficit": 2.164102e-06, "cos_AB": 0.002447100595, "both_secant_products_positive": true}
+{"H": 1e-07, "k": 0.5, "active_slabs": 22, "D_minus_one": 0.000737446469, "x_A_over_h": 0.001468918703, "AMGM_deficit": 2.157723e-06, "cos_AB": 0.002443488616, "both_secant_products_positive": true}
+{"H": 1e-06, "k": 1.0, "active_slabs": 26, "D_minus_one": 0.006547007675, "x_A_over_h": 0.013040976439, "AMGM_deficit": 0.000170067067, "cos_AB": 0.021820010763, "both_secant_products_positive": true}
+{"H": 1e-06, "k": 0.5, "active_slabs": 26, "D_minus_one": 0.006536088972, "x_A_over_h": 0.013019227487, "AMGM_deficit": 0.000169500285, "cos_AB": 0.021783381255, "both_secant_products_positive": true}
+{"H": 1.5e-06, "k": 1.0, "active_slabs": 28, "D_minus_one": 0.009403583742, "x_A_over_h": 0.018730986751, "AMGM_deficit": 0.000350849865, "cos_AB": 0.031389578483, "both_secant_products_positive": true}
+{"H": 1.5e-06, "k": 0.5, "active_slabs": 28, "D_minus_one": 0.009387187409, "x_A_over_h": 0.018698326916, "AMGM_deficit": 0.00034962743, "cos_AB": 0.031334846798, "both_secant_products_positive": true}
+{"H": 1e-05, "k": 1.0, "active_slabs": 28, "D_minus_one": 0.054944904652, "x_A_over_h": 0.112795543579, "AMGM_deficit": 0.012722834652, "cos_AB": 0.184324853117, "both_secant_products_positive": true}
+{"H": 1e-05, "k": 0.5, "active_slabs": 28, "D_minus_one": 0.054825691494, "x_A_over_h": 0.112550812734, "AMGM_deficit": 0.012667685447, "cos_AB": 0.183759932507, "both_secant_products_positive": true}
+{"H": 1.5e-05, "k": 1.0, "active_slabs": 28, "D_minus_one": 0.082726612029, "x_A_over_h": 0.172212921723, "AMGM_deficit": 0.029657290409, "cos_AB": 0.27651593841, "both_secant_products_positive": true}
+{"H": 1.5e-05, "k": 0.5, "active_slabs": 28, "D_minus_one": 0.082524693012, "x_A_over_h": 0.171760546816, "AMGM_deficit": 0.029501685443, "cos_AB": 0.275658592308, "both_secant_products_positive": true}

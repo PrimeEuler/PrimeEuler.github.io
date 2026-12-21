@@ -1,0 +1,13 @@
+H 0.001 raw_free shift/H 0.8334843695227273 expected 0.8333333333333334 tagged shift 0.0013334843695227278
+H 0.001 freq_free shift/H -0.49976015098532334 expected -0.5 tagged shift 2.3984901467710706e-07
+H 0.001 freq_fixed shift/H -1.066033150545889 expected -1.0666666666666667 tagged shift -0.0005660331505458888
+H 0.001 stagger_fixed shift/H -0.49936382399029533 expected -0.5 tagged shift 6.361760097051139e-07
+H 0.0001 raw_free shift/H 0.8333484437020311 expected 0.8333333333333334 tagged shift 0.0001333348443701976
+H 0.0001 freq_free shift/H -0.49997600153381394 expected -0.5 tagged shift 2.3998466130992213e-09
+H 0.0001 freq_fixed shift/H -1.0666032715313245 expected -1.0666666666666667 tagged shift -5.666032715313796e-05
+H 0.0001 stagger_fixed shift/H -0.4999363382654498 expected -0.5 tagged shift 6.366173449512402e-09
+H 1e-05 raw_free shift/H 0.8333348441247334 expected 0.8333333333333334 tagged shift 1.3333348441252335e-05
+H 1e-05 freq_free shift/H -0.4999976001660022 expected -0.5 tagged shift 2.399834497790465e-11
+H 1e-05 freq_fixed shift/H -1.066660326949631 expected -1.0666666666666667 tagged shift -5.6666032694913104e-06
+H 1e-05 stagger_fixed shift/H -0.4999936335750576 expected -0.5 tagged shift 6.366425442383417e-11
+all manufactured center-only timing controls PASS; no full-field signed displacement inferred
