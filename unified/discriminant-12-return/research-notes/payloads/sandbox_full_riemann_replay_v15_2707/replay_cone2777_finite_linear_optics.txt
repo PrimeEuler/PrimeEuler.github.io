@@ -1,0 +1,5 @@
+optical affine L 1e-07 comoving r<= 2e-07 W drift 3.8123546897406964e-06 M drift 4.2646813080920326e-05 per-screen shear error 9.351273554132205e-05 W reconstruction err <= per-screen bound
+timelike proper L 1e-06 B Frobenius error 4.18037425e-05
+1.06 finite first-order estimated S > 7.986134050165727e-05
+1.085 finite first-order estimated S < -4.5539651913224696e-05
+36 independent first-order optical Green controls max bg/normalized shear discrepancies 2.914335439641036e-16 4.529709940470639e-14
