@@ -1,0 +1,2 @@
+12 reciprocal beam manufactured controls: max bg error 2.7755575615628914e-17 max normalized error 4.310773960014558e-12
+exact common conformal kernel mass 1, time moment H/2, second moment 3H^2/10; static mixed cancellation PASS

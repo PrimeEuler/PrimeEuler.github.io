@@ -1,0 +1,51 @@
+1.06 H 1.2e-05 L 1.272e-05 mirror fixed S enclosure 5.0543658e-05 0.0002807757
+1.085 H 1.2e-05 L 1.302e-05 mirror fixed S enclosure -0.000476853784 -1.230334e-05
+paired sign True
+1.06 H 1.2e-05 L 1.272e-05 mirror free S enclosure 5.0648349e-05 0.000280671042
+1.085 H 1.2e-05 L 1.302e-05 mirror free S enclosure -0.000476626344 -1.2530723e-05
+paired sign True
+1.06 H 1.4e-05 L 1.484e-05 mirror fixed S enclosure 4.3953892e-05 0.000287365449
+1.085 H 1.4e-05 L 1.519e-05 mirror fixed S enclosure -0.000484713803 -4.443349e-06
+paired sign True
+1.06 H 1.4e-05 L 1.484e-05 mirror free S enclosure 4.4076694e-05 0.000287242693
+1.085 H 1.4e-05 L 1.519e-05 mirror free S enclosure -0.000484447633 -4.709442e-06
+paired sign True
+1.06 H 1.5e-05 L 1.59e-05 mirror fixed S enclosure 4.065881e-05 0.000290660522
+1.085 H 1.5e-05 L 1.6275e-05 mirror fixed S enclosure -0.000488644075 -5.13093e-07
+paired sign True
+1.06 H 1.5e-05 L 1.59e-05 mirror free S enclosure 4.0790737e-05 0.000290528647
+1.085 H 1.5e-05 L 1.6275e-05 mirror free S enclosure -0.000488358452 -7.98627e-07
+paired sign True
+1.06 H 1.6e-05 L 1.696e-05 mirror fixed S enclosure 3.7363593e-05 0.000293955729
+1.085 H 1.6e-05 L 1.736e-05 mirror fixed S enclosure -0.000492574522 3.417338e-06
+paired sign False
+1.06 H 1.6e-05 L 1.696e-05 mirror free S enclosure 3.7504693e-05 0.000293814688
+1.085 H 1.6e-05 L 1.736e-05 mirror free S enclosure -0.000492269389 3.112305e-06
+paired sign False
+1.06 H 2e-05 L 2.12e-05 mirror fixed S enclosure 2.748309e-05 0.000303836186
+1.085 H 2e-05 L 2.17e-05 mirror fixed S enclosure -0.000504388805 1.5231543e-05
+paired sign False
+1.06 H 2e-05 L 2.12e-05 mirror free S enclosure 2.7660784e-05 0.000303658584
+1.085 H 2e-05 L 2.17e-05 mirror free S enclosure -0.000504005785 1.484868e-05
+paired sign False
+1.064 H 1e-06 L 1.064e-06 mirror fixed S enclosure 9.097309e-06 0.000201756282
+1.08 H 1e-06 L 1.08e-06 mirror fixed S enclosure -0.000316244952 -3.236062e-06
+paired sign True
+1.064 H 1e-06 L 1.064e-06 mirror free S enclosure 9.107111e-06 0.000201746481
+1.08 H 1e-06 L 1.08e-06 mirror free S enclosure -0.000316228711 -3.252303e-06
+paired sign True
+1.064 H 1.5e-06 L 1.596e-06 mirror fixed S enclosure 6.920655e-06 0.000203932936
+1.08 H 1.5e-06 L 1.62e-06 mirror fixed S enclosure -0.000318895899 -5.85116e-07
+paired sign True
+1.064 H 1.5e-06 L 1.596e-06 mirror free S enclosure 6.935377e-06 0.000203918214
+1.08 H 1.5e-06 L 1.62e-06 mirror free S enclosure -0.000318871515 -6.09499e-07
+paired sign True
+1.064 H 2e-06 L 2.128e-06 mirror fixed S enclosure 4.532671e-06 0.000206320919
+1.08 H 2e-06 L 2.16e-06 mirror fixed S enclosure -0.000321803373 2.322357e-06
+paired sign False
+1.064 H 2e-06 L 2.128e-06 mirror free S enclosure 4.55233e-06 0.000206301261
+1.08 H 2e-06 L 2.16e-06 mirror free S enclosure -0.000321770827 2.289812e-06
+paired sign False
+1.06 H 1.2e-05 L 1.272e-05 mirror fixed S enclosure 5.0543658e-05 0.0002807757
+1.085 H 1.2e-05 L 1.302e-05 mirror fixed S enclosure -0.000476853784 -1.230334e-05
+paired sign True
