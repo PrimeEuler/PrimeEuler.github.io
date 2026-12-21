@@ -1,0 +1,8 @@
+J 7 omitted pair upper 0.112873968387 clock tail absolute upper 0.031604711149
+J 11 omitted pair upper 0.063412915839 clock tail absolute upper 0.017755616435
+J 15 omitted pair upper 0.03380066373 clock tail absolute upper 0.009464185845
+J 23 omitted pair upper 0.010988684021 clock tail absolute upper 0.003076831526
+J 47 omitted pair upper 0.001998382549 clock tail absolute upper 0.000559547114
+J 95 omitted pair upper 0.000422083509 clock tail absolute upper 0.000118183383
+J 255 omitted pair upper 5.4682921e-05 clock tail absolute upper 1.5311218e-05
+No sign certification for x-y clock difference; finest sampled bands change sign.

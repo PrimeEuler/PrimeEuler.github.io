@@ -1,0 +1,2 @@
+36 complex SVT metric jets (72 real metric jets) max ADM vs direct Riemann error 2.929642751054232e-14
+corrected Weyl control max 7.944109290391274e-15
