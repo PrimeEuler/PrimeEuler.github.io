@@ -1,0 +1,8 @@
+trE, trE_s, delta trH, delta trH_s, mixed M norm upper 0.601031146661 19.591804524863 6.210655182157 78.265599480362 9.047160023141
+x_inf radius 0.002 mixed center difference 0.294034277641
+x_inf radius 0.001 mixed center difference 0.149673855492
+x_inf radius 0.0001 mixed center difference 0.016801545382
+x_inf radius 1e-05 mixed center difference 0.001830937671
+x_inf radius 1e-06 mixed center difference 0.00019816431
+x_inf radius 1e-07 mixed center difference 2.1825731e-05
+x_inf radius 1e-08 mixed center difference 2.33327e-06
