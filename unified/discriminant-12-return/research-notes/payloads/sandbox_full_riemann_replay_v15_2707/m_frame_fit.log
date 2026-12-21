@@ -1,0 +1,5 @@
+400 modes: max |M_mine - M_ADM| raw = 1.856e-05
+           after predicted frame terms = 4.760e-06
+free coefficients (x/t^2 units absorbed): [3.08303811+6.40683843e-20j 1.59120947-4.33680869e-19j
+ 1.30481133+1.08420217e-19j]  predicted: 2sqrt3=3.4641, sqrt3=1.7321, 1.0 (S3 as built)
+free-fit residual max: 4.948031798845143e-06
