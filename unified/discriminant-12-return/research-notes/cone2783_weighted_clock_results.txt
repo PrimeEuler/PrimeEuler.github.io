@@ -1,0 +1,43 @@
+exact normalized spatial second moments fixed L^2/10, free 11 L^2/40
+1.06 0.001 fixed Berr up 0.000477091228 S enclosure 4.6742099e-05 0.000284577305
+1.085 0.001 fixed Berr up 0.000617066063 S enclosure -0.000503193916 1.403687e-05
+paired sign certificate False
+1.06 0.001 free Berr up 0.000400034421 S enclosure 5.263264e-05 0.000278686764
+1.085 0.001 free Berr up 0.000470091756 S enclosure -0.000487909707 -1.247339e-06
+paired sign certificate True
+1.06 0.0009 fixed Berr up 0.000423860911 S enclosure 5.0812513e-05 0.000280506891
+1.085 0.0009 fixed Berr up 0.000549825678 S enclosure -0.000496196067 7.039021e-06
+paired sign certificate False
+1.06 0.0009 free Berr up 0.000343547195 S enclosure 5.6943213e-05 0.000274376191
+1.085 0.0009 free Berr up 0.000406586211 S enclosure -0.000481318981 -7.838065e-06
+paired sign certificate True
+1.06 0.0008 fixed Berr up 0.000372036062 S enclosure 5.4770009e-05 0.000276549395
+1.085 0.0008 fixed Berr up 0.000483993557 S enclosure -0.000489353539 1.96493e-07
+paired sign certificate False
+1.06 0.0008 free Berr up 0.00029085643 S enclosure 6.0958324e-05 0.00027036108
+1.085 0.0008 free Berr up 0.000346879924 S enclosure -0.000475129906 -1.402714e-05
+paired sign certificate True
+1.06 0.00075 fixed Berr up 0.000346428047 S enclosure 5.6723528e-05 0.000274595876
+1.085 0.00075 fixed Berr up 0.000451382954 S enclosure -0.000485967234 -3.189812e-06
+paired sign certificate True
+1.06 0.00075 free Berr up 0.000265955994 S enclosure 6.285384e-05 0.000268465564
+1.085 0.00075 free Berr up 0.000318472776 S enclosure -0.000472187761 -1.6969285e-05
+paired sign certificate True
+1.06 0.0007 fixed Berr up 0.000320873275 S enclosure 5.8671679e-05 0.000272647726
+1.085 0.0007 fixed Berr up 0.000418826295 S enclosure -0.000482588653 -6.568393e-06
+paired sign certificate True
+1.06 0.0007 free Berr up 0.000242018855 S enclosure 6.4674858e-05 0.000266644546
+1.085 0.0007 free Berr up 0.000291029624 S enclosure -0.000469346991 -1.9810055e-05
+paired sign certificate True
+1.06 0.0006 fixed Berr up 0.000270817833 S enclosure 6.2483836e-05 0.000268835568
+1.085 0.0006 fixed Berr up 0.000354769174 S enclosure -0.000475947286 -1.320976e-05
+paired sign certificate True
+1.06 0.0006 free Berr up 0.000197034113 S enclosure 6.8093971e-05 0.000263225433
+1.085 0.0006 free Berr up 0.000239034954 S enclosure -0.000463968907 -2.5188139e-05
+paired sign certificate True
+1.06 0.0005 fixed Berr up 0.000222167858 S enclosure 6.6184153e-05 0.000265135251
+1.085 0.0005 fixed Berr up 0.000292120317 S enclosure -0.000469459865 -1.9697181e-05
+paired sign certificate True
+1.06 0.0005 free Berr up 0.000155901137 S enclosure 7.1216784e-05 0.00026010262
+1.085 0.0005 free Berr up 0.000190894846 S enclosure -0.000458994341 -3.0162705e-05
+paired sign certificate True
