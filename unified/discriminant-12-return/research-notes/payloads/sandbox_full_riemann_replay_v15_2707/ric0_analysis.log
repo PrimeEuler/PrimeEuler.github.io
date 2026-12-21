@@ -1,0 +1,11 @@
+Bv: integral vs G2775 algebraic constraint: max abs dev = 8.485e-22 (scale 2.919e-06, rel 2.907e-16)
+Ric0perp least squares over candidate structures:
+   Bv/t^2           -2.813735 +0.000000j
+   k^2 Bv/t^2       -1.360301 -0.000000j
+   Fperp/t^4        -0.838194 +0.000000j
+   v_s_perp/t^2     -0.107540 -0.000000j
+   bp/t             -0.000000 +0.000000j
+   k^2 bp/t         +0.000000 +0.000000j
+   residual max = 2.604e-18   |Ric0perp| max = 9.742e-06
+G2775 form -(3/2)k^2 Bv/t^2 alone: max dev = 7.793e-06 (rel 1.476e+00)
+with -Bv: max dev = 1.188e-05
