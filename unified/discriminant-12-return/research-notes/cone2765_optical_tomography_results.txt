@@ -1,0 +1,3 @@
+24 independent exact Hessian jets, 144 bidirectional screen pairs (72 axial, 72 rotated): PASS
+nonzero odd mixed channels: 144 /144
+all STF Weyl reconstructions, Ricci split and squared singular values {4,6}: PASS

@@ -1,0 +1,3 @@
+1.06 S interval 9.007106001975304e-05 0.00024124834407260442 A/B norm max 0.03768999071 absolute error cap 1.5105996284e-05 measured S interval 7.496506373575304e-05 0.0002563543403566044
+1.085 S interval -0.000429708363256523 -5.944868273122912e-05 A/B norm max 0.05135909943 absolute error cap 2.0573639772e-05 measured S interval -0.000450282003028523 -3.887504295922912e-05
+signs separated under epsW,epsB <= 1e-4 (Frobenius); stacked optical STF2 error <= 2e-4 suffices for epsW

@@ -1,0 +1,7 @@
+paired product identities, AM-GM deficit and D overlay: symbolic PASS
+780 exact root-pair controls with opposite signs: PASS
+n 1 q_A 1 q_R 1 deficit 0
+n 2 q_A 1/2 q_R 3/2 deficit 1/4
+n 3 q_A 1/3 q_R 5/3 deficit 4/9
+n 4 q_A 1/4 q_R 7/4 deficit 9/16
+n 9 q_A 1/9 q_R 17/9 deficit 64/81

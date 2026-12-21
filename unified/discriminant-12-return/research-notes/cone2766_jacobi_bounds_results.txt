@@ -1,0 +1,3 @@
+128 numerical Jacobi controls (64 timelike, 64 optical): PASS
+largest error/bound timelike / optical: [np.float64(0.9986332069951996), np.float64(0.9986576074695839)]
+analytic bound: omega(L)+M^2 L^2 cosh(sqrt(M)L)/12 timelike, /20 optical

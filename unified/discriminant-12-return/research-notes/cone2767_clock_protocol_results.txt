@@ -1,0 +1,13 @@
+e -2.0 L 0.1 supported -2.0182172460 free -2.0643913008 maxerr 0.0643913
+e -2.0 L 0.05 supported -2.0045134386 free -2.0156449053 maxerr 0.0156449
+e -2.0 L 0.025 supported -2.0011258378 free -2.0038839883 maxerr 0.00388399
+e -2.0 L 0.0125 supported -2.0002813023 free -2.0009693107 maxerr 0.000969311
+e 0.0 L 0.1 supported 0.0000000000 free 0.0000000000 maxerr 0
+e 0.0 L 0.05 supported 0.0000000000 free 0.0000000000 maxerr 0
+e 0.0 L 0.025 supported 0.0000000000 free 0.0000000000 maxerr 0
+e 0.0 L 0.0125 supported 0.0000000000 free 0.0000000000 maxerr 0
+e 3.0 L 0.1 supported 2.9602087674 free 2.8678082581 maxerr 0.132192
+e 3.0 L 0.05 supported 2.9899199714 free 2.9656019868 maxerr 0.034398
+e 3.0 L 0.025 supported 2.9974715715 free 2.9913113962 maxerr 0.0086886
+e 3.0 L 0.0125 supported 2.9993673640 free 2.9978222019 maxerr 0.0021778
+both calibrated coefficients converge; numerical toy control only
