@@ -1,0 +1,10 @@
+r 0.0001 screened W displacement cap 1.15884e-06
+r 0.0002 screened W displacement cap 3.162192e-06
+r 0.0004 screened W displacement cap 9.702437e-06
+r 0.001 screened W displacement cap 4.5820927e-05
+r 0.002 screened W displacement cap 0.000166341483
+r 0.003 screened W displacement cap 0.000355769599
+r 0.005 screened W displacement cap 0.000927071785
+r 0.01 screened W displacement cap 0.003384186509
+r 0.02 screened W displacement cap 0.012240126793
+r 0.05 screened W displacement cap 0.065541340724

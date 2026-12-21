@@ -1,0 +1,3 @@
+inversion-symmetric static shift g_0y=a x^2 z: both opposite-ray optical matrices = a lambda [[0,1],[1,0]]; exact linearized control PASS
+72 two-length Richardson Jacobi error bound numerical controls PASS
+optical linearized counterexample has raw estimator a L/2; two-length combination removes it
