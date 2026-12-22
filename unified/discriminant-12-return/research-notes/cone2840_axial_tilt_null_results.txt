@@ -1,0 +1,9 @@
+N rank 3 3-readout tilt determinant a*r four-readout tilt-null row Matrix([[-1, 1, -a, -r]])
+static C plus: (2*D**4*h**3 - 3*D**2*L**2*h + 8*D**2*h**3 + 2*L**3 + 3*L**2*h - 2*h**3)/3
+static C cross: 2*D*h*(D**4*h**2 - 6*D**2*L*h - 6*D**2*h**2 + 3*L**2 + 6*L*h + 5*h**2)/3
+omega 0.0 D=2 C plus/cross [48.41666667+0.j 19.5       +0.j] whitened singular values [17.9193662  6.9887877] estimator noise gain [0.05580555 0.14308633]
+omega 0.002 D=2 C plus/cross [48.40349024-1.12573002j 19.49272377-0.54906282j] whitened singular values [17.91933821  6.98896812] estimator noise gain [0.05580563 0.14308264]
+omega 0.02 D=2 C plus/cross [47.10504925-11.15530466j 18.77623691 -5.42925857j] whitened singular values [17.91656835  7.00679667] estimator noise gain [0.05581426 0.14271857]
+omega 0.1 D=2 C plus/cross [19.11104458-44.24940047j  3.62948193-20.26792399j] whitened singular values [17.85005609  7.41972908] estimator noise gain [0.05602223 0.13477581]
+omega 0.4 D=2 C plus/cross [-1.57805669+45.40949586j 13.43785749+27.51863838j] whitened singular values [16.95884773 11.30105802] estimator noise gain [0.05896627 0.08848729]
+max integral error 8.589309868000576e-14 max synthetic arbitrary tilt/launch/translation cancellation error 6.759498770648678e-14

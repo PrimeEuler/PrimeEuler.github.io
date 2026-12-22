@@ -1,0 +1,8 @@
+Exact Ricci tensor Matrix([[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]])
+Transverse electric curvature at X=0 Matrix([[A(u), B(u)], [B(u), -A(u)]])
+Magnetic curvature (specified epsilon convention) Matrix([[-B(u), A(u), 0], [A(u), B(u), 0], [0, 0, 0]])
+forward transverse z drift static A*(-20*D**4*h**3/3 - 8*D**2*h**3/3 + 4*L**3/3 + 4*L**2*h - 4*h**3/3) + B*(4*D**5*h**3/3 - 8*D**3*h**3 + 4*D*L**2*h + 16*D*L*h**2 + 20*D*h**3/3)
+focal z drift static = half exit -2*(5*A*D**4*h**3 + 2*A*D**2*h**3 - A*L**3 - 3*A*L**2*h + A*h**3 - B*D**5*h**3 + 6*B*D**3*h**3 - 3*B*D*L**2*h - 12*B*D*L*h**2 - 5*B*D*h**3)/3
+cross odd normalized Z (= (1+D²)z_odd/D) 4*h*(D**2 + 1)*(D**4*h**2 - 6*D**2*h**2 + 3*L**2 + 12*L*h + 5*h**2)/3
+static exit axial slope zprime = 0
+static focal axial slope zprime = -4*A*D**2*h**2 + A*L**2 + 4*B*D*L*h

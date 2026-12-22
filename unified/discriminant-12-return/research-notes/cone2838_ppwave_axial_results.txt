@@ -1,0 +1,12 @@
+Static focal = half exit = direct half-return clock; exit axial angle zero (both polarizations)
+omega 0.0 column norms [763.06755744 584.06977323] normalized singular values [1. 1.] D=2 cross [focus,exit,exit angle,focus angle] [ 69.5+0.j 139. +0.j   0. +0.j  20. +0.j]
+omega 0.002 column norms [763.08656437 584.10138255] normalized singular values [1. 1.] D=2 cross [focus,exit,exit angle,focus angle] [6.94998566e+01-0.04512466j 1.39008068e+02+0.60594193j
+ 4.54780102e-03+0.37896523j 1.99998281e+01-0.05049956j]
+omega 0.02 column norms [764.95861829 587.2114413 ] normalized singular values [1. 1.] D=2 cross [focus,exit,exit angle,focus angle] [ 69.48566499-0.45090611j 139.8037939 +6.00205657j
+   0.45281371+3.75531759j  19.98281761-0.50455612j]
+omega 0.1 column norms [804.98461698 652.44290499] normalized singular values [1. 1.] D=2 cross [focus,exit,exit angle,focus angle] [ 69.14559371 -2.2135869j  157.34614317+23.4253778j
+  10.18032631+14.88054171j  19.57597017 -2.47000292j]
+omega 0.4 column norms [856.91612364 784.65135022] normalized singular values [1. 1.] D=2 cross [focus,exit,exit angle,focus angle] [ 64.73568106 -6.59625093j 185.00813519-73.82122097j
+  20.19651659-22.04825495j  14.45871542 -7.02988644j]
+exit angle imag/omega 0.0001 189.49995653260703 expected (189.5+0j)
+exit angle imag/omega 5e-05 189.49998913315127 expected (189.5+0j)
