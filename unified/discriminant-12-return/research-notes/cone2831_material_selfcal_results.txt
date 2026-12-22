@@ -1,0 +1,59 @@
+normal chart geodesic, radial Gauss lemma, 2D metric and uniform-gradient flat spatial metric PASS
+direct optical metric vs transformed worldtube endpoints exactly agree
+normal-frame coordinate time coefficients [(2*D**4*f**3 - 4*D**2*L*f**2 - L**3 - 2*f**3)/3, 2*D*f*(D**4*f**2 - 6*D**2*f**2 - 3*L**2 + 5*f**2)/3, 4*D**2*f**2*(3*D**2*f - 4*L - 5*f)/3]
+same launch-clock half-trip coefficients [2*(D**4*f**3 - 2*D**2*L*f**2 + L**3 + 3*L**2*f - f**3)/3, 2*D*f*(D**4*f**2 - 6*D**2*f**2 + 3*L**2 + 12*L*f + 5*f**2)/3, 4*D**2*f**2*(3*D**2*f - L + f)/3, 2*L*(L + 2*f), 4*D*f*(L + 2*f)]
+exact elastic equilibrium including metric prestrain, clamped boundary PASS
+coefficients (deviatoric, trace, uniform) m/(4*lam + 12*mu) (lam/3 + m/2 - mu/3)/(8*lam + 16*mu) m/(2*lam + 6*mu)
+metric prestrain stress divergence Matrix([[-X*(A + C)*(lam - mu)/3], [-Y*(A + C)*(lam - mu)/3]])
+direct six-parameter Navier polynomial solve PASS
+three signed magnitudes sqrt(2),sqrt(3),sqrt(5) exact focal inversion PASS; input relative angle included
+odd normalized focal -(2*A*f**3*q**3 + 2*A*f**3*q**2 - 2*A*f**3*q - 2*A*f**3 + 6*C*L*f**2*q**2 + 12*C*L*f**2*q + 6*C*L*f**2 - 8*C*f**3*q**3 - 8*C*f**3*q**2 + 8*C*f**3*q + 8*C*f**3 - 3*a)/3
+even normalized focal (-3*B*L**2*f*q**2 - 6*B*L**2*f*q - 3*B*L**2*f + 5*B*f**3*q**4 - 8*B*f**3*q**3 - 26*B*f**3*q**2 - 8*B*f**3*q + 5*B*f**3 - 3*b*q + 3*b + 3*f*q**2*tilt + 6*f*q*tilt + 3*f*tilt)/(3*f*(q + 1)**2)
+exact focal-only obstruction: column (4A+C) = 2L column uniform X gradient
+equal-scale timing identically cancels both gradients; coordinate inversion symmetry
+f,g 1/2 1/2 channels (0,) rank nuisance+uniform gradient 5 tidal increment 2
+f,g 1/2 1/2 channels (1, 2) rank nuisance+uniform gradient 8 tidal increment 3
+f,g 1/2 1/2 channels (3,) rank nuisance+uniform gradient 4 tidal increment 3
+f,g 1/2 1/2 channels (1, 2, 3) rank nuisance+uniform gradient 10 tidal increment 3
+f,g 1/2 1/2 channels (0, 1, 2, 3) rank nuisance+uniform gradient 12 tidal increment 3
+f,g 1/4 1/4 channels (0,) rank nuisance+uniform gradient 5 tidal increment 2
+f,g 1/4 1/4 channels (1, 2) rank nuisance+uniform gradient 8 tidal increment 3
+f,g 1/4 1/4 channels (3,) rank nuisance+uniform gradient 4 tidal increment 3
+f,g 1/4 1/4 channels (1, 2, 3) rank nuisance+uniform gradient 10 tidal increment 3
+f,g 1/4 1/4 channels (0, 1, 2, 3) rank nuisance+uniform gradient 12 tidal increment 3
+f,g 1/2 1/4 channels (0,) rank nuisance+uniform gradient 5 tidal increment 2
+f,g 1/2 1/4 channels (1, 2) rank nuisance+uniform gradient 8 tidal increment 3
+f,g 1/2 1/4 channels (3,) rank nuisance+uniform gradient 6 tidal increment 2
+f,g 1/2 1/4 channels (1, 2, 3) rank nuisance+uniform gradient 10 tidal increment 3
+f,g 1/2 1/4 channels (0, 1, 2, 3) rank nuisance+uniform gradient 12 tidal increment 3
+isotropic high coefficient matrix Matrix([[4*f**3/3, 0, -8*f**2*(3*L + 2*f)/3], [-4*f**3/3, 0, 16*f**3/3], [0, -20*f**3/3, 0], [0, 4*f**3/3, 0]]) even determinant -32*L*f**5/3
+normal coordinate high coefficient matrix Matrix([[2*f**2*(-2*L + f)/3, 0, -8*f**2*(2*L + f)/3], [2*f**3/3, 0, 4*f**3], [0, -10*f**3/3, 0], [0, 2*f**3/3, 0]]) even determinant 8*f**5*(-2*L + 5*f)/9
+proper half-trip high coefficient matrix Matrix([[2*f**2*(-2*L + f)/3, 0, 4*f**2*(-L + 4*f)/3], [2*f**3/3, 0, 4*f**3], [0, -10*f**3/3, 0], [0, 2*f**3/3, 0]]) even determinant -8*f**5*(5*L + f)/9
+proper-half-trip dimensionless inverse on e2,e3,o3 Matrix([[-9/(2*(5*L + f)), 3*(-L + 4*f)/(2*f*(5*L + f)), 0], [0, 0, 3/(2*f)], [3/(4*(5*L + f)), -3*(-2*L + f)/(4*f*(5*L + f)), 0]])
+old estimator applied to new proper data (dimensionless cross-talk) Matrix([[-(-L + 4*f)/(6*L), 0, -7*(L + 2*f)/(3*L)], [0, 1/2, 0], [-(-L + f)/(6*L), 0, -(-L + 7*f)/(6*L)]])
+exact dimensionless injection/recovery incl 10 flat nuisances, 2 gradients and clock bias: Matrix([[1/28, -1/22, 3/52]])
+elastic correction high coefficients Matrix([[2*f**2*(4*L*b + 2*L*d + 6*b*f - 5*d*f), 0, 2*f**2*(4*L*b - 2*L*d + 6*b*f + 5*d*f)], [2*f**3*(2*b - 3*d), 0, 2*f**3*(2*b + 3*d)], [0, 12*d*f**3, 0], [0, 4*d*f**3, 0]])
+total high coeff matrix Matrix([[2*f**2*(12*L*b + 6*L*d - 2*L + 18*b*f - 15*d*f + f)/3, 0, 2*f**2*(12*L*b - 6*L*d - 2*L + 18*b*f + 15*d*f + 8*f)/3], [2*f**3*(6*b - 9*d + 1)/3, 0, 2*f**3*(2*b + 3*d + 2)], [0, 2*f**3*(18*d - 5)/3, 0], [0, 2*f**3*(6*d + 1)/3, 0]])
+even determinant 8*f**5*(144*L*b*d + 30*L*b + 3*L*d - 5*L + 72*b*d*f + 24*b*f - 12*d*f - f)/9
+odd coefficients 2*f**3*(18*d - 5)/3 2*f**3*(6*d + 1)/3
+odd two-coefficient ratio identity o2+5o3: 32*d*f**3
+physical even determinant / h^6 -(10*ell*l**2 - 11*ell*l*n + 60*ell*l - 6*ell*n**2 - 15*ell*n + 90*ell + 2*l*n + 8*l - 3*n**2 + 6*n + 24)/(3*(l + 2)*(l + 3))
+physical odd cubic / h^3 (2*l + 3*n + 6)/(3*(l + 3))
+known material ratios lam/mu,m/mu,L/h 1 10 10 rank 3
+known material ratios lam/mu,m/mu,L/h 1 1000 10 rank 3
+known material ratios lam/mu,m/mu,L/h 0 10 10 rank 3
+known material ratios lam/mu,m/mu,L/h -1/2 10 10 rank 3
+known material ratios lam/mu,m/mu,L/h 1 1 10 rank 3
+known material ratios lam/mu,m/mu,L/h 1 10 5 rank 3
+independent elastic-product nuisance rank 3 curvature quotient timing rank 1
+general shape Jacobian rigid co-motion and G2812 controls PASS
+spatial model timing agrees with G2827
+channels (1, 2, 3) nuisance rank 11 quotient rows 13 selected-minor gcd d**2 + 86032*d/383067 + 19229/1532268 witness [((0, 1, 2), 477064*(558*d + 67)*(2746*d + 287)/14730115)]
+channels (0, 1, 2, 3) nuisance rank 14 quotient rows 18 selected-minor gcd d**2 + 86032*d/383067 + 19229/1532268 witness [((0, 2, 3), 477064*(558*d + 67)*(2746*d + 287)/14730115)]
+exact unknown-material inverse external only: curvature Matrix([[1/7, -2/11, 3/13]]) d,b 5/8 5/24
+known 45-degree rotation: B_45=(C-A)/2, nonzero for distinct diagonal curvatures
+d,b response coefficients distinct from absolute material moduli; ratio map singular at d=1/2
+known in-plane isotropic curvature increment (3,) 1
+known in-plane isotropic curvature increment (1, 2, 3) 1
+known in-plane isotropic curvature increment (0, 1, 2, 3) 1
+timing-only material singular example lam/mu=1,L/h=10,m/mu= -2 + 2*sqrt(3297)/21

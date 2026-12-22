@@ -1,0 +1,8 @@
+normal chart geodesic, radial Gauss lemma, 2D metric and uniform-gradient flat spatial metric PASS
+direct optical metric vs transformed worldtube endpoints exactly agree
+normal-frame coordinate time coefficients [(2*D**4*f**3 - 4*D**2*L*f**2 - L**3 - 2*f**3)/3, 2*D*f*(D**4*f**2 - 6*D**2*f**2 - 3*L**2 + 5*f**2)/3, 4*D**2*f**2*(3*D**2*f - 4*L - 5*f)/3]
+same launch-clock half-trip coefficients [2*(D**4*f**3 - 2*D**2*L*f**2 + L**3 + 3*L**2*f - f**3)/3, 2*D*f*(D**4*f**2 - 6*D**2*f**2 + 3*L**2 + 12*L*f + 5*f**2)/3, 4*D**2*f**2*(3*D**2*f - L + f)/3, 2*L*(L + 2*f), 4*D*f*(L + 2*f)]
+exact elastic equilibrium including metric prestrain, clamped boundary PASS
+coefficients (deviatoric, trace, uniform) m/(4*lam + 12*mu) (lam/3 + m/2 - mu/3)/(8*lam + 16*mu) m/(2*lam + 6*mu)
+metric prestrain stress divergence Matrix([[-X*(A + C)*(lam - mu)/3], [-Y*(A + C)*(lam - mu)/3]])
+direct six-parameter Navier polynomial solve PASS
