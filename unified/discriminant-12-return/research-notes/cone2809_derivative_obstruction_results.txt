@@ -1,0 +1,5 @@
+exact beta sine-square integral PASS: 1/2+3(a cos a-sin a)/(2a³), >=1/4 for a>=4
+tau 0.001 manufactured positive quotient (sign reversed) 1.709772185820005
+tau 0.0001 manufactured positive quotient (sign reversed) 3.6997627642447037
+tau 1e-05 manufactured positive quotient (sign reversed) 5.753443116034496
+tau 1e-06 manufactured positive quotient (sign reversed) 7.747539654365397

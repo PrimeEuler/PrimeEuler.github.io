@@ -1,0 +1,17 @@
+exact mirror steering circle at D=1/sqrt(n), diameter n+1; secant flip/reciprocal coincidence at unity PASS
+n 1 axial normalized 0 circle axial 0 transverse squared 1 radius 1
+n 2 axial normalized -1/3 circle axial -1/2 transverse squared 2 radius 3/2
+n 3 axial normalized -1/2 circle axial -1 transverse squared 3 radius 2
+n 4 axial normalized -3/5 circle axial -3/2 transverse squared 4 radius 5/2
+n 9 axial normalized -4/5 circle axial -4 transverse squared 9 radius 5
+n 16 axial normalized -15/17 circle axial -15/2 transverse squared 16 radius 17/2
+{"H": 1e-08, "k": 1.0, "smoothed_root_error": 2.670141e-06, "raw_root_error": 6.70141e-07, "raw_steering_abs_cos_upper": 2.752898e-06, "raw_angle_from_transverse_rad_upper": 2.752906e-06}
+{"H": 1e-08, "k": 0.5, "smoothed_root_error": 2.674561e-06, "raw_root_error": 6.74561e-07, "raw_steering_abs_cos_upper": 2.771053e-06, "raw_angle_from_transverse_rad_upper": 2.771061e-06}
+{"H": 1e-07, "k": 1.0, "smoothed_root_error": 2.6697164e-05, "raw_root_error": 6.697164e-06, "raw_steering_abs_cos_upper": 2.7512221e-05, "raw_angle_from_transverse_rad_upper": 2.7512978e-05}
+{"H": 1e-07, "k": 0.5, "smoothed_root_error": 2.6741377e-05, "raw_root_error": 6.741377e-06, "raw_steering_abs_cos_upper": 2.7693856e-05, "raw_angle_from_transverse_rad_upper": 2.7694623e-05}
+{"H": 1e-06, "k": 1.0, "smoothed_root_error": 0.000216991654, "raw_root_error": 6.6991654e-05, "raw_steering_abs_cos_upper": 0.000275272617, "raw_angle_from_transverse_rad_upper": 0.000275348413}
+{"H": 1e-06, "k": 0.5, "smoothed_root_error": 0.000217435652, "raw_root_error": 6.7435652e-05, "raw_steering_abs_cos_upper": 0.000277097543, "raw_angle_from_transverse_rad_upper": 0.000277174347}
+{"H": 3e-06, "k": 1.0, "smoothed_root_error": 0.000582832442, "raw_root_error": 0.000182832442, "raw_steering_abs_cos_upper": 0.000826931223, "raw_angle_from_transverse_rad_upper": 0.000827615604}
+{"H": 3e-06, "k": 0.5, "smoothed_root_error": 0.000684301549, "raw_root_error": 0.000184301549, "raw_steering_abs_cos_upper": 0.000832463321, "raw_angle_from_transverse_rad_upper": 0.000833156893}
+{"H": 5e-06, "k": 1.0, "smoothed_root_error": 0.000805041066, "raw_root_error": 0.000305041066, "raw_steering_abs_cos_upper": 0.001380075443, "raw_angle_from_transverse_rad_upper": 0.001381982683}
+{"H": 5e-06, "k": 0.5, "smoothed_root_error": 0.000807511749, "raw_root_error": 0.000307511749, "raw_steering_abs_cos_upper": 0.00138939142, "raw_angle_from_transverse_rad_upper": 0.001391324514}

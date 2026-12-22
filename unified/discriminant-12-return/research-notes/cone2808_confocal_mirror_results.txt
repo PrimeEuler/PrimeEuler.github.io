@@ -1,0 +1,7 @@
+symbolic common focus, crossings, reflection, relay, axial projection and path-length identities PASS
+90 exact rational two-stage ray map controls PASS (algebraic, branch visibility not asserted)
+equal grid h 1/2 unity transverse 1 single pair excess 2 two pair excess 4
+equal grid h 1/4 unity transverse 1/2 single pair excess 1 two pair excess 2
+D 1/2 axial cosine -3/5 abs transverse 4/5
+D 1 axial cosine 0 abs transverse 1
+D 2 axial cosine 3/5 abs transverse 4/5
