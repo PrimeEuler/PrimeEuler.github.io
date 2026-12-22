@@ -1,0 +1,8 @@
+common frame error C: 2*D**3*h**2*kdy + D**2*(L*h*kdx + h*kex - h*kfx - h*ve + h*vf) + D*(-2*L*h*kdy - 2*h**2*kdy + 2*h*key - 2*h*kfy) - L**2*kdx - L*h*kdx + L*ve - be + bf - h*kex + h*kfx + h*ve + h*vf
+polynomial rank 4 coefficients D^0..D^3: Matrix([[1, -1, h, 0, -h, 0, h, L + h, -L**2 - L*h, 0], [0, 0, 0, -2*h, 0, 2*h, 0, 0, 0, -2*L*h - 2*h**2], [0, 0, -h, 0, h, 0, h, -h, L*h, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 2*h**2]])
+signed six-ray rank 4 augmented 6
+exact static A/B estimators Matrix([[3/(8*h**3), -3/(4*h**3), 3/(8*h**3), 3/(8*h**3), -3/(4*h**3), 3/(8*h**3)], [3*sqrt(2)/(16*h**3), -sqrt(3)/(4*h**3), 3/(16*h**3), -3*sqrt(2)/(16*h**3), sqrt(3)/(4*h**3), -3/(16*h**3)]])
+degree 1 dynamic reference nuisance spans D^0..D^3 rank 4 static increments A/B 1 1
+degree 2 dynamic reference nuisance spans D^0..D^4 rank 5 static increments A/B 0 1
+degree 3 dynamic reference nuisance spans D^0..D^5 rank 6 static increments A/B 0 0
+degree 4 dynamic reference nuisance spans D^0..D^6 rank 7 static increments A/B 0 0

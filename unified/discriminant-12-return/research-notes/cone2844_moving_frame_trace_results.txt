@@ -1,0 +1,8 @@
+N rank 3 3-readout tilt determinant a*r four-readout tilt-null row Matrix([[-1, 1, -a, -r]])
+static C plus: (2*D**4*h**3 - 3*D**2*L**2*h + 8*D**2*h**3 + 2*L**3 + 3*L**2*h - 2*h**3)/3
+static C cross: 2*D*h*(D**4*h**2 - 6*D**2*L*h - 6*D**2*h**2 + 3*L**2 + 6*L*h + 5*h**2)/3
+omega phase 0.0 0.0 max raw C 26.735613301537775 est [ 6.20776153e-10 -3.87330767e-10] expected [0. 0.] error 6.207761533332513e-10 readout max scaled err 8.479509726368548e-10
+omega phase 0.0 0.0 max raw C 36.76447441886572 est [ 0.70000005 -0.39999987] expected [ 0.7 -0.4] error 1.3273966964488793e-07 readout max scaled err 2.2556731947564275e-08
+omega phase 0.08 0.0 max raw C 96.49229420721124 est [ 0.6999992  -0.40000003] expected [ 0.7 -0.4] error 7.973703088914874e-07 readout max scaled err 2.2556731947564275e-08
+omega phase 0.4 1.1 max raw C 88.16236632325844 est [ 0.70000009 -0.39999998] expected [ 0.7 -0.4] error 8.871343382121921e-08 readout max scaled err 5.155711433797259e-08
+48 signed-ray central difference cases; worst readout error 5.155711433797259e-08 worst curvature amplitude error 7.973703088914874e-07

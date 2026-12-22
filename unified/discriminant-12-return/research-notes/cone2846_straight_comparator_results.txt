@@ -1,0 +1,14 @@
+N rank 3 3-readout tilt determinant a*r four-readout tilt-null row Matrix([[-1, 1, -a, -r]])
+static C plus: (2*D**4*h**3 - 3*D**2*L**2*h + 8*D**2*h**3 + 2*L**3 + 3*L**2*h - 2*h**3)/3
+static C cross: 2*D*h*(D**4*h**2 - 6*D**2*L*h - 6*D**2*h**2 + 3*L**2 + 6*L*h + 5*h**2)/3
+static straight position residual -A*d**3/3 + B*d**2*y slope residual -A*d**2 + 2*B*d*y
+half length 5.0 omega 0.0 straight whitened A/B gains [4.79104999e-15 7.51521354e-15] parabolic same count [0.07949813 0.1575329 ]
+half length 5.0 omega 0.002 straight whitened A/B gains [1.04582207e-02 7.18692941e-15] parabolic same count [0.07951402 0.15753272]
+half length 5.0 omega 0.02 straight whitened A/B gains [1.04552897e-01 6.75629676e-15] parabolic same count [0.08107089 0.15751441]
+half length 5.0 omega 0.1 straight whitened A/B gains [5.19221805e-01 6.31363966e-15] parabolic same count [0.11196253 0.15707124]
+half length 5.0 omega 0.4 straight whitened A/B gains [1.86531030e+00 7.51185645e-15] parabolic same count [0.28968751 0.15027628]
+half length 6.0 omega 0.0 straight whitened A/B gains [6.94099150e-15 8.97892244e-15] parabolic same count [0.07949813 0.1575329 ]
+half length 6.0 omega 0.002 straight whitened A/B gains [1.25498495e-02 8.99861626e-15] parabolic same count [0.07951402 0.15753272]
+half length 6.0 omega 0.02 straight whitened A/B gains [1.25448134e-01 9.25371826e-15] parabolic same count [0.08107089 0.15751441]
+half length 6.0 omega 0.1 straight whitened A/B gains [6.21161005e-01 8.78155352e-15] parabolic same count [0.11196253 0.15707124]
+half length 6.0 omega 0.4 straight whitened A/B gains [2.12869536e+00 7.45228940e-15] parabolic same count [0.28968751 0.15027628]

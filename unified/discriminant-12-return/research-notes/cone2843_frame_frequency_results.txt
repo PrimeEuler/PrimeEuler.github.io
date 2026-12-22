@@ -1,0 +1,66 @@
+N rank 3 3-readout tilt determinant a*r four-readout tilt-null row Matrix([[-1, 1, -a, -r]])
+static C plus: (2*D**4*h**3 - 3*D**2*L**2*h + 8*D**2*h**3 + 2*L**3 + 3*L**2*h - 2*h**3)/3
+static C cross: 2*D*h*(D**4*h**2 - 6*D**2*L*h - 6*D**2*h**2 + 3*L**2 + 6*L*h + 5*h**2)/3
+Taylor k 0 degrees 4 5 top coefficients 2*h**3/3 2*h**3/3
+Taylor k 1 degrees 6 7 top coefficients -h**4/3 h**4/6
+Taylor k 2 degrees 8 9 top coefficients -2*h**5/15 h**5/15
+Taylor k 3 degrees 10 11 top coefficients -h**6/15 h**6/30
+nuisance max degree -1 symbolic leading omega orders A/B [0, 0]
+omega 0.0 whitened A/B gains [17.9193662  6.9887877] noise inverse [0.05580555 0.14308633]
+omega 1e-05 whitened A/B gains [17.9193662  6.9887877] noise inverse [0.05580555 0.14308633]
+omega 0.0001 whitened A/B gains [17.91936613  6.98878815] noise inverse [0.05580555 0.14308632]
+omega 0.001 whitened A/B gains [17.9193592  6.9888328] noise inverse [0.05580557 0.14308541]
+omega 0.002 whitened A/B gains [17.91933821  6.98896812] noise inverse [0.05580563 0.14308264]
+omega 0.02 whitened A/B gains [17.91656835  7.00679667] noise inverse [0.05581426 0.14271857]
+omega 0.1 whitened A/B gains [17.85005609  7.41972908] noise inverse [0.05602223 0.13477581]
+omega 0.4 whitened A/B gains [16.95884773 11.30105802] noise inverse [0.05896627 0.08848729]
+nuisance max degree 3 symbolic leading omega orders A/B [0, 0]
+omega 0.0 whitened A/B gains [0.07949813 0.1575329 ] noise inverse [12.57891228  6.34788025]
+omega 1e-05 whitened A/B gains [0.07949813 0.1575329 ] noise inverse [12.57891221  6.34788025]
+omega 0.0001 whitened A/B gains [0.07949817 0.1575329 ] noise inverse [12.57890599  6.34788027]
+omega 0.001 whitened A/B gains [0.0795021  0.15753286] noise inverse [12.57828362  6.34788211]
+omega 0.002 whitened A/B gains [0.07951402 0.15753272] noise inverse [12.57639823  6.3478877 ]
+omega 0.02 whitened A/B gains [0.08107089 0.15751441] noise inverse [12.33488329  6.34862531]
+omega 0.1 whitened A/B gains [0.11196253 0.15707124] noise inverse [8.93155949 6.36653802]
+omega 0.4 whitened A/B gains [0.28968751 0.15027628] noise inverse [3.45199557 6.65441018]
+nuisance max degree 4 symbolic leading omega orders A/B [1, 0]
+omega 0.0 whitened A/B gains [0.        0.1575329] noise inverse [       inf 6.34788025]
+omega 1e-05 whitened A/B gains [2.64501010e-07 1.57532902e-01] noise inverse [3.78070391e+06 6.34788025e+00]
+omega 0.0001 whitened A/B gains [2.64501009e-06 1.57532902e-01] noise inverse [3.78070391e+05 6.34788027e+00]
+omega 0.001 whitened A/B gains [2.64500959e-05 1.57532856e-01] noise inverse [3.78070464e+04 6.34788211e+00]
+omega 0.002 whitened A/B gains [5.29001610e-05 1.57532718e-01] noise inverse [1.89035341e+04 6.34788770e+00]
+omega 0.02 whitened A/B gains [0.00052896 0.15751441] noise inverse [1890.49809669    6.34862531]
+omega 0.1 whitened A/B gains [0.0026399  0.15707124] noise inverse [378.80183938   6.36653802]
+omega 0.4 whitened A/B gains [0.01025752 0.15027628] noise inverse [97.48943361  6.65441018]
+nuisance max degree 5 symbolic leading omega orders A/B [1, 1]
+omega 0.0 whitened A/B gains [0. 0.] noise inverse [inf inf]
+omega 1e-05 whitened A/B gains [2.64501010e-07 2.65785481e-07] noise inverse [3780703.90526616 3762432.75397149]
+omega 0.0001 whitened A/B gains [2.64501009e-06 2.65785481e-06] noise inverse [378070.39125    376243.27621007]
+omega 0.001 whitened A/B gains [2.64500959e-05 2.65785423e-05] noise inverse [37807.04635883 37624.33575017]
+omega 0.002 whitened A/B gains [5.29001610e-05 5.31570498e-05] noise inverse [18903.53413977 18812.180192  ]
+omega 0.02 whitened A/B gains [0.00052896 0.00053152] noise inverse [1890.49809669 1881.38061057]
+omega 0.1 whitened A/B gains [0.0026399  0.00265206] noise inverse [378.80183938 377.06542046]
+omega 0.4 whitened A/B gains [0.01025752 0.01026574] noise inverse [97.48943361 97.4113623 ]
+nuisance max degree 6 symbolic leading omega orders A/B [2, 1]
+omega 0.0 whitened A/B gains [0. 0.] noise inverse [inf inf]
+omega 1e-05 whitened A/B gains [3.01856268e-13 2.65785481e-07] noise inverse [3.31283497e+12 3.76243275e+06]
+omega 0.0001 whitened A/B gains [3.01856267e-11 2.65785481e-06] noise inverse [3.31283498e+10 3.76243276e+05]
+omega 0.001 whitened A/B gains [3.01856223e-09 2.65785423e-05] noise inverse [3.31283546e+08 3.76243358e+04]
+omega 0.002 whitened A/B gains [1.20742435e-08 5.31570498e-05] noise inverse [8.28209235e+07 1.88121802e+04]
+omega 0.02 whitened A/B gains [1.20735333e-06 5.31524559e-04] noise inverse [828257.9549237    1881.38061057]
+omega 0.1 whitened A/B gains [3.01408205e-05 2.65205968e-03] noise inverse [33177.59709085   377.06542046]
+omega 0.4 whitened A/B gains [0.00047162 0.01026574] noise inverse [2120.33288721   97.4113623 ]
+nuisance max degree 7 symbolic leading omega orders A/B [2, 2]
+omega 0.0 whitened A/B gains [0. 0.] noise inverse [inf inf]
+omega 1e-05 whitened A/B gains [3.01856268e-13 3.07983485e-13] noise inverse [3.31283497e+12 3.24692735e+12]
+omega 0.0001 whitened A/B gains [3.01856267e-11 3.07983484e-11] noise inverse [3.31283498e+10 3.24692735e+10]
+omega 0.001 whitened A/B gains [3.01856223e-09 3.07983434e-09] noise inverse [3.31283546e+08 3.24692789e+08]
+omega 0.002 whitened A/B gains [1.20742435e-08 1.23193312e-08] noise inverse [82820923.50146446 81173237.79616441]
+omega 0.02 whitened A/B gains [1.20735333e-06 1.23185189e-06] noise inverse [828257.95484875 811785.90096267]
+omega 0.1 whitened A/B gains [3.01408205e-05 3.07471095e-05] noise inverse [33177.59709071 32523.38240487]
+omega 0.4 whitened A/B gains [0.00047162 0.00047981] noise inverse [2120.33288721 2084.17471356]
+frequency-adaptive recovery omega 0.0 error 9.268367628417248e-15
+frequency-adaptive recovery omega 0.002 error 2.217759071543994e-14
+frequency-adaptive recovery omega 0.02 error 3.112617963265005e-14
+frequency-adaptive recovery omega 0.1 error 3.035642925007127e-14
+frequency-adaptive recovery omega 0.4 error 8.527468680459504e-15
