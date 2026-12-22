@@ -1,0 +1,12 @@
+all exact implicit intersection, vector reflection and Fermat derivative controls PASS
+focal_miss (-D**4*al*f + D**4*f*th - 2*D**2*al*f - D**2*b + 2*D**2*f*th + 2*D*a - al*f + b + f*th)/(D**2 + 1)
+output_angle (-2*A*D + B*D**2 - B + D**4*TH*g - D**4*al*f + D**4*f*th + 2*D**2*TH*g - 2*D**2*al*f - D**2*b + 2*D**2*f*th + 2*D*a + TH*g - al*f + b + f*th)/(g*(D**2 + 1)**2)
+output_intercept_x0 -(4*A*D**3*f - 3*B*D**4*f - B*f + D**6*TH*f*g + 2*D**6*al*f**2 + 2*D**6*al*f*g - 2*D**6*f**2*th - 3*D**6*f*g*th - 2*D**5*df*g + 2*D**5*dg*f + 3*D**4*TH*f*g + 4*D**4*al*f**2 + 4*D**4*al*f*g + 2*D**4*b*f - D**4*b*g - 4*D**4*f**2*th - 7*D**4*f*g*th + D**4*g*z - 4*D**3*a*f - 4*D**3*df*g + 4*D**3*dg*f + 3*D**2*TH*f*g + 2*D**2*al*f**2 + 2*D**2*al*f*g - 2*D**2*b*f - 2*D**2*b*g - 2*D**2*f**2*th - 5*D**2*f*g*th + 2*D**2*g*z - 2*D*df*g + 2*D*dg*f + TH*f*g - b*g - f*g*th + g*z)/(f*(D**2 + 1)**2)
+path_excess -2*(-A + B*D - D**3*TH*g - D**3*f*th - D**2*df - D**2*dg - D*TH*g - D*b - D*f*th + a - df - dg)/(D**2 + 1)
+response rows for (a, b, th, df, A, B, TH, dg, z, al)
+[2*D/(D**2 + 1), -(D - 1)*(D + 1)/(D**2 + 1), f*(D**2 + 1), 0, 0, 0, 0, 0, 0, -f*(D**2 + 1)]
+[2*D/(g*(D**2 + 1)**2), -(D - 1)*(D + 1)/(g*(D**2 + 1)**2), f/g, 0, -2*D/(g*(D**2 + 1)**2), (D - 1)*(D + 1)/(g*(D**2 + 1)**2), 1, 0, 0, -f/g]
+[4*D**3/(D**2 + 1)**2, -(2*D**4*f - D**4*g - 2*D**2*f - 2*D**2*g - g)/(f*(D**2 + 1)**2), 2*D**2*f + 3*D**2*g + g, 2*D*g/f, -4*D**3/(D**2 + 1)**2, (3*D**4 + 1)/(D**2 + 1)**2, -g*(D**2 + 1), -2*D, -g/f, -2*D**2*(f + g)]
+[-2/(D**2 + 1), 2*D/(D**2 + 1), 2*D*f, 2, 2/(D**2 + 1), -2*D/(D**2 + 1), 2*D*g, 2, 0, 0]
+unity + response rows at f=g=h (h=1/2):
+Matrix([[1, 0, 1, 0, 0, 0, 0, 0, 0, -1], [1, 0, 1, 0, -1, 0, 1, 0, 0, -1], [1, 1, 3, 2, -1, 1, -1, -2, -1, -2], [-1, 1, 1, 2, 1, -1, 1, 2, 0, 0]])
