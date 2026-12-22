@@ -1,0 +1,20 @@
+three signed magnitudes sqrt(2),sqrt(3),sqrt(5) exact focal inversion PASS; input relative angle included
+odd normalized focal -(2*A*f**3*q**3 + 2*A*f**3*q**2 - 2*A*f**3*q - 2*A*f**3 + 6*C*L*f**2*q**2 + 12*C*L*f**2*q + 6*C*L*f**2 - 8*C*f**3*q**3 - 8*C*f**3*q**2 + 8*C*f**3*q + 8*C*f**3 - 3*a)/3
+even normalized focal (-3*B*L**2*f*q**2 - 6*B*L**2*f*q - 3*B*L**2*f + 5*B*f**3*q**4 - 8*B*f**3*q**3 - 26*B*f**3*q**2 - 8*B*f**3*q + 5*B*f**3 - 3*b*q + 3*b + 3*f*q**2*tilt + 6*f*q*tilt + 3*f*tilt)/(3*f*(q + 1)**2)
+exact focal-only obstruction: column (4A+C) = 2L column uniform X gradient
+equal-scale timing identically cancels both gradients; coordinate inversion symmetry
+f,g 1/2 1/2 channels (0,) rank nuisance+uniform gradient 5 tidal increment 2
+f,g 1/2 1/2 channels (1, 2) rank nuisance+uniform gradient 8 tidal increment 3
+f,g 1/2 1/2 channels (3,) rank nuisance+uniform gradient 4 tidal increment 3
+f,g 1/2 1/2 channels (1, 2, 3) rank nuisance+uniform gradient 10 tidal increment 3
+f,g 1/2 1/2 channels (0, 1, 2, 3) rank nuisance+uniform gradient 12 tidal increment 3
+f,g 1/4 1/4 channels (0,) rank nuisance+uniform gradient 5 tidal increment 2
+f,g 1/4 1/4 channels (1, 2) rank nuisance+uniform gradient 8 tidal increment 3
+f,g 1/4 1/4 channels (3,) rank nuisance+uniform gradient 4 tidal increment 3
+f,g 1/4 1/4 channels (1, 2, 3) rank nuisance+uniform gradient 10 tidal increment 3
+f,g 1/4 1/4 channels (0, 1, 2, 3) rank nuisance+uniform gradient 12 tidal increment 3
+f,g 1/2 1/4 channels (0,) rank nuisance+uniform gradient 5 tidal increment 2
+f,g 1/2 1/4 channels (1, 2) rank nuisance+uniform gradient 8 tidal increment 3
+f,g 1/2 1/4 channels (3,) rank nuisance+uniform gradient 6 tidal increment 2
+f,g 1/2 1/4 channels (1, 2, 3) rank nuisance+uniform gradient 10 tidal increment 3
+f,g 1/2 1/4 channels (0, 1, 2, 3) rank nuisance+uniform gradient 12 tidal increment 3

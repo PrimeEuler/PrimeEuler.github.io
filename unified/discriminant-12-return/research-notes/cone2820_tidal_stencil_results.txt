@@ -1,0 +1,6 @@
+linearized Ricci zero; R_0i0j = Matrix([[A, B, 0], [B, C, 0], [0, 0, -A - C]])
+stencil for e3/o3 Matrix([[-1/6, 1/2, -1/2, 1/6]]) e2/o2 Matrix([[2, -11/2, 5, -3/2]])
+dimensionless timing estimator equals h²(A,B,C), annihilates all 10 alignment columns and constant clock offset
+weights on E(q) for h²A, h²C: Matrix([[1/(8*f) - 11/(12*L), -3/(8*f) + 5/(2*L), 3/(8*f) - 9/(4*L), -1/(8*f) + 2/(3*L)]]) Matrix([[-11/(48*L), 5/(8*L), -9/(16*L), 1/(6*L)]])
+weights on O(q) for h²B: Matrix([[-1/(8*f), 3/(8*f), -3/(8*f), 1/(8*f)]])
+hold geometry fixed; no G, no prediction of curvature source or strength

@@ -1,0 +1,65 @@
+E coefficients q²,q³ 4*f**2*(A*f - 6*C*L - 4*C*f)/3 -4*f**3*(A - 4*C)/3
+O coefficients q²,q³ -20*B*f**3/3 4*B*f**3/3
+exact inversion with two even and one odd high-degree coefficients PASS
+all flat-space nuisances annihilated identically
+f,g=1/2,1/2 heights=1 channels=(0,) rankN=2 extraT=0
+f,g=1/2,1/2 heights=1 channels=(1, 2) rankN=4 extraT=0
+f,g=1/2,1/2 heights=1 channels=(3,) rankN=2 extraT=0
+f,g=1/2,1/2 heights=1 channels=(1, 2, 3) rankN=6 extraT=0
+f,g=1/2,1/2 heights=1 channels=(0, 1, 2, 3) rankN=8 extraT=0
+f,g=1/2,1/2 heights=2 channels=(0,) rankN=3 extraT=1
+f,g=1/2,1/2 heights=2 channels=(1, 2) rankN=6 extraT=1
+f,g=1/2,1/2 heights=2 channels=(3,) rankN=4 extraT=0
+f,g=1/2,1/2 heights=2 channels=(1, 2, 3) rankN=8 extraT=3
+f,g=1/2,1/2 heights=2 channels=(0, 1, 2, 3) rankN=10 extraT=3
+f,g=1/2,1/2 heights=3 channels=(0,) rankN=3 extraT=3
+f,g=1/2,1/2 heights=3 channels=(1, 2) rankN=6 extraT=3
+f,g=1/2,1/2 heights=3 channels=(3,) rankN=4 extraT=2
+f,g=1/2,1/2 heights=3 channels=(1, 2, 3) rankN=8 extraT=3
+f,g=1/2,1/2 heights=3 channels=(0, 1, 2, 3) rankN=10 extraT=3
+f,g=1/2,1/2 heights=4 channels=(0,) rankN=3 extraT=3
+f,g=1/2,1/2 heights=4 channels=(1, 2) rankN=6 extraT=3
+f,g=1/2,1/2 heights=4 channels=(3,) rankN=4 extraT=3
+f,g=1/2,1/2 heights=4 channels=(1, 2, 3) rankN=8 extraT=3
+f,g=1/2,1/2 heights=4 channels=(0, 1, 2, 3) rankN=10 extraT=3
+f,g=1/4,1/4 heights=1 channels=(0,) rankN=2 extraT=0
+f,g=1/4,1/4 heights=1 channels=(1, 2) rankN=4 extraT=0
+f,g=1/4,1/4 heights=1 channels=(3,) rankN=2 extraT=0
+f,g=1/4,1/4 heights=1 channels=(1, 2, 3) rankN=6 extraT=0
+f,g=1/4,1/4 heights=1 channels=(0, 1, 2, 3) rankN=8 extraT=0
+f,g=1/4,1/4 heights=2 channels=(0,) rankN=3 extraT=1
+f,g=1/4,1/4 heights=2 channels=(1, 2) rankN=6 extraT=1
+f,g=1/4,1/4 heights=2 channels=(3,) rankN=4 extraT=0
+f,g=1/4,1/4 heights=2 channels=(1, 2, 3) rankN=8 extraT=3
+f,g=1/4,1/4 heights=2 channels=(0, 1, 2, 3) rankN=10 extraT=3
+f,g=1/4,1/4 heights=3 channels=(0,) rankN=3 extraT=3
+f,g=1/4,1/4 heights=3 channels=(1, 2) rankN=6 extraT=3
+f,g=1/4,1/4 heights=3 channels=(3,) rankN=4 extraT=2
+f,g=1/4,1/4 heights=3 channels=(1, 2, 3) rankN=8 extraT=3
+f,g=1/4,1/4 heights=3 channels=(0, 1, 2, 3) rankN=10 extraT=3
+f,g=1/4,1/4 heights=4 channels=(0,) rankN=3 extraT=3
+f,g=1/4,1/4 heights=4 channels=(1, 2) rankN=6 extraT=3
+f,g=1/4,1/4 heights=4 channels=(3,) rankN=4 extraT=3
+f,g=1/4,1/4 heights=4 channels=(1, 2, 3) rankN=8 extraT=3
+f,g=1/4,1/4 heights=4 channels=(0, 1, 2, 3) rankN=10 extraT=3
+f,g=1/2,1/4 heights=1 channels=(0,) rankN=2 extraT=0
+f,g=1/2,1/4 heights=1 channels=(1, 2) rankN=4 extraT=0
+f,g=1/2,1/4 heights=1 channels=(3,) rankN=2 extraT=0
+f,g=1/2,1/4 heights=1 channels=(1, 2, 3) rankN=6 extraT=0
+f,g=1/2,1/4 heights=1 channels=(0, 1, 2, 3) rankN=8 extraT=0
+f,g=1/2,1/4 heights=2 channels=(0,) rankN=3 extraT=1
+f,g=1/2,1/4 heights=2 channels=(1, 2) rankN=6 extraT=2
+f,g=1/2,1/4 heights=2 channels=(3,) rankN=4 extraT=0
+f,g=1/2,1/4 heights=2 channels=(1, 2, 3) rankN=8 extraT=3
+f,g=1/2,1/4 heights=2 channels=(0, 1, 2, 3) rankN=10 extraT=3
+f,g=1/2,1/4 heights=3 channels=(0,) rankN=3 extraT=3
+f,g=1/2,1/4 heights=3 channels=(1, 2) rankN=6 extraT=3
+f,g=1/2,1/4 heights=3 channels=(3,) rankN=4 extraT=2
+f,g=1/2,1/4 heights=3 channels=(1, 2, 3) rankN=8 extraT=3
+f,g=1/2,1/4 heights=3 channels=(0, 1, 2, 3) rankN=10 extraT=3
+f,g=1/2,1/4 heights=4 channels=(0,) rankN=3 extraT=3
+f,g=1/2,1/4 heights=4 channels=(1, 2) rankN=6 extraT=3
+f,g=1/2,1/4 heights=4 channels=(3,) rankN=4 extraT=3
+f,g=1/2,1/4 heights=4 channels=(1, 2, 3) rankN=8 extraT=3
+f,g=1/2,1/4 heights=4 channels=(0, 1, 2, 3) rankN=10 extraT=3
+exact injected tidal recovery, arbitrary nuisance and bias: 1/7 -2/11 3/13
