@@ -1,0 +1,14 @@
+normal chart geodesic, radial Gauss lemma, 2D metric and uniform-gradient flat spatial metric PASS
+direct optical metric vs transformed worldtube endpoints exactly agree
+normal-frame coordinate time coefficients [(2*D**4*f**3 - 4*D**2*L*f**2 - L**3 - 2*f**3)/3, 2*D*f*(D**4*f**2 - 6*D**2*f**2 - 3*L**2 + 5*f**2)/3, 4*D**2*f**2*(3*D**2*f - 4*L - 5*f)/3]
+same launch-clock half-trip coefficients [2*(D**4*f**3 - 2*D**2*L*f**2 + L**3 + 3*L**2*f - f**3)/3, 2*D*f*(D**4*f**2 - 6*D**2*f**2 + 3*L**2 + 12*L*f + 5*f**2)/3, 4*D**2*f**2*(3*D**2*f - L + f)/3, 2*L*(L + 2*f), 4*D*f*(L + 2*f)]
+isotropic high coefficient matrix Matrix([[4*f**3/3, 0, -8*f**2*(3*L + 2*f)/3], [-4*f**3/3, 0, 16*f**3/3], [0, -20*f**3/3, 0], [0, 4*f**3/3, 0]]) even determinant -32*L*f**5/3
+normal coordinate high coefficient matrix Matrix([[2*f**2*(-2*L + f)/3, 0, -8*f**2*(2*L + f)/3], [2*f**3/3, 0, 4*f**3], [0, -10*f**3/3, 0], [0, 2*f**3/3, 0]]) even determinant 8*f**5*(-2*L + 5*f)/9
+proper half-trip high coefficient matrix Matrix([[2*f**2*(-2*L + f)/3, 0, 4*f**2*(-L + 4*f)/3], [2*f**3/3, 0, 4*f**3], [0, -10*f**3/3, 0], [0, 2*f**3/3, 0]]) even determinant -8*f**5*(5*L + f)/9
+proper-half-trip dimensionless inverse on e2,e3,o3 Matrix([[-9/(2*(5*L + f)), 3*(-L + 4*f)/(2*f*(5*L + f)), 0], [0, 0, 3/(2*f)], [3/(4*(5*L + f)), -3*(-2*L + f)/(4*f*(5*L + f)), 0]])
+old estimator applied to new proper data (dimensionless cross-talk) Matrix([[-(-L + 4*f)/(6*L), 0, -7*(L + 2*f)/(3*L)], [0, 1/2, 0], [-(-L + f)/(6*L), 0, -(-L + 7*f)/(6*L)]])
+exact dimensionless injection/recovery incl 10 flat nuisances, 2 gradients and clock bias: Matrix([[1/28, -1/22, 3/52]])
+cubic deformation map on e2,e3,o2,o3 Matrix([[12*f**3, -16*f**3, 0, 0], [-4*f**3, 0, 0, 0], [0, 0, -8*f**3, -12*f**3], [0, 0, 0, 4*f**3]]) det 2048*f**12
+deformation coefficients mimicking each curvature column Matrix([[-1/6, 0, -1], [-(-L + 2*f)/(12*f), 0, -(-L + 13*f)/(12*f)], [0, 1/6, 0], [0, 1/6, 0]])
+all-height equality after flat nuisance correction PASS; timing-only curvature quotient rank 0 with these cubic modes
+No assertion actual material generates these modes: support metrology or constitutive model required.
