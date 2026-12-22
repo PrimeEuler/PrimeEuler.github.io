@@ -1,0 +1,24 @@
+normal chart geodesic, radial Gauss lemma, 2D metric and uniform-gradient flat spatial metric PASS
+direct optical metric vs transformed worldtube endpoints exactly agree
+normal-frame coordinate time coefficients [(2*D**4*f**3 - 4*D**2*L*f**2 - L**3 - 2*f**3)/3, 2*D*f*(D**4*f**2 - 6*D**2*f**2 - 3*L**2 + 5*f**2)/3, 4*D**2*f**2*(3*D**2*f - 4*L - 5*f)/3]
+same launch-clock half-trip coefficients [2*(D**4*f**3 - 2*D**2*L*f**2 + L**3 + 3*L**2*f - f**3)/3, 2*D*f*(D**4*f**2 - 6*D**2*f**2 + 3*L**2 + 12*L*f + 5*f**2)/3, 4*D**2*f**2*(3*D**2*f - L + f)/3, 2*L*(L + 2*f), 4*D*f*(L + 2*f)]
+exact elastic equilibrium including metric prestrain, clamped boundary PASS
+coefficients (deviatoric, trace, uniform) m/(4*lam + 12*mu) (lam/3 + m/2 - mu/3)/(8*lam + 16*mu) m/(2*lam + 6*mu)
+metric prestrain stress divergence Matrix([[-X*(A + C)*(lam - mu)/3], [-Y*(A + C)*(lam - mu)/3]])
+direct six-parameter Navier polynomial solve PASS
+isotropic high coefficient matrix Matrix([[4*f**3/3, 0, -8*f**2*(3*L + 2*f)/3], [-4*f**3/3, 0, 16*f**3/3], [0, -20*f**3/3, 0], [0, 4*f**3/3, 0]]) even determinant -32*L*f**5/3
+normal coordinate high coefficient matrix Matrix([[2*f**2*(-2*L + f)/3, 0, -8*f**2*(2*L + f)/3], [2*f**3/3, 0, 4*f**3], [0, -10*f**3/3, 0], [0, 2*f**3/3, 0]]) even determinant 8*f**5*(-2*L + 5*f)/9
+proper half-trip high coefficient matrix Matrix([[2*f**2*(-2*L + f)/3, 0, 4*f**2*(-L + 4*f)/3], [2*f**3/3, 0, 4*f**3], [0, -10*f**3/3, 0], [0, 2*f**3/3, 0]]) even determinant -8*f**5*(5*L + f)/9
+proper-half-trip dimensionless inverse on e2,e3,o3 Matrix([[-9/(2*(5*L + f)), 3*(-L + 4*f)/(2*f*(5*L + f)), 0], [0, 0, 3/(2*f)], [3/(4*(5*L + f)), -3*(-2*L + f)/(4*f*(5*L + f)), 0]])
+old estimator applied to new proper data (dimensionless cross-talk) Matrix([[-(-L + 4*f)/(6*L), 0, -7*(L + 2*f)/(3*L)], [0, 1/2, 0], [-(-L + f)/(6*L), 0, -(-L + 7*f)/(6*L)]])
+exact dimensionless injection/recovery incl 10 flat nuisances, 2 gradients and clock bias: Matrix([[1/28, -1/22, 3/52]])
+exact clamped omega² Navier coefficients, inertial load: {aa: -Rd**2*m**2*(lam**2 + 18*lam*mu + 33*mu**2)/(384*mu*(lam + 2*mu)*(lam + 3*mu)**2), bb: m**2*(3*lam + 7*mu)/(384*mu*(lam + 2*mu)*(lam + 3*mu)), cc: -m**2*(lam + mu)/(192*mu*(lam + 2*mu)*(lam + 3*mu))}
+exact clamped omega² Navier coefficients, chart acceleration: {aa: Rd**2*m*(lam + mu)/(192*mu*(lam + 2*mu)), bb: -m*(3*lam + 5*mu)/(192*mu*(lam + 2*mu)), cc: m*(lam + 3*mu)/(96*mu*(lam + 2*mu))}
+old estimator static mechanical cancellation 0
+old estimator omega² leakage, mass: -m**2*(-2*L**2*lam - 10*L**2*mu - 2*Rd**2*lam - 2*Rd**2*mu + 779*f**2*lam + 2135*f**2*mu)/(128*mu*(lam + 2*mu)*(lam + 3*mu))
+old estimator omega² leakage, chart: m*(-2*L**2*lam + 2*L**2*mu - 2*Rd**2*lam - 6*Rd**2*mu + 779*f**2*lam + 981*f**2*mu)/(64*mu*(lam + 2*mu))
+polynomial degrees 3 5 5
+geometry leakage coefficient mass,chart -115*m**2/1024 -3*m/8
+six-height conservative quintic support nuisance rank 5 cross-curvature increment 1
+extended material-independent B estimator weights, q=2..7: Matrix([[-2147/40, 3987/16, -1861/4, 3493/8, -1647/8, 3119/80]])
+exact omega² mass/chart cancellation 0 0
