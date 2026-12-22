@@ -1,0 +1,4 @@
+clock k 1 MAD 1/4 variance 1/10
+clock k 1/2 MAD 81/256 variance 3/20
+chord normalized beta: mass 1, mean v=0, E|v|=3H/16, E v^2=H^2/20, E|v|^3=H^3/64
+12 centered chord direct affine Jacobi controls, max absolute discrepancy 1.5063505998114124e-12
