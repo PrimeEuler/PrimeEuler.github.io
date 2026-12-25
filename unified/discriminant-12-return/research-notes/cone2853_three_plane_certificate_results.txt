@@ -1,0 +1,6 @@
+exact rational order grevlex basis [1]
+exact rational order lex basis [1]
+axis normal -1 det -1
+axis normal 1 det 1
+one-zero-coordinate determinant witness y*(z + 1)**3
+all real unit directions: at least one cyclic plane has rank two

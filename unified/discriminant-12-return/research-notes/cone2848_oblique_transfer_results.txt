@@ -1,0 +1,33 @@
+N rank 3 3-readout tilt determinant a*r four-readout tilt-null row Matrix([[-1, 1, -a, -r]])
+static C plus: (2*D**4*h**3 - 3*D**2*L**2*h + 8*D**2*h**3 + 2*L**3 + 3*L**2*h - 2*h**3)/3
+static C cross: 2*D*h*(D**4*h**2 - 6*D**2*L*h - 6*D**2*h**2 + 3*L**2 + 6*L*h + 5*h**2)/3
+static arbitrary directional polynomial degree 5
+coefficient D^4 -2*h**3*(Exx*kz + 4*Exy*ky*kz - Exz*kx - Exz*ky**2 - Exz + 2*Eyy*kx*kz + 2*Eyy*kz - 2*Eyz*kx*ky - 2*Eyz*ky)/3
+coefficient D^5 -2*h**3*(Exx*ky*kz - Exy*kx*kz - Exy*kz - Exz*kx*ky - Exz*ky + Eyz*kx**2 + 2*Eyz*kx + Eyz)/3
+normal-incidence max absolute agreement 1.4210854715202004e-14
+theta phi omega 0 0 0.0 whitened sv [0.1575329  0.07949813]
+theta phi omega 0 0 0.1 whitened sv [0.15707124 0.11196253]
+theta phi omega 30 0 0.0 whitened sv [0.35444903 0.1032711 ]
+theta phi omega 30 0 0.1 whitened sv [0.35275471 0.17881528]
+theta phi omega 45 45 0.0 whitened sv [0.37763838 0.04616657]
+theta phi omega 45 45 0.1 whitened sv [0.44097217 0.02290952]
+theta phi omega 60 90 0.0 whitened sv [0.20619089 0.14045605]
+theta phi omega 60 90 0.1 whitened sv [0.2051209  0.15018655]
+theta phi omega 89 0 0.0 whitened sv [0.63003564 0.00277466]
+theta phi omega 89 0 0.1 whitened sv [0.62576385 0.00576922]
+theta phi omega 89 90 0.0 whitened sv [0.22380774 0.00488291]
+theta phi omega 89 90 0.1 whitened sv [0.20768034 0.00559571]
+theta phi omega 90 0 0.0 whitened sv [6.30131610e-01 9.73571301e-18]
+theta phi omega 90 0 0.1 whitened sv [6.25858769e-01 2.02440841e-17]
+theta phi omega 90 45 0.0 whitened sv [4.59232119e-01 1.14530780e-17]
+theta phi omega 90 45 0.1 whitened sv [5.06228936e-01 9.55296841e-18]
+theta phi omega 90 90 0.0 whitened sv [2.23822309e-01 1.71307223e-17]
+theta phi omega 90 90 0.1 whitened sv [2.07697613e-01 1.96314720e-17]
+theta phi omega 120 45 0.0 whitened sv [0.41744014 0.06533654]
+theta phi omega 120 45 0.1 whitened sv [0.47959085 0.04773745]
+theta phi omega 180 0 0.0 whitened sv [0.1575329  0.07949813]
+theta phi omega 180 0 0.1 whitened sv [0.15707124 0.11196253]
+complex D 1j retarded C (56.08656037827307-92.41309746685117j)
+complex D (-0-1j) retarded C (-11.656726083152671-101.01476975196655j)
+complex D (1e-08+1j) retarded C (56.086560229629846-92.41309795866351j)
+complex D (-1e-08+1j) retarded C (56.086560526916315-92.41309697503881j)

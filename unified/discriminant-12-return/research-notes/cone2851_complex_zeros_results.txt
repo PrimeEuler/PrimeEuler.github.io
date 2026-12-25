@@ -1,0 +1,15 @@
+N rank 3 3-readout tilt determinant a*r four-readout tilt-null row Matrix([[-1, 1, -a, -r]])
+static C plus: (2*D**4*h**3 - 3*D**2*L**2*h + 8*D**2*h**3 + 2*L**3 + 3*L**2*h - 2*h**3)/3
+static C cross: 2*D*h*(D**4*h**2 - 6*D**2*L*h - 6*D**2*h**2 + 3*L**2 + 6*L*h + 5*h**2)/3
+polarization 0 static physical positive root 2.889131443707874 root derivative at omega=0 (-0-0.43087410845185864j)
+omega 0.0001 complex root (2.8891314459945354-4.3087410900796735e-05j) residual 1.4210867526569556e-14 winding 1.0000000000000002 min boundary modulus 6.145473396434298
+omega 0.002 complex root (2.8891323583753024-0.0008617486617915559j) residual 3.5618785447756864e-14 winding 0.9999999999999999 min boundary modulus 6.145453111620117
+omega 0.02 complex root (2.8892229422403757-0.008617926661233634j) residual 9.155133597044475e-15 winding 1.0 min boundary modulus 6.143348678975952
+omega 0.1 complex root (2.8914382137933083-0.04314176175208558j) residual 5.17892563931115e-15 winding 1.0 min boundary modulus 6.0926429968394045
+polarization 1 static physical positive root 2.4683500371407168 root derivative at omega=0 (-0-1.3750823583013174j)
+omega 0.0001 complex root (2.4683500497181514-0.00013750823566916943j) residual 1.5987217577946522e-14 winding 1.0 min boundary modulus 5.183211885339393
+omega 0.002 complex root (2.468355068136229-0.002750163428844521j) residual 0.0 winding 0.9999999999999999 min boundary modulus 5.183203891988317
+omega 0.02 complex root (2.4688533548570617-0.027500352919011255j) residual 1.2631196225257117e-14 winding 1.0 min boundary modulus 5.1824090338871205
+omega 0.1 complex root (2.481064461041649-0.1373265802578267j) residual 2.5121479338940403e-15 winding 1.0 min boundary modulus 5.163654957957708
+near apparent direction pole 1j winding 1.1043592643970545e-18 min boundary modulus 105.56362067096407 max phase increment 0.0002925103371178748
+near apparent direction pole (-0-1j) winding -4.417437057588218e-17 min boundary modulus 99.29615615428233 max phase increment 0.00029283198740391646

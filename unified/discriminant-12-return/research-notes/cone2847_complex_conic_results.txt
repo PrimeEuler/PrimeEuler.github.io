@@ -1,0 +1,11 @@
+complex coordinates h*(D + I)**2 h*(D - I)**2
+squared radius h**2*(D - I)**2*(D + I)**2 complex null values D=+/-i
+focal ray complex direction (-D - I)/(D - I) Cayley disk coordinate (D-i)/(D+i)
+vertical line intersections D roots [-sqrt((c + h)/h), sqrt((c + h)/h)]
+unity crossings D roots [-1, 1]
+projective conic equation Y²=4hW(X+hW); infinity [1:0:0], double contact W=0
+raw C polynomial D**4/12 - 73*D**2/6 + 383/4 complex roots [-11.7325580970638, -2.88913144370787, 2.88913144370787, 11.7325580970638]
+physical single-ray zeros [-2.88913144370787, 2.88913144370787]
+raw C polynomial D**5/12 - 11*D**3/2 + 365*D/12 complex roots [-7.73997726703040, -2.46835003714072, 0, 2.46835003714072, 7.73997726703040]
+physical single-ray zeros [-2.46835003714072, 2.46835003714072]
+highest coefficients A/B both 2h³/3; Cauchy coefficient annihilates lower-degree nuisance
