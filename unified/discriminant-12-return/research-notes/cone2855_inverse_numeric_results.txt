@@ -1,0 +1,12 @@
+N rank 3 3-readout tilt determinant a*r four-readout tilt-null row Matrix([[-1, 1, -a, -r]])
+static C plus: (2*D**4*h**3 - 3*D**2*L**2*h + 8*D**2*h**3 + 2*L**3 + 3*L**2*h - 2*h**3)/3
+static C cross: 2*D*h*(D**4*h**2 - 6*D**2*L*h - 6*D**2*h**2 + 3*L**2 + 6*L*h + 5*h**2)/3
+case theta phi amp 0.61 0.83 [ 0.8 -0.6] exact numerical fits [(np.float64(4.090398502811739e-16), np.float64(8.537736462515939e-07), array([0.38661436, 0.42273687, 0.81964802]))] best other minimum 0.15403446220407482
+case theta phi amp 1.2 2.4 [0.29 0.94] exact numerical fits [(np.float64(3.7202228351947145e-11), np.float64(1.2074182697257333e-06), array([-0.68727976,  0.62955809,  0.36235775]))] best other minimum 0.3629681574926104
+case theta phi amp 2.2 4.1 [0.8 0.6] exact numerical fits [(np.float64(9.926525914886875e-10), np.float64(0.0), array([-0.46474309, -0.6615741 , -0.58850112]))] best other minimum 0.09995715759716367
+case theta phi amp 0.0 0.0 [1. 0.] exact numerical fits [(np.float64(5.2998659597343757e-14), np.float64(180.0), array([-1.45040352e-14,  9.08799615e-16, -1.00000000e+00])), (np.float64(1.3874442746259751e-11), np.float64(0.0), array([-1.05225564e-12,  3.07464052e-12,  1.00000000e+00]))] best other minimum 5.2998659597343757e-14
+case theta phi amp 0.61 0.83 [ 0.8+0.2j -0.6+0.7j] exact numerical fits [(np.float64(1.5028343403156592e-12), np.float64(0.0), array([0.38661436, 0.42273687, 0.81964802]))] best other minimum 0.35065887723213546
+case theta phi amp 1.2 2.4 [0.29+0.3j 0.94-0.7j] exact numerical fits [(np.float64(3.4386690000913464e-16), np.float64(8.537736462515939e-07), array([-0.68727976,  0.62955809,  0.36235775]))] best other minimum 0.394350309121792
+case theta phi amp 0.0 0.0 [1.+0.j 0.+1.j] exact numerical fits [(np.float64(1.564875818345769e-16), np.float64(0.0), array([1.67622515e-19, 1.29677478e-21, 1.00000000e+00]))] best other minimum 0.1664047777919128
+north to south [1.0, 0.0] relative residual 4.796529539258328e-16
+north to south [1.0, 1j] relative residual 0.9850046289008735

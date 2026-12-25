@@ -1,0 +1,5 @@
+exact squared per plane compact row weights (fixed total normalized) 14648519/6953463036 2357973/285047695
+weights 0.0458982665965932 0.0909516636071174
+certified static weighted lower bound 17/500 0.034
+uniform transfer difference operator norm <= 7020 |omega|
+for |omega| <= 1/500000 certified gain > 499/25000 0.01996

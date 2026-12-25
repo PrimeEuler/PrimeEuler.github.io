@@ -1,0 +1,8 @@
+N rank 3 3-readout tilt determinant a*r four-readout tilt-null row Matrix([[-1, 1, -a, -r]])
+static C plus: (2*D**4*h**3 - 3*D**2*L**2*h + 8*D**2*h**3 + 2*L**3 + 3*L**2*h - 2*h**3)/3
+static C cross: 2*D*h*(D**4*h**2 - 6*D**2*L*h - 6*D**2*h**2 + 3*L**2 + 6*L*h + 5*h**2)/3
+Bernstein degrees [(16, 16), (32, 32)]
+chart south False certificate (16, 0, 15, 8)
+Bernstein degrees [(16, 16), (32, 32)]
+chart south True certificate (25, 0, 24, 7)
+uniform unweighted six-coefficient sigma_min > 3/4 (strict Bernstein positivity)

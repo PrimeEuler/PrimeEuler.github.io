@@ -1,0 +1,22 @@
+N rank 3 3-readout tilt determinant a*r four-readout tilt-null row Matrix([[-1, 1, -a, -r]])
+static C plus: (2*D**4*h**3 - 3*D**2*L**2*h + 8*D**2*h**3 + 2*L**3 + 3*L**2*h - 2*h**3)/3
+static C cross: 2*D*h*(D**4*h**2 - 6*D**2*L*h - 6*D**2*h**2 + 3*L**2 + 6*L*h + 5*h**2)/3
+fourth plane rotation Matrix([[-2/3, 2/15, 11/15], [2/3, -1/3, 2/3], [1/3, 14/15, 2/15]])
+axis 0 augmented opposite-direction pair matrix rank 4 fourth plus mismatch Matrix([[-148/1125], [104/75]])
+axis 1 augmented opposite-direction pair matrix rank 4 fourth plus mismatch Matrix([[16/45], [-8/75]])
+axis 2 augmented opposite-direction pair matrix rank 4 fourth plus mismatch Matrix([[-1204/375], [-32/25]])
+axis 0 omega 0.0 max unprojected 3-plane difference 0.0
+axis 0 omega 0.002 max unprojected 3-plane difference 0.0
+axis 0 omega 0.1 max unprojected 3-plane difference 0.0
+axis 0 omega 0.4 max unprojected 3-plane difference 0.0
+axis 0 omega 1.0 max unprojected 3-plane difference 0.0
+axis 1 omega 0.0 max unprojected 3-plane difference 0.0
+axis 1 omega 0.002 max unprojected 3-plane difference 0.0
+axis 1 omega 0.1 max unprojected 3-plane difference 0.0
+axis 1 omega 0.4 max unprojected 3-plane difference 0.0
+axis 1 omega 1.0 max unprojected 3-plane difference 0.0
+axis 2 omega 0.0 max unprojected 3-plane difference 0.0
+axis 2 omega 0.002 max unprojected 3-plane difference 0.0
+axis 2 omega 0.1 max unprojected 3-plane difference 0.0
+axis 2 omega 0.4 max unprojected 3-plane difference 0.0
+axis 2 omega 1.0 max unprojected 3-plane difference 0.0
