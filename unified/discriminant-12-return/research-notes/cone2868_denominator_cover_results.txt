@@ -1,0 +1,12 @@
+N rank 3 3-readout tilt determinant a*r four-readout tilt-null row Matrix([[-1, 1, -a, -r]])
+static C plus: (2*D**4*h**3 - 3*D**2*L**2*h + 8*D**2*h**3 + 2*L**3 + 3*L**2*h - 2*h**3)/3
+static C cross: 2*D*h*(D**4*h**2 - 6*D**2*L*h - 6*D**2*h**2 + 3*L**2 + 6*L*h + 5*h**2)/3
+selected products 105 exact null identities 8 reduced denominator degrees [13, 13, 13, 13, 13, 13, 13, 13]
+building chart False
+chart south False accepted outside splits depth 35 0 34 11 witness counts [3, 6, 2, 2, 9, 1, 8, 4]
+normalized denominator margin 5.462544072419537e-13
+building chart True
+chart south True accepted outside splits depth 51 0 50 10 witness counts [7, 8, 2, 7, 4, 6, 9, 8]
+normalized denominator margin 1.1827061695620655e-13
+certified: some exact k_x denominator nonzero at every real unit direction
+strict normalized margin > 1e-13

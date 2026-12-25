@@ -1,0 +1,18 @@
+N rank 3 3-readout tilt determinant a*r four-readout tilt-null row Matrix([[-1, 1, -a, -r]])
+static C plus: (2*D**4*h**3 - 3*D**2*L**2*h + 8*D**2*h**3 + 2*L**3 + 3*L**2*h - 2*h**3)/3
+static C cross: 2*D*h*(D**4*h**2 - 6*D**2*L*h - 6*D**2*h**2 + 3*L**2 + 6*L*h + 5*h**2)/3
+selected products 105 exact null identities 8 reduced denominator degrees [13, 13, 13, 13, 13, 13, 13, 13]
+theta phi omega 0.61 0.83 0.0 static angle err degrees 2.5226831660451294e-13 dynamic fit angle err 2.4891777658676646e-13 relative residual 8.914623285571484e-15
+theta phi omega 0.61 0.83 0.002 static angle err degrees 0.7194323222251443 dynamic fit angle err 2.9021581143848115e-13 relative residual 6.730730205157794e-15
+theta phi omega 0.61 0.83 0.1 static angle err degrees 24.190248183424465 dynamic fit angle err 1.5739729309069448e-13 relative residual 7.019179033383178e-15
+theta phi omega 0.61 0.83 0.4 static angle err degrees 5.4826986997224125 dynamic fit angle err 1.422387294781523e-14 relative residual 5.717484168480519e-15
+theta phi omega 1.2 2.4 0.0 static angle err degrees 4.826170781095224e-14 dynamic fit angle err 4.847086028732405e-14 relative residual 7.97981957336614e-15
+theta phi omega 1.2 2.4 0.002 static angle err degrees 0.7413141772033516 dynamic fit angle err 1.3978166936317902e-13 relative residual 5.936697285767433e-15
+theta phi omega 1.2 2.4 0.1 static angle err degrees 39.73698311742636 dynamic fit angle err 37.36924649145393 relative residual 0.2643404338224437
+16-seed rescue 0.1 angle err 3.2789806589425526e-13 relative residual 7.317515870283046e-15
+theta phi omega 1.2 2.4 0.4 static angle err degrees 59.90389223403876 dynamic fit angle err 58.4465103936408 relative residual 0.5703062690698133
+16-seed rescue 0.4 angle err 4.773481748599057e-14 relative residual 5.8948086317716825e-15
+theta phi omega 2.2 4.1 0.0 static angle err degrees 2.7658027434077166e-13 dynamic fit angle err 2.79924952302334e-13 relative residual 6.8774413204251934e-15
+theta phi omega 2.2 4.1 0.002 static angle err degrees 1.6557285297684639 dynamic fit angle err 4.974696619821691e-13 relative residual 1.3249167769133998e-14
+theta phi omega 2.2 4.1 0.1 static angle err degrees 25.89934795614209 dynamic fit angle err 5.149633971066307e-10 relative residual 1.2673693382345639e-11
+theta phi omega 2.2 4.1 0.4 static angle err degrees 25.23210162914201 dynamic fit angle err 4.2908028513133394e-14 relative residual 4.176876178154037e-15
