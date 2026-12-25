@@ -1,0 +1,45 @@
+N rank 3 3-readout tilt determinant a*r four-readout tilt-null row Matrix([[-1, 1, -a, -r]])
+static C plus: (2*D**4*h**3 - 3*D**2*L**2*h + 8*D**2*h**3 + 2*L**3 + 3*L**2*h - 2*h**3)/3
+static C cross: 2*D*h*(D**4*h**2 - 6*D**2*L*h - 6*D**2*h**2 + 3*L**2 + 6*L*h + 5*h**2)/3
+progress False 100 69 24 14
+progress False 200 165 28 14
+progress False 300 258 36 14
+progress False 400 358 36 14
+progress False 500 456 39 14
+progress False 600 545 49 14
+progress False 700 645 52 14
+progress False 800 736 59 14
+progress False 900 836 59 14
+progress False 1000 923 71 14
+progress False 1100 1012 83 14
+progress False 1200 1108 86 14
+progress False 1300 1212 86 14
+progress False 1400 1302 95 14
+chart south False accepted outside splits depth 1336 111 1446 14
+progress True 100 67 27 15
+progress True 200 159 36 15
+progress True 300 249 44 15
+progress True 400 350 44 15
+progress True 500 449 44 15
+progress True 600 550 44 15
+progress True 700 636 56 15
+progress True 800 732 61 15
+progress True 900 818 77 15
+progress True 1000 906 91 15
+progress True 1100 1004 91 15
+progress True 1200 1103 91 15
+progress True 1300 1198 100 15
+progress True 1400 1293 100 15
+progress True 1500 1385 108 15
+progress True 1600 1489 108 15
+progress True 1700 1568 127 15
+progress True 1800 1663 131 15
+progress True 1900 1763 131 15
+progress True 2000 1866 131 15
+progress True 2100 1952 140 15
+progress True 2200 2056 140 15
+progress True 2300 2156 142 15
+progress True 2400 2240 153 15
+progress True 2500 2326 168 15
+chart south True accepted outside splits depth 2348 180 2527 15
+exact projective immersion: rank [P,Pu,Pv]=3 throughout real sphere

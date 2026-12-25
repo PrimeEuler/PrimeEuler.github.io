@@ -1,0 +1,16 @@
+N rank 3 3-readout tilt determinant a*r four-readout tilt-null row Matrix([[-1, 1, -a, -r]])
+static C plus: (2*D**4*h**3 - 3*D**2*L**2*h + 8*D**2*h**3 + 2*L**3 + 3*L**2*h - 2*h**3)/3
+static C cross: 2*D*h*(D**4*h**2 - 6*D**2*L*h - 6*D**2*h**2 + 3*L**2 + 6*L*h + 5*h**2)/3
+opposite axes 1x -1x distance squared 64/33 distance 1.3926212476455828
+opposite axes 1y -1y distance squared 64/33 distance 1.3926212476455828
+opposite axes 1z -1z distance squared 64/33 distance 1.3926212476455828
+weighted False min squared over all axis pairs 64/33 distance 1.3926212476455828 at 1x -1x
+opposite axes 1x -1x distance squared 1896872625615831745414441306232016/964616919391926953902681330033489 distance 1.4023023020254377
+opposite axes 1y -1y distance squared 1896872625615831745414441306232016/964616919391926953902681330033489 distance 1.4023023020254377
+opposite axes 1z -1z distance squared 1896872625615831745414441306232016/964616919391926953902681330033489 distance 1.4023023020254377
+weighted True min squared over all axis pairs 1896872625615831745414441306232016/964616919391926953902681330033489 distance 1.4023023020254377 at 1x -1x
+quadrature eigenvalues (tau +/- sqrt(tau^2-4 Delta^2))/2
+sigma_min(Y) >= (17/500) sigma_min(C) > 0 for invertible C, static weighted
+noisy subspace operator-distance <= eps/(b-eps), b=(17/500)*sigma_min(C), eps<b
+axis-only classification: eps < b/5 suffices (operator projector separation > 1/2)
+actual retarded low-frequency contamination adds <=7020*abs(omega)*sqrt(tau) to eps after static compression
