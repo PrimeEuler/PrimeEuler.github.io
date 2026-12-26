@@ -1,0 +1,8 @@
+N rank 3 3-readout tilt determinant a*r four-readout tilt-null row Matrix([[-1, 1, -a, -r]])
+static C plus: (2*D**4*h**3 - 3*D**2*L**2*h + 8*D**2*h**3 + 2*L**3 + 3*L**2*h - 2*h**3)/3
+static C cross: 2*D*h*(D**4*h**2 - 6*D**2*L*h - 6*D**2*h**2 + 3*L**2 + 6*L*h + 5*h**2)/3
+selected products 105 exact null identities 8 reduced denominator degrees [13, 13, 13, 13, 13, 13, 13, 13]
+south False target 1/20000 cert (76, 4, 79, 11, 5.315066184935233e-05)
+unresolved at depth24 4.99259464567378e-05 box [-0.421875, -0.42138671875, 0.390625, 0.39111328125]
+south True target 1/20000 cert None
+south True target 1/40000 cert (141, 7, 147, 16, 2.5566886606375653e-05)

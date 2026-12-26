@@ -1,0 +1,17 @@
+N rank 3 3-readout tilt determinant a*r four-readout tilt-null row Matrix([[-1, 1, -a, -r]])
+static C plus: (2*D**4*h**3 - 3*D**2*L**2*h + 8*D**2*h**3 + 2*L**3 + 3*L**2*h - 2*h**3)/3
+static C cross: 2*D*h*(D**4*h**2 - 6*D**2*L*h - 6*D**2*h**2 + 3*L**2 + 6*L*h + 5*h**2)/3
+progress False 2000 1897 98 16
+progress False 4000 3822 169 16
+progress False 6000 5719 274 18
+chart False target normalized Plucker chart gain 1/10 (7321, 376, 7696, 18)
+progress True 2000 1813 181 20
+progress True 4000 3761 233 20
+progress True 6000 5660 334 20
+progress True 8000 7615 379 20
+progress True 10000 9528 466 20
+progress True 12000 11488 505 20
+progress True 14000 13437 554 20
+progress True 16000 15413 580 20
+chart True target normalized Plucker chart gain 1/10 (16419, 675, 17093, 20)
+physical unit tangent normalized Plucker gain > 1/20; projector Frobenius gain > sqrt(2)/20

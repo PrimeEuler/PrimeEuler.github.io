@@ -1,0 +1,6 @@
+static all-direction local residual gain > 17/10000 times eta
+unit amplitude derivative norm bound 10.3185
+local halfwidth coefficient times eta 8e-08 retained local gain > 0.0009527593502155294 times eta
+eta 1/20 local frequency halfwidth 4e-09 retained local gain 4.763796751077647e-05
+eta 1/4 local frequency halfwidth 2e-08 retained local gain 0.00023818983755388235
+eta 1/2 local frequency halfwidth 4e-08 retained local gain 0.0004763796751077647

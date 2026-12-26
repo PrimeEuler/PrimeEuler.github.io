@@ -1,0 +1,10 @@
+gamma 1/160000 scaled direction inverse coefficient eta*Kd 14720000
+worst relative perturbation <= 0.48001876181390774 retained static distance > 0.5199812381860923
+eta 1/100 A 16000625281569.246 B 2.355641600231e+16 certified symmetric frequency halfwidth 3e-14 retained distance > 0.5199812415317219
+eta 1/20 A 3200125057569.246 B 4711283202310000.0 certified symmetric frequency halfwidth 1.5e-13 retained distance > 0.5199812412586092
+eta 1/10 A 1600062529569.246 B 2355641602310000.0 certified symmetric frequency halfwidth 3e-13 retained distance > 0.5199812409172184
+eta 1/4 A 640025012769.246 B 942256642310000.0 certified symmetric frequency halfwidth 7.5e-13 retained distance > 0.5199812398930461
+eta 1/2 A 320012507169.246 B 471128322310000.0 certified symmetric frequency halfwidth 1.5e-12 retained distance > 0.5199812381860923
+known direction w 0.0001 gain > 0.02757055
+known direction w 0.0002 gain > 0.0194911
+known direction w 0.00025 gain > 0.014832625

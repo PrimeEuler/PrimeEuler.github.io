@@ -1,0 +1,39 @@
+N rank 3 3-readout tilt determinant a*r four-readout tilt-null row Matrix([[-1, 1, -a, -r]])
+static C plus: (2*D**4*h**3 - 3*D**2*L**2*h + 8*D**2*h**3 + 2*L**3 + 3*L**2*h - 2*h**3)/3
+static C cross: 2*D*h*(D**4*h**2 - 6*D**2*L*h - 6*D**2*h**2 + 3*L**2 + 6*L*h + 5*h**2)/3
+frequency 0.0 sample known-direction gain 0.04131605181521663
+  phase margin 0.05 local min abs 0.009251523178649535 local min relative 0.040388494398255835 sample pair min residual/chord 0.03674326306008409
+  phase margin 0.25 local min abs 0.029796604476544537 local min relative 0.12835923136435412 sample pair min residual/chord 0.05729202201581832
+  phase margin 0.5 local min abs 0.06341300413260191 local min relative 0.2624325789179327 sample pair min residual/chord 0.1064124507623622
+frequency 0.002 sample known-direction gain 0.041319295586462364
+  phase margin 0.05 local min abs 0.009119750121269872 local min relative 0.0398094728414816 sample pair min residual/chord 0.03682381430203464
+  phase margin 0.25 local min abs 0.029528969407361494 local min relative 0.12716549870141877 sample pair min residual/chord 0.05695498894180395
+  phase margin 0.5 local min abs 0.06282421149270083 local min relative 0.26115241264141165 sample pair min residual/chord 0.10498662259404791
+frequency 0.01 sample known-direction gain 0.04139696907780082
+  phase margin 0.05 local min abs 0.009842619990491847 local min relative 0.042918555776784065 sample pair min residual/chord 0.04067088806491358
+  phase margin 0.25 local min abs 0.028917245908910656 local min relative 0.11897524882823063 sample pair min residual/chord 0.058045116892466754
+  phase margin 0.5 local min abs 0.06040033339366499 local min relative 0.2563416047736505 sample pair min residual/chord 0.09936456632698756
+frequency 0.03 sample known-direction gain 0.04203146176499175
+  phase margin 0.05 local min abs 0.007775721422270003 local min relative 0.05047284436453583 sample pair min residual/chord 0.05784726910038333
+  phase margin 0.25 local min abs 0.028828615628777882 local min relative 0.12053230226316142 sample pair min residual/chord 0.05671336784916516
+  phase margin 0.5 local min abs 0.05446272926421533 local min relative 0.23254879275812176 sample pair min residual/chord 0.08691185454193824
+frequency 0.1 sample known-direction gain 0.048054520960513866
+  phase margin 0.05 local min abs 0.00950659303070809 local min relative 0.06133823297780341 sample pair min residual/chord 0.05712894171312422
+  phase margin 0.25 local min abs 0.01946134845995324 local min relative 0.07834122811211006 sample pair min residual/chord 0.08646620494319748
+  phase margin 0.5 local min abs 0.047728658118254504 local min relative 0.19608687306640024 sample pair min residual/chord 0.11981172671941182
+frequency 0.2 sample known-direction gain 0.055144265164236775
+  phase margin 0.05 local min abs 0.01813390257610704 local min relative 0.11442281002065824 sample pair min residual/chord 0.03217498033012556
+  phase margin 0.25 local min abs 0.023039898584233102 local min relative 0.09290601767715027 sample pair min residual/chord 0.08656753209901087
+  phase margin 0.5 local min abs 0.05422167096619928 local min relative 0.19333587700182042 sample pair min residual/chord 0.1340616179934507
+frequency 0.4 sample known-direction gain 0.05394391925977779
+  phase margin 0.05 local min abs 0.024523383425931633 local min relative 0.1036440260121453 sample pair min residual/chord 0.023455765733276013
+  phase margin 0.25 local min abs 0.033692688524655054 local min relative 0.10983601010165964 sample pair min residual/chord 0.07577964390549591
+  phase margin 0.5 local min abs 0.04562965489123251 local min relative 0.10888096141897198 sample pair min residual/chord 0.09077752336825788
+frequency 0.8 sample known-direction gain 0.039892140499015245
+  phase margin 0.05 local min abs 0.03653458556456041 local min relative 0.0704494292552128 sample pair min residual/chord 0.037588103503980175
+  phase margin 0.25 local min abs 0.03759786179976455 local min relative 0.07910866196249983 sample pair min residual/chord 0.05051565496044013
+  phase margin 0.5 local min abs 0.05906177528316936 local min relative 0.10535283306723076 sample pair min residual/chord 0.06665880789593497
+frequency 1.2 sample known-direction gain 0.05747643176112143
+  phase margin 0.05 local min abs 0.06197574038110782 local min relative 0.07278512128897777 sample pair min residual/chord 0.03993608196045227
+  phase margin 0.25 local min abs 0.06121969155783939 local min relative 0.08384910645028519 sample pair min residual/chord 0.04393104053232918
+  phase margin 0.5 local min abs 0.05067632754555514 local min relative 0.06424952959798792 sample pair min residual/chord 0.04444626349118603

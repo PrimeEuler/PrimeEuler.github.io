@@ -1,0 +1,29 @@
+N rank 3 3-readout tilt determinant a*r four-readout tilt-null row Matrix([[-1, 1, -a, -r]])
+static C plus: (2*D**4*h**3 - 3*D**2*L**2*h + 8*D**2*h**3 + 2*L**3 + 3*L**2*h - 2*h**3)/3
+static C cross: 2*D*h*(D**4*h**2 - 6*D**2*L*h - 6*D**2*h**2 + 3*L**2 + 6*L*h + 5*h**2)/3
+gamma 1/160000 scaled direction inverse coefficient eta*Kd 14720000
+worst relative perturbation <= 0.48001876181390774 retained static distance > 0.5199812381860923
+eta 1/100 A 16000625281569.246 B 2.355641600231e+16 certified symmetric frequency halfwidth 3e-14 retained distance > 0.5199812415317219
+eta 1/20 A 3200125057569.246 B 4711283202310000.0 certified symmetric frequency halfwidth 1.5e-13 retained distance > 0.5199812412586092
+eta 1/10 A 1600062529569.246 B 2355641602310000.0 certified symmetric frequency halfwidth 3e-13 retained distance > 0.5199812409172184
+eta 1/4 A 640025012769.246 B 942256642310000.0 certified symmetric frequency halfwidth 7.5e-13 retained distance > 0.5199812398930461
+eta 1/2 A 320012507169.246 B 471128322310000.0 certified symmetric frequency halfwidth 1.5e-12 retained distance > 0.5199812381860923
+known direction w 0.0001 gain > 0.02757055
+known direction w 0.0002 gain > 0.0194911
+known direction w 0.00025 gain > 0.014832625
+clock 0 first moment E,k [37363/1000, 72083/1000]
+clock 6 first moment E,k [26031/1000, 14003/250]
+clock 9 first moment E,k [10631/500, 48749/1000]
+clock 10 first moment E,k [20653/1000, 4713/100]
+clock 11 first moment E,k [4059/200, 367/8]
+clock 12 first moment E,k [5059/250, 45109/1000]
+clock 13 first moment E,k [20391/1000, 4467/100]
+clock 14 first moment E,k [20719/1000, 44489/1000]
+clock 15 first moment E,k [2652/125, 44577/1000]
+clock 18 first moment E,k [23763/1000, 23331/500]
+centered remainder E,k 7776 24624
+certified global half-width coefficient times eta 5e-12 retained > 0.5662521606571926
+known direction w 0.0005 lower bound 0.015907
+known direction w 0.0006666666666666666 lower bound 0.00858
+known direction w 0.001 lower bound -0.008018
+known direction w 0.00125 lower bound -0.0221675
