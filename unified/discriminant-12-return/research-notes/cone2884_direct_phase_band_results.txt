@@ -1,0 +1,10 @@
+direct phase global halfwidth coefficient 4e-08
+amplitude comparison constants: e<=43 eps+293 md; disparity eps>.0012m
+R quadratic remainder E,k 1368576 5588352
+maximum contraction 0.477404669592576 retained factor > 0.522595330407424
+eta 0.01 halfwidth 4e-10 contraction 0.4772593152158515 md/eps bound at edge (comparable amplitudes) 1.4393369829459574e+16
+eta 0.05 halfwidth 2e-09 contraction 0.4772711808792576 md/eps bound at edge (comparable amplitudes) 575747862355993.2
+eta 0.1 halfwidth 4e-09 contraction 0.4772860129585152 md/eps bound at edge (comparable amplitudes) 143941049915598.88
+eta 0.25 halfwidth 1e-08 contraction 0.477330509196288 md/eps bound at edge (comparable amplitudes) 23032528685798.266
+eta 0.5 halfwidth 2e-08 contraction 0.477404669592576 md/eps bound at edge (comparable amplitudes) 5758949314984.761
+improvement over G2876 8000
