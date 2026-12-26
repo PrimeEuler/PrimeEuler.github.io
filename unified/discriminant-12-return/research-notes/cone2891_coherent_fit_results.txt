@@ -1,0 +1,23 @@
+N rank 3 3-readout tilt determinant a*r four-readout tilt-null row Matrix([[-1, 1, -a, -r]])
+static C plus: (2*D**4*h**3 - 3*D**2*L**2*h + 8*D**2*h**3 + 2*L**3 + 3*L**2*h - 2*h**3)/3
+static C cross: 2*D*h*(D**4*h**2 - 6*D**2*L*h - 6*D**2*h**2 + 3*L**2 + 6*L*h + 5*h**2)/3
+selected products 105 exact null identities 8 reduced denominator degrees [13, 13, 13, 13, 13, 13, 13, 13]
+nodes [Fraction(1, 8), Fraction(1, 4), Fraction(1, 2), Fraction(1, 1)] weights [Fraction(64, 21), Fraction(-8, 3), Fraction(2, 3), Fraction(-1, 21)] 12 random held-out directions, phase margin .25
+W 0.1 sigma 0.0 highest-static seed median/max 31.030392088866435 83.51270470918841 fit angle median/max 1.9880867808255835e-11 88.64622358829433 relative residual max 0.3872216920563104 nfev median/max 7.0 21.0
+W 0.1 sigma 0.0 coherent-static seed median/max 0.0009425265900866069 0.0034554719184746023 fit angle median/max 2.8041917513212278e-12 1.2734098901868037e-08 relative residual max 1.3370472453447428e-10 nfev median/max 2.5 3.0
+W 0.1 sigma 0.0 coherent-marker seed median/max 0.0009486509404559858 0.016549665697399466 fit angle median/max 1.7368201589692359e-13 1.8377592964494606e-08 relative residual max 1.9143639829826917e-10 nfev median/max 3.0 3.0
+W 0.1 sigma 1e-06 highest-static seed median/max 31.030008672327227 83.51305211104433 fit angle median/max 0.00021811793689339353 88.64611360445963 relative residual max 0.3872218459499274 nfev median/max 7.0 21.0
+W 0.1 sigma 1e-06 coherent-static seed median/max 0.009832721412781738 0.016432743801506323 fit angle median/max 0.00019941624264786556 0.0002757062946548117 relative residual max 4.314469003414805e-05 nfev median/max 3.0 3.0
+W 0.1 sigma 1e-06 coherent-marker seed median/max 1.6590241688845695 6.581312924742036 fit angle median/max 0.00019941738181970982 0.0002757070721957278 relative residual max 4.314469003351617e-05 nfev median/max 4.0 5.0
+W 0.1 sigma 0.0001 highest-static seed median/max 31.157673707208673 83.48116150633655 fit angle median/max 0.017219087589210993 88.63464830814516 relative residual max 0.3871401850414443 nfev median/max 9.0 22.0
+W 0.1 sigma 0.0001 coherent-static seed median/max 0.8547335946757266 2.601644255041751 fit angle median/max 0.012368495499669719 0.05080078502000439 relative residual max 0.004226443582036431 nfev median/max 5.0 8.0
+W 0.1 sigma 0.0001 coherent-marker seed median/max 76.08500454650141 104.98815105310656 fit angle median/max 0.031034680526311385 106.20556538519143 relative residual max 0.6875988665468179 nfev median/max 11.0 40.0
+W 0.4 sigma 0.0 highest-static seed median/max 45.231441202959914 111.74095046800663 fit angle median/max 7.954032683640559e-13 139.2352065314278 relative residual max 0.7966390362957233 nfev median/max 8.5 36.0
+W 0.4 sigma 0.0 coherent-static seed median/max 0.1816349338932817 0.7160464488921436 fit angle median/max 9.02068036469984e-14 2.678491438541908e-09 relative residual max 4.4482245609559915e-11 nfev median/max 4.0 4.0
+W 0.4 sigma 0.0 coherent-marker seed median/max 0.20993155743757047 1.8844051760981775 fit angle median/max 1.2979649077363128e-11 4.3594338809126276e-09 relative residual max 5.786810327481561e-11 nfev median/max 3.5 4.0
+W 0.4 sigma 1e-06 highest-static seed median/max 45.231450691658964 111.74085693750892 fit angle median/max 0.00016452328700812118 139.2352200868901 relative residual max 0.7966389669937143 nfev median/max 8.5 36.0
+W 0.4 sigma 1e-06 coherent-static seed median/max 0.18145659727341473 0.7136501599139609 fit angle median/max 8.680066895416314e-05 0.00020488144117224115 relative residual max 3.024978332547414e-05 nfev median/max 4.0 5.0
+W 0.4 sigma 1e-06 coherent-marker seed median/max 0.6320034112946765 1.7997740835303961 fit angle median/max 8.680072927887895e-05 0.0002048813653665587 relative residual max 3.0249783325877014e-05 nfev median/max 4.0 5.0
+W 0.4 sigma 0.0001 highest-static seed median/max 45.22186906127083 111.72489250531545 fit angle median/max 0.016392691053293638 139.23080336255177 relative residual max 0.7966693211023735 nfev median/max 10.5 35.0
+W 0.4 sigma 0.0001 coherent-static seed median/max 1.3407725047681192 2.1859806634359584 fit angle median/max 0.009644581066392908 0.030218537940445565 relative residual max 0.002613326303477939 nfev median/max 5.0 8.0
+W 0.4 sigma 0.0001 coherent-marker seed median/max 27.10262857456077 116.60959962149707 fit angle median/max 0.009644579880930527 95.59614535676596 relative residual max 0.664006405022907 nfev median/max 9.0 58.0

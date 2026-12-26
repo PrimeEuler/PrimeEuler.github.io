@@ -1,0 +1,8 @@
+p 1 weights [1] ceil S,Sj 1 1 B dual 11 J dual*w 66
+p 2 weights [2, -1] ceil S,Sj 2237/1000 1031/500 B dual 24607/1000 J dual*w 34023/250
+p 3 weights [3, -3, 1] ceil S,Sj 4359/1000 3371/1000 B dual 47949/1000 J dual*w 111243/500
+p 4 weights [4, -6, 4, -1] ceil S,Sj 8307/1000 5181/1000 B dual 91377/1000 J dual*w 170973/500
+p 5 weights [5, -10, 10, -5, 1] ceil S,Sj 15843/1000 198/25 B dual 174273/1000 J dual*w 13068/25
+p 6 weights [6, -15, 20, -15, 6, -1] ceil S,Sj 30381/1000 6169/500 B dual 334191/1000 J dual*w 203577/250
+p 7 weights [7, -21, 35, -35, 21, -7, 1] ceil S,Sj 2343/40 19773/1000 B dual 25773/40 J dual*w 652509/500
+p 8 weights [8, -28, 56, -70, 56, -28, 8, -1] ceil S,Sj 56721/500 4076/125 B dual 623931/500 J dual*w 269016/125

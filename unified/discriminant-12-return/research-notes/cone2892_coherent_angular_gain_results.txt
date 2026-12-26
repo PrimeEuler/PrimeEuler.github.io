@@ -1,0 +1,19 @@
+N rank 3 3-readout tilt determinant a*r four-readout tilt-null row Matrix([[-1, 1, -a, -r]])
+static C plus: (2*D**4*h**3 - 3*D**2*L**2*h + 8*D**2*h**3 + 2*L**3 + 3*L**2*h - 2*h**3)/3
+static C cross: 2*D*h*(D**4*h**2 - 6*D**2*L*h - 6*D**2*h**2 + 3*L**2 + 6*L*h + 5*h**2)/3
+p 4 W 0.1 freqs [0.0125 0.025  0.05   0.1   ] known amplitude singular min 0.08822180705707988
+eta 0.0 min equal-scale common/independent/high 0.015795677123089324 0.011374990937741343 0.012548270200388095 gain ratio median/max common:independent 1.016027515374694 1.5142139847797123
+eta 0.05 min equal-scale common/independent/high 0.013844651513094606 0.00881519877020442 0.00950659303070809 gain ratio median/max common:independent 1.0159765098056752 1.619703026194862
+eta 0.25 min equal-scale common/independent/high 0.03058197443610625 0.028461663210961392 0.01946134845995324 gain ratio median/max common:independent 1.013765710847698 1.1310167420662312
+eta 0.5 min equal-scale common/independent/high 0.05724461950582098 0.05607739032883028 0.047728658118254504 gain ratio median/max common:independent 1.0102093499185045 1.0528337164886539
+p 4 W 0.4 freqs [0.05 0.1  0.2  0.4 ] known amplitude singular min 0.1309334801027937
+eta 0.0 min equal-scale common/independent/high 0.04325896951113544 0.029070998120942684 0.02420465822507216 gain ratio median/max common:independent 1.1525129092614788 3.059848644449414
+eta 0.05 min equal-scale common/independent/high 0.04292472393305667 0.029375577854333892 0.024523383425931633 gain ratio median/max common:independent 1.1504033904981754 3.0982444384580377
+eta 0.25 min equal-scale common/independent/high 0.05633890779696443 0.04317501876712946 0.033692688524655054 gain ratio median/max common:independent 1.141783101652667 2.6971565598374676
+eta 0.5 min equal-scale common/independent/high 0.07615604775627888 0.05958740406460579 0.04562965489123251 gain ratio median/max common:independent 1.1264565341091806 1.7227621377718787
+p 8 W 0.319 freqs [0.00249219 0.00498438 0.00996875 0.0199375  0.039875   0.07975
+ 0.1595     0.319     ] known amplitude singular min 0.16138304440285153
+eta 0.0 min equal-scale common/independent/high 0.034905561971751264 0.02615891256435348 0.02044574483766235 gain ratio median/max common:independent 1.1388898680352084 2.9595054968664836
+eta 0.05 min equal-scale common/independent/high 0.03442305792581425 0.026082408240754484 0.02123247767517099 gain ratio median/max common:independent 1.1381025888881484 2.9579632842913695
+eta 0.25 min equal-scale common/independent/high 0.05226991382558096 0.040558785386733215 0.02315086892434692 gain ratio median/max common:independent 1.1246870791280779 2.4082340192067853
+eta 0.5 min equal-scale common/independent/high 0.07341938973094911 0.06690863932030582 0.04973018258672487 gain ratio median/max common:independent 1.1032672127574794 1.541895629408214
