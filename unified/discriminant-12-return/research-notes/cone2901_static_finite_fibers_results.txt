@@ -1,0 +1,11 @@
+N rank 3 3-readout tilt determinant a*r four-readout tilt-null row Matrix([[-1, 1, -a, -r]])
+static C plus: (2*D**4*h**3 - 3*D**2*L**2*h + 8*D**2*h**3 + 2*L**3 + 3*L**2*h - 2*h**3)/3
+static C cross: 2*D*h*(D**4*h**2 - 6*D**2*L*h - 6*D**2*h**2 + 3*L**2 + 6*L*h + 5*h**2)/3
+isolated odd-zero point (-2, -1) even rows (-7, -6, 20, -12)
+isolated odd-zero point (-1, -2) even rows (-6, 20, -7, -12)
+isolated odd-zero point (-1, -1) even rows (-5, 7/4, 3/2, -6)
+isolated odd-zero point (0, 0) even rows (0, 1/4, 0, 0)
+isolated odd-zero point (0, 1) even rows (-1, 0, 0, -1)
+isolated odd-zero point (1, 0) even rows (0, 0, -1, -1)
+exceptional b=0, both unpaired odd zero: six isolated points + shared line; full static even rows separate all
+all other real odd fibers: at most 12 finite candidates by quartic/cubic coprimality; exact candidate argument in ledger

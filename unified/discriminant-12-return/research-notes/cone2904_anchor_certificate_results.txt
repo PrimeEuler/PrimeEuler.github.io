@@ -1,0 +1,9 @@
+N rank 3 3-readout tilt determinant a*r four-readout tilt-null row Matrix([[-1, 1, -a, -r]])
+static C plus: (2*D**4*h**3 - 3*D**2*L**2*h + 8*D**2*h**3 + 2*L**3 + 3*L**2*h - 2*h**3)/3
+static C cross: 2*D*h*(D**4*h**2 - 6*D**2*L*h - 6*D**2*h**2 + 3*L**2 + 6*L*h + 5*h**2)/3
+degree 5 unresolved
+degree 6 unresolved
+degree 7 equations/columns (36, 37) multipliers coordinate bounds [2190878.371361421, 2893572.6984607223]
+degree 8 equations/columns (45, 58) multipliers coordinate bounds [397112.37218667014, 326388.66642044426]
+exact checked anchor md/eps upper 26046037.38985612 e/eps upper 7527304847.668418
+anchored halfwidth 1e-12 contraction 0.3069949033144216
