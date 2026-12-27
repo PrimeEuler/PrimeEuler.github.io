@@ -1,0 +1,7 @@
+N rank 3 3-readout tilt determinant a*r four-readout tilt-null row Matrix([[-1, 1, -a, -r]])
+static C plus: (2*D**4*h**3 - 3*D**2*L**2*h + 8*D**2*h**3 + 2*L**3 + 3*L**2*h - 2*h**3)/3
+static C cross: 2*D*h*(D**4*h**2 - 6*D**2*L*h - 6*D**2*h**2 + 3*L**2 + 6*L*h + 5*h**2)/3
+off-pole rotation tangent Groebner basis [1]
+pole 1 static Jacobian minor rows 2..5 -40*(A**2 + B**2)
+pole -1 static Jacobian minor rows 2..5 40*(A**2 + B**2)
+real rank4 at every nonzero TT state; complex immersion via nonzero real quadrature and known-direction gain
