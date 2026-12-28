@@ -1,0 +1,10 @@
+cone2939_target_spectral_results.txt new cover 133267834863/137438953472 remaining 4171118609/137438953472 frontier boxes 89
+cone2941_resume_target_results.txt new cover 4107490821/137438953472 remaining 15906947/34359738368 frontier boxes 55
+cone2943_resume2_results.txt new cover 7898704069/17592186044416 remaining 245652795/17592186044416 frontier boxes 64
+cone2945_resume3_results.txt new cover 29446693967/2251799813685248 remaining 1996863793/2251799813685248 frontier boxes 50
+cone2947_resume4_results.txt new cover 7974474123/9007199254740992 remaining 12981049/9007199254740992 frontier boxes 11
+cone2948_resume5_results.txt new cover 12981049/9007199254740992 remaining 0 frontier boxes 0
+tests 3345241 passed 1673670 combined covered 1 remaining 0
+smallest reported lower 0.00010000006371700502
+GLOBAL audited-old or newly completed target floor 1/10000 status of new target FULL
+full quotient halfwidth 2.28e-07 retained 0.503151490816 ratio to prior 6.333333333333333

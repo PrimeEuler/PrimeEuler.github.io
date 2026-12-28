@@ -1,0 +1,47 @@
+resuming boxes 50 input fraction 8.86785664011569e-07
+target 0.0001 splitratio 16
+tasks 400 cap 150000 maxdepth 62 tests 491661 passed 246025
+covered fraction 8.8534447806321026e-07 unresolved fraction 1.4411859483587364e-09 certified sigma lower (covered only) 0.00010000006371700502
+depth 24 pass 2 open 0
+depth 25 pass 10 open 0
+depth 26 pass 17 open 0
+depth 27 pass 21 open 0
+depth 28 pass 51 open 0
+depth 29 pass 93 open 1
+depth 30 pass 146 open 1
+depth 31 pass 276 open 0
+depth 32 pass 414 open 0
+depth 33 pass 645 open 0
+depth 34 pass 757 open 1
+depth 35 pass 1018 open 1
+depth 36 pass 1682 open 0
+depth 37 pass 2311 open 0
+depth 38 pass 2424 open 0
+depth 39 pass 3529 open 0
+depth 40 pass 5519 open 1
+depth 41 pass 8000 open 0
+depth 42 pass 8181 open 0
+depth 43 pass 11974 open 1
+depth 44 pass 18690 open 1
+depth 45 pass 23280 open 0
+depth 46 pass 18440 open 0
+depth 47 pass 26532 open 1
+depth 48 pass 33888 open 1
+depth 49 pass 34719 open 1
+depth 50 pass 22040 open 0
+depth 51 pass 17001 open 0
+depth 52 pass 4277 open 1
+depth 53 pass 88 open 0
+FULL NO
+unresolved task 186 chart 2 tested 150000 frontier 11
+box 52 0x1.0b8p-4 -0x1.928p-4 -0x1.64bp-1 0x1.ff3p-1 0x1p-13 0x1p-13 0x1p-13 0x1p-13
+box 49 0x1.0bp-4 -0x1.93p-4 -0x1.649p-1 0x1.ff2p-1 0x1p-12 0x1p-12 0x1p-13 0x1p-12
+box 48 0x1.0bp-4 -0x1.93p-4 -0x1.64ap-1 0x1.ff6p-1 0x1p-12 0x1p-12 0x1p-12 0x1p-12
+box 47 0x1.0bp-4 -0x1.91p-4 -0x1.64ap-1 0x1.ff4p-1 0x1p-12 0x1p-12 0x1p-12 0x1p-11
+box 44 0x1.0ap-4 -0x1.92p-4 -0x1.64cp-1 0x1.ffcp-1 0x1p-11 0x1p-11 0x1p-11 0x1p-11
+box 43 0x1.0ep-4 -0x1.92p-4 -0x1.64cp-1 0x1.ff8p-1 0x1p-11 0x1p-11 0x1p-11 0x1p-10
+box 40 0x1.0cp-4 -0x1.94p-4 -0x1.644p-1 0x1.ffp-1 0x1p-10 0x1p-10 0x1p-11 0x1p-9
+box 35 0x1.08p-4 -0x1.88p-4 -0x1.65p-1 0x1.fep-1 0x1p-9 0x1p-9 0x1p-9 0x1p-8
+box 34 0x1.18p-4 -0x1.9p-4 -0x1.65p-1 0x1.fep-1 0x1p-9 0x1p-8 0x1p-9 0x1p-8
+box 30 0x1.3p-4 -0x1.ap-4 -0x1.66p-1 0x1.fcp-1 0x1p-8 0x1p-7 0x1p-8 0x1p-7
+box 29 0x1.2p-4 -0x1.ap-4 -0x1.62p-1 0x1.fcp-1 0x1p-7 0x1p-7 0x1p-8 0x1p-7

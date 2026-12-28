@@ -1,0 +1,3 @@
+exact rational PSD checks 80 all passed; inputs include rank-deficient and near-dependent columns
+largest reported upper / numerical norm (norm > 2^-10) 1.0903259676360813
+finite replay only; general proof uses entrywise Gram enclosure and positive scaling.

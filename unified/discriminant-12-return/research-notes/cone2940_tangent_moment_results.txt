@@ -1,0 +1,15 @@
+N rank 3 3-readout tilt determinant a*r four-readout tilt-null row Matrix([[-1, 1, -a, -r]])
+static C plus: (2*D**4*h**3 - 3*D**2*L**2*h + 8*D**2*h**3 + 2*L**3 + 3*L**2*h - 2*h**3)/3
+static C cross: 2*D*h*(D**4*h**2 - 6*D**2*L*h - 6*D**2*h**2 + 3*L**2 + 6*L*h + 5*h**2)/3
+sqrt2 replacement uniform slack 0.0
+sqrt2 replacement uniform slack 0.0
+sample lower estimate of max 2.8429343114847336 proposed upper 61/20
+Bernstein degrees [(20, 20)]
+bound 61/20 south False certificate (4, 0, 3, 2)
+Bernstein degrees [(20, 20)]
+bound 61/20 south True certificate (4, 0, 3, 2)
+sample lower estimate of max 5.915052717834265 proposed upper 63/10
+Bernstein degrees [(20, 20)]
+bound 63/10 south False certificate (4, 0, 3, 2)
+Bernstein degrees [(20, 20)]
+bound 63/10 south True certificate (4, 0, 3, 2)

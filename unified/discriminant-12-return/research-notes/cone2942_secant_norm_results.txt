@@ -1,0 +1,11 @@
+exact squared per plane compact row weights (fixed total normalized) 14648519/6953463036 2357973/285047695
+weights 0.0458982665965932 0.0909516636071174
+certified static weighted lower bound 17/500 0.034
+uniform transfer difference operator norm <= 7020 |omega|
+for |omega| <= 1/500000 certified gain > 499/25000 0.01996
+gamma 1/40000 omega 5.7e-08 loss 0.495282127296 retention 0.504717872704 weighted pair gain 4.070305425032258e-07
+gamma 1/10000 omega 2.28e-07 loss 0.496848509184 retention 0.503151490816 weighted pair gain 1.6230693252129032e-06
+gamma 1/10000 omega 4.5e-07 loss 0.98463564 retention 0.01536436 weighted pair gain 4.9562451612903226e-08
+first moment constant 7 square slack 3/400
+target fourfold floor: half-band ratio relative G2936 6.333333333333333
+target result conditional on full chart closure; unconditional with audited gamma=1/40000
