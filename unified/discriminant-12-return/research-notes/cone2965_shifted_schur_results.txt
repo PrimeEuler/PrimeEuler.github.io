@@ -1,0 +1,8 @@
+exact singular bracket at dyadic point 9.1607e-05 9.1609e-05
+exact transverse residual singular bracket 0.000476 0.000477
+optimized amplitude for fixed direction: ratio 9.160790388905534e-05
+direction and amplitude norm² fractions 0.03702519037471796 0.962974809625282
+static amplitude gain estimate 0.04797485310192882
+transport norm estimate 5.14357647076622
+simple local Schur lower bound 8.825398538933409e-05 shifted exact sharper point bound 9.1607e-05
+point-only certificate, not full chart lower improvement

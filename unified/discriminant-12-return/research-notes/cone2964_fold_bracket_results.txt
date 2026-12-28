@@ -1,0 +1,10 @@
+N rank 3 3-readout tilt determinant a*r four-readout tilt-null row Matrix([[-1, 1, -a, -r]])
+static C plus: (2*D**4*h**3 - 3*D**2*L**2*h + 8*D**2*h**3 + 2*L**3 + 3*L**2*h - 2*h**3)/3
+static C cross: 2*D*h*(D**4*h**2 - 6*D**2*L*h - 6*D**2*h**2 + 3*L**2 + 6*L*h + 5*h**2)/3
+branch boundary t 0 sign -1
+branch boundary t 1/5 sign -1
+branch boundary t 1/2 sign 1
+leading coefficient sign 1
+Bernstein degrees det/lower (12, 2) (28, 4)
+exact restricted branch proof accepted 86 excluded 2 splits 87 maxdepth 12 unresolved 0
+strong branch normalized Rayleigh gain > 9e-5 on full r=[.09,.10] positive branch

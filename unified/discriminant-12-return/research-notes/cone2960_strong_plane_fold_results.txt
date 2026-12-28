@@ -1,0 +1,16 @@
+N rank 3 3-readout tilt determinant a*r four-readout tilt-null row Matrix([[-1, 1, -a, -r]])
+static C plus: (2*D**4*h**3 - 3*D**2*L**2*h + 8*D**2*h**3 + 2*L**3 + 3*L**2*h - 2*h**3)/3
+static C cross: 2*D*h*(D**4*h**2 - 6*D**2*L*h - 6*D**2*h**2 + 3*L**2 + 6*L*h + 5*h**2)/3
+strong block det reduced modulo x²+y²=1: 2*(y + 1)**2*(-3*t**2*x*y**5 - 6*t**2*x*y**4 + 13*t**2*x*y**3 + t**2*x*y**2 - 7*t**2*x*y + 5*t**2*x - 12*t*y**6 + 12*t*y**4 + 18*x*y**6 - 33*x*y**5 + 24*x*y**4 + 7*x*y**3 - 41*x*y**2 + 23*x*y + 5*x)
+strong block quadratic coefficients [2*x*(y + 1)**2*(18*y**6 - 33*y**5 + 24*y**4 + 7*y**3 - 41*y**2 + 23*y + 5), -24*y**4*(y - 1)*(y + 1)**3, -2*x*(y + 1)**2*(3*y**5 + 6*y**4 - 13*y**3 - y**2 + 7*y - 5)]
+strong discriminant reduced -16*(y - 1)*(y + 1)**5*(54*y**11 - 27*y**10 - 360*y**9 + 612*y**8 - 234*y**7 - 613*y**6 + 1012*y**5 - 299*y**4 - 410*y**3 + 361*y**2 - 80*y - 25)
+strong discriminant rational -16*(r - 1)**10*(r + 1)**2*(25*r**22 - 160*r**21 - 1169*r**20 - 4880*r**19 - 6837*r**18 - 1056*r**17 + 24861*r**16 + 53312*r**15 + 26906*r**14 - 35648*r**13 - 53002*r**12 - 60000*r**11 - 53002*r**10 - 35648*r**9 + 26906*r**8 + 53312*r**7 + 24861*r**6 - 1056*r**5 - 6837*r**4 - 4880*r**3 - 1169*r**2 - 160*r + 25)/(r**2 + 1)**17
+real isolated positive roots in r∈(0,1/4): [((10589/125793, 699364/8308159), 1)]
+r 2/25 disc sign -1
+r 9/100 disc sign 1
+r 1/10 disc sign 1
+strong three-row cofactor vector factored [2*(r - 1)**5*(r + 1)*(r**6*t**2 - 6*r**6*t - 5*r**6 + 12*r**5 - 13*r**4*t**2 + 42*r**4*t + 17*r**4 + 24*r**3 - 13*r**2*t**2 - 42*r**2*t + 17*r**2 + 12*r + t**2 + 6*t - 5)/(r**2 + 1)**6, 4*(r - 1)**6*(r + 1)**4*(r**2*t**2 + r**2 - 12*r + t**2 + 1)/(r**2 + 1)**6, -2*(r - 1)**6*(r + 1)**2*(r**4*t - r**4 - 4*r**3*t + 12*r**3 + 2*r**2*t - 4*r*t - 12*r + t + 1)/(r**2 + 1)**6, -2*(r - 1)**6*(r + 1)**2*(r**2*t + r**2 - 4*r - t + 1)/(r**2 + 1)**5]
+remaining strong row residual equals signed determinant? 1
+x-axis original/rolled odd residual factored
+1 -16*r**3*(r - 1)**6*(r + 1)**3*(r**2*t**2 + r**2 - 12*r + t**2 + 1)/(r**2 + 1)**7
+7 8*r**3*(r - 1)**5*(r + 1)*(r**5*t**2 - 6*r**5*t - 5*r**5 - 2*r**4*t**2 + 10*r**4 - 6*r**3*t**2 + 24*r**3*t + 30*r**3 + 12*r**2 - 7*r*t**2 - 18*r*t - 13*r + 2*t**2 + 2)/(r**2 + 1)**7

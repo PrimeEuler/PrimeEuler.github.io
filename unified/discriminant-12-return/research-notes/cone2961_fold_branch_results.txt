@@ -1,0 +1,14 @@
+N rank 3 3-readout tilt determinant a*r four-readout tilt-null row Matrix([[-1, 1, -a, -r]])
+static C plus: (2*D**4*h**3 - 3*D**2*L**2*h + 8*D**2*h**3 + 2*L**3 + 3*L**2*h - 2*h**3)/3
+static C cross: 2*D*h*(D**4*h**2 - 6*D**2*L*h - 6*D**2*h**2 + 3*L**2 + 6*L*h + 5*h**2)/3
+fold r bracket 0.08417797492706272 0.08417797492801955
+branch sign -1 r 0.09408556457186248 t 0.3416293492746151 normalized gain 9.168377722910263e-05 ratio to full witness 1.0008299781316297
+residual [-1.89585757e-05  9.29369912e-07 -1.41706186e-17  0.00000000e+00
+  6.73104381e-17  9.36013077e-18  2.21737714e-05 -8.69134486e-05] direction block norm 0.19214400168835524 amplitude block norm 0.9813667421587027 strong residual max 6.731043812501733e-17
+rational r proposal 394623/4194304
+branch sign 1 r 0.08417797726443402 t 0.0005878072253428819 normalized gain 0.0003074884622021196 ratio to full witness 3.3565771415860746
+residual [-8.25285331e-06  3.61939727e-07  7.78902312e-18  1.73338582e-18
+ -9.73627890e-18 -1.15760027e-17  3.02310594e-04 -5.55807414e-05] direction block norm 0.1713538182105057 amplitude block norm 0.9852095558736126 strong residual max 1.1576002701559057e-17
+rational r proposal 88267/1048576
+planar full SVD minimum candidate 9.168000111098842e-05 r,t [0.09408273 0.34162685] ratio 1.0007887576199546
+diagnostic only; exact branch formula and rank-fold certificate are separate
