@@ -1,0 +1,10 @@
+N rank 3 3-readout tilt determinant a*r four-readout tilt-null row Matrix([[-1, 1, -a, -r]])
+static C plus: (2*D**4*h**3 - 3*D**2*L**2*h + 8*D**2*h**3 + 2*L**3 + 3*L**2*h - 2*h**3)/3
+static C cross: 2*D*h*(D**4*h**2 - 6*D**2*L*h - 6*D**2*h**2 + 3*L**2 + 6*L*h + 5*h**2)/3
+row 0 parity reduction terms 186 degree 10
+row 2 parity reduction terms 290 degree 13
+row 4 parity reduction terms 290 degree 13
+row 6 parity reduction terms 186 degree 10
+generic even pair equations reduced exactly to m,n,h,j,R,g,G
+substitute n=conj(m), h=(L B^3-A^3)/(A-L B), j=conj(h), g=B(B²+h), G=conj(g), R>0, R²=h*j
+remaining real system: four polynomial/rational equations plus R²=h*j; 3 real parameters plus one positive square root; no solution claim

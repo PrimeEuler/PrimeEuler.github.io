@@ -1,0 +1,7 @@
+explicit group isomorphism units mod 12 -> sign group on caustic chart: {1: (1, 1), 5: (1, -1), 7: (-1, 1), 11: (-1, -1)}
+conjugation in z chart -> reflection w -> -1-i-i conjugate(w), i.e. H=0
+negation in z chart -> involution -(u + I*v + 1 + I)/(u*(1 - I) + v*(1 + I) + 1)
+generic rank-one pair with f/g=L real and g!=0: d^2=(L B^3-A^3)/(A-L B)
+denominator exceptions: L=0,m=-1; L=-1,m=-(1+i)/2; arbitrary d^2 subject to g!=0
+g=0 rank-one exceptions: m=-i or d²=-(m+i)², f!=0
+as d -> 0, finite secant condition limits to Im(((w+1)/(w+i))^3)=0

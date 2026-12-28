@@ -1,0 +1,5 @@
+branch -1 center -1/2 - sqrt(3)/6 radius squared 2/3
+branch 1 center -1/2 + sqrt(3)/6 radius squared 2/3
+three branch tangent lines meet at 60 degrees, at w=-1 and w=-i
+Mobius caustic: Im(z^3)=0, six oriented rays; slopes 0,+sqrt(3),-sqrt(3), disc=12
+independent sign changes preserve quadratic branch equation; arithmetic identification not inferred

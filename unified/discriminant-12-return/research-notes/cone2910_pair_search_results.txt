@@ -1,0 +1,10 @@
+N rank 3 3-readout tilt determinant a*r four-readout tilt-null row Matrix([[-1, 1, -a, -r]])
+static C plus: (2*D**4*h**3 - 3*D**2*L**2*h + 8*D**2*h**3 + 2*L**3 + 3*L**2*h - 2*h**3)/3
+static C cross: 2*D*h*(D**4*h**2 - 6*D**2*L*h - 6*D**2*h**2 + 3*L**2 + 6*L*h + 5*h**2)/3
+R 2 starts 60 converged 60 best dimensionless unweighted ratio 0.007064783173417244 status 1
+  directions in chart [-0.36734294  1.70523492] [ 0.71247516 -0.64326043] scaled polarization -0.8633350525493769 -0.5046311395857024
+R 8 starts 100 converged 32 best dimensionless unweighted ratio 0.007015761465284903 status 1
+  directions in chart [-3.0044942  -6.10913661] [-4.10522489  5.4892745 ] scaled polarization -0.38178121752851313 0.9242527262293826
+R 32 starts 100 converged 31 best dimensionless unweighted ratio 0.0070157614652849075 status 1
+  directions in chart [-4.10522486  5.48927449] [-3.0044942  -6.10913658] scaled polarization -0.38178120895258283 0.9242527297718435
+finite search only; near-pole and small-separation conditioning need independent exact argument

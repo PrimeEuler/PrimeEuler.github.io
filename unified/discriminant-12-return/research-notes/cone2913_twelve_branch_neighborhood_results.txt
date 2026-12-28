@@ -1,0 +1,10 @@
+N rank 3 3-readout tilt determinant a*r four-readout tilt-null row Matrix([[-1, 1, -a, -r]])
+static C plus: (2*D**4*h**3 - 3*D**2*L**2*h + 8*D**2*h**3 + 2*L**3 + 3*L**2*h - 2*h**3)/3
+static C cross: 2*D*h*(D**4*h**2 - 6*D**2*L*h - 6*D**2*h**2 + 3*L**2 + 6*L*h + 5*h**2)/3
+minimum even sup separation 12 ~ 12.00000000
+minimum chart sup separation 2/5
+chart box radius 1/512 contraction gamma 0.0385108572465 max inverse norm 11/27
+even displacement bound 2.44710242513 remaining separation > 7.10579514974
+target sup-radius 1/256 ~ 0.00390625000000
+every target in closed rectangle has one real odd solution in each of 12 disjoint boxes
+Bezout bound <=12 (b!=0), so these exhaust; all 12 are separated by even data
