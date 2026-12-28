@@ -1,0 +1,32 @@
+resuming boxes 37 input fraction 4.0571260173649648e-07
+tasks 296 cap 150000 maxdepth 62 tests 363020 passed 181658
+covered fraction 4.0571260173649648e-07 unresolved fraction 0 certified sigma lower (covered only) 2.7612184890308392e-05
+depth 26 pass 2 open 0
+depth 27 pass 8 open 0
+depth 28 pass 28 open 0
+depth 29 pass 69 open 0
+depth 30 pass 120 open 0
+depth 31 pass 211 open 0
+depth 32 pass 401 open 0
+depth 33 pass 619 open 0
+depth 34 pass 628 open 0
+depth 35 pass 847 open 0
+depth 36 pass 1288 open 0
+depth 37 pass 1726 open 0
+depth 38 pass 1690 open 0
+depth 39 pass 2575 open 0
+depth 40 pass 3884 open 0
+depth 41 pass 6057 open 0
+depth 42 pass 6025 open 0
+depth 43 pass 9101 open 0
+depth 44 pass 14341 open 0
+depth 45 pass 16787 open 0
+depth 46 pass 12505 open 0
+depth 47 pass 15784 open 0
+depth 48 pass 19371 open 0
+depth 49 pass 22706 open 0
+depth 50 pass 18138 open 0
+depth 51 pass 21342 open 0
+depth 52 pass 5347 open 0
+depth 53 pass 58 open 0
+FULL YES

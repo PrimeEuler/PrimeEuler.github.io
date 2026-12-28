@@ -1,0 +1,8 @@
+mode anti tasks 128 cap 3000 maxdepth 54 tests 38308 passed 19218
+covered fraction 1 unresolved fraction 0 certified sigma lower (covered only) 0.0093615939891069765
+depth 11 pass 26 open 0
+depth 12 pass 2066 open 0
+depth 13 pass 7768 open 0
+depth 14 pass 8162 open 0
+depth 15 pass 1196 open 0
+FULL YES

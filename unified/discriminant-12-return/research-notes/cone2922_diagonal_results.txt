@@ -1,0 +1,27 @@
+mode diag tasks 128 cap 5000 maxdepth 54 tests 107587 passed 53846
+covered fraction 0.98871602723374963 unresolved fraction 0.011283972766250372 certified sigma lower (covered only) 0.00015637112949067611
+depth 7 pass 0 open 2
+depth 8 pass 0 open 1
+depth 10 pass 0 open 2
+depth 11 pass 46 open 1
+depth 12 pass 708 open 2
+depth 13 pass 4357 open 0
+depth 14 pass 9988 open 0
+depth 15 pass 15385 open 2
+depth 16 pass 8745 open 1
+depth 17 pass 3552 open 2
+depth 18 pass 1621 open 3
+depth 19 pass 1251 open 2
+depth 20 pass 1047 open 0
+depth 21 pass 1218 open 0
+depth 22 pass 1107 open 0
+depth 23 pass 692 open 1
+depth 24 pass 917 open 1
+depth 25 pass 834 open 0
+depth 26 pass 549 open 1
+depth 27 pass 457 open 0
+depth 28 pass 407 open 0
+depth 29 pass 528 open 1
+depth 30 pass 381 open 1
+depth 31 pass 56 open 0
+FULL NO

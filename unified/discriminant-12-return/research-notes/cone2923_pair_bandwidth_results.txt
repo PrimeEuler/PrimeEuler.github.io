@@ -1,0 +1,15 @@
+N rank 3 3-readout tilt determinant a*r four-readout tilt-null row Matrix([[-1, 1, -a, -r]])
+static C plus: (2*D**4*h**3 - 3*D**2*L**2*h + 8*D**2*h**3 + 2*L**3 + 3*L**2*h - 2*h**3)/3
+static C cross: 2*D*h*(D**4*h**2 - 6*D**2*L*h - 6*D**2*h**2 + 3*L**2 + 6*L*h + 5*h**2)/3
+basis Gram Matrix([[2*c**4 - 2*c**2 + 2, 0], [0, 2*c**2]])
+basis Gram Matrix([[2*c**2, 0], [0, 2]])
+Gram slack factor -2*t*(t - 1)
+Gram slack factor -2*(t - 1)
+Gram slack factor -2*(t - 1)
+Gram slack factor 0
+compact frame t derivative global operator bound 1260
+conditional gamma 1/10000 inverse K 640000 dyadic omega 1/268435456 ~ 3.725290298461914e-09 loss 0.311589816567448
+conditional gamma 1/1000 inverse K 64000 dyadic omega 1/16777216 ~ 5.960464477539063e-08 loss 0.49855751945869997
+conditional gamma 1/2000 inverse K 128000 dyadic omega 1/33554432 ~ 2.9802322387695312e-08 loss 0.4985501525516156
+conditional gamma 1/100000 inverse K 6400000 dyadic omega 1/2147483648 ~ 4.656612873077393e-10 loss 0.38948664121285503
+conditional only until global cover; applies on any pair family with certified gamma

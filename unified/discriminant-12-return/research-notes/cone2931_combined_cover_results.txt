@@ -1,0 +1,9 @@
+cone2925_targeted_rank_results.txt new cover 1120240141129353/1125899906842624 remaining 5659765713271/1125899906842624 frontier boxes 21
+cone2928_resume_truncated_rank_results.txt new cover 11318617842981/2251799813685248 remaining 913583561/2251799813685248 frontier boxes 37
+cone2928_resume2_rank_results.txt new cover 913583561/2251799813685248 remaining 0 frontier boxes 0
+total tests 3809018 passed 1904860 total certified fraction 1 remaining 0
+safe sigma floor 1/65536 ~ 1.52587890625e-05 inverse K 4194304
+uniform halfwidth on covered pairs 1/2147483648 ~ 4.656612873077393e-10 loss 0.25525396518525667
+global additional exact tested halfwidth 9/10000000000 loss 0.49333845093462836 retained 0.5066615490653716
+global additional exact tested halfwidth 1/1000000000 loss 0.5481538615508992 retained 0.4518461384491008
+GLOBAL

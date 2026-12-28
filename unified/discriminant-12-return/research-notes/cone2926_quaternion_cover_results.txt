@@ -1,0 +1,5 @@
+right multiplication by i sends (w,x,y,z) -> (-x,w,z,-y)
+frame (m,d,q) -> (m,-d,-q); largest component can be index 0 or 2; global sign makes it positive
+pair swap leaves C0 unchanged and flips sign of C1; singular spectrum unchanged
+data difference = C0(a-b) + sin(alpha) C1(a+b), exact
+h=0 limit extension: polynomial even/odd construction; chart c in [0,1]

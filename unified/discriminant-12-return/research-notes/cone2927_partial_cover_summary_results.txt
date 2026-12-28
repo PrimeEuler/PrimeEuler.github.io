@@ -1,0 +1,12 @@
+cone2921_symmetric_rank_full_results.txt covered 66467749/67108864 uncovered 641115/67108864 full False
+safe dyadic sigma floor 1/16384 ~ 6.103515625e-05
+pair inverse constant 1048576 halfwidth 1/536870912 ~ 1.862645149230957e-09 loss 0.2552541419910267
+pair bounds on certified chart boxes only; not global
+cone2922_antipodal_results.txt covered 1 uncovered 0 full True
+safe dyadic sigma floor 1/128 ~ 0.0078125
+pair inverse constant 8192 halfwidth 1/4194304 ~ 2.384185791015625e-07 loss 0.25528408110141754
+antipodal collar |t+1|<= 1/322560 sigma>= 1/256 cos(alpha)<= 1/645120
+cone2922_diagonal_full_results.txt covered 2141932097/2147483648 uncovered 5551551/2147483648 full False
+safe dyadic sigma floor 1/65536 ~ 1.52587890625e-05
+pair inverse constant 4194304 halfwidth 1/2147483648 ~ 4.656612873077393e-10 loss 0.25525396518525667
+pair bounds on certified chart boxes only; not global

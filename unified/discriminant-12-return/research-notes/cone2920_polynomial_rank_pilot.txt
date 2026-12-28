@@ -1,0 +1,25 @@
+tasks 128 cap 500 maxdepth 54 tests 64000 passed 31435
+covered fraction 0.027256280183792114 unresolved fraction 0.97274371981620789 certified sigma lower (covered only) 0.0026508215289669759
+depth 7 pass 0 open 128
+depth 8 pass 0 open 128
+depth 9 pass 0 open 128
+depth 10 pass 0 open 121
+depth 11 pass 0 open 83
+depth 12 pass 0 open 79
+depth 13 pass 0 open 76
+depth 14 pass 0 open 65
+depth 15 pass 0 open 70
+depth 16 pass 0 open 77
+depth 17 pass 903 open 58
+depth 18 pass 5224 open 83
+depth 19 pass 9239 open 69
+depth 20 pass 7602 open 50
+depth 21 pass 4363 open 23
+depth 22 pass 2560 open 13
+depth 23 pass 901 open 4
+depth 24 pass 301 open 3
+depth 25 pass 180 open 0
+depth 26 pass 98 open 0
+depth 27 pass 56 open 0
+depth 28 pass 8 open 0
+FULL NO
