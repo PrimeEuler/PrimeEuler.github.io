@@ -1,0 +1,4 @@
+omega 3.6e-08 loss 0.488662990848 full quotient retention 0.511337009152 gain 3.994820384e-07
+omega 3.571428571428571e-08 loss 0.4847830204081633 full quotient retention 0.5152169795918368 gain 4.025132653061224e-07
+omega 7.142857142857142e-08 loss 0.969989224489796 full quotient retention 0.03001077551020408 gain 2.344591836734694e-08
+exactly 40x previous certified half-retention width, same full whitened data distance

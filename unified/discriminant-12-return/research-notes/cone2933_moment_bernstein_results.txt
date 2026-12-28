@@ -1,0 +1,29 @@
+N rank 3 3-readout tilt determinant a*r four-readout tilt-null row Matrix([[-1, 1, -a, -r]])
+static C plus: (2*D**4*h**3 - 3*D**2*L**2*h + 8*D**2*h**3 + 2*L**3 + 3*L**2*h - 2*h**3)/3
+static C cross: 2*D*h*(D**4*h**2 - 6*D**2*L*h - 6*D**2*h**2 + 3*L**2 + 6*L*h + 5*h**2)/3
+row 4 terms 30 30
+square bounds 16749.494107282844 133669.24619586926
+norm bounds 6471/50 365609/1000
+row 5 terms 26 26
+square bounds 497.7479139740239 2400.6331485664537
+norm bounds 22311/1000 48997/1000
+sample lower estimate 29.834869210927693 proposed strict upper 34
+Bernstein degrees [(20, 20)]
+bound 34 south False certificate (4, 0, 3, 2)
+Bernstein degrees [(20, 20)]
+bound 34 south True certificate (4, 0, 3, 2)
+sample lower estimate 86.67331682257732 proposed strict upper 97
+Bernstein degrees [(20, 20)]
+bound 97 south False certificate (4, 0, 3, 2)
+Bernstein degrees [(20, 20)]
+bound 97 south True certificate (4, 0, 3, 2)
+sample lower estimate 41.22706897722354 proposed strict upper 47
+Bernstein degrees [(20, 20)]
+bound 47 south False certificate (4, 0, 3, 2)
+Bernstein degrees [(20, 20)]
+bound 47 south True certificate (4, 0, 3, 2)
+sample lower estimate 120.90896049878842 proposed strict upper 134
+Bernstein degrees [(20, 20)]
+bound 134 south False certificate (4, 0, 3, 2)
+Bernstein degrees [(20, 20)]
+bound 134 south True certificate (4, 0, 3, 2)

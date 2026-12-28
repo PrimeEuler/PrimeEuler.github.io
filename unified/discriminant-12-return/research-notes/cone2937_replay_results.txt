@@ -1,0 +1,7 @@
+N rank 3 3-readout tilt determinant a*r four-readout tilt-null row Matrix([[-1, 1, -a, -r]])
+static C plus: (2*D**4*h**3 - 3*D**2*L**2*h + 8*D**2*h**3 + 2*L**3 + 3*L**2*h - 2*h**3)/3
+static C cross: 2*D*h*(D**4*h**2 - 6*D**2*L*h - 6*D**2*h**2 + 3*L**2 + 6*L*h + 5*h**2)/3
+100 seeded compact first moment independent quadrature checks
+max quadrature finite-difference error 9.853724434919295e-08
+max raw, full compact operator norms 88.49528311569844 3.2551119598284095
+sample maxima are not upper certificates
