@@ -1,0 +1,3 @@
+Exact rational lower-bound formula value intervals: projected > 9.13e-5, unprojected formula < 7e-5
+approx a,h,b,unprojected Frobenius 0.013327586243130941 9.16039491803056e-05 0.0008901695507912698 0.013985357752339837
+approx projected and unprojected bound 9.13981535776668e-05 6.319480753408481e-05

@@ -1,0 +1,19 @@
+chart 2 collar center 0.06640625 -0.09765625 -0.71484375 0.99609375 halfwidth 0.00390625 0.00390625 0.00390625 0.00390625 target 8.0000000000000007e-05 max extra depth 22
+tests 103040 pass 51528 open 0 lower 8.0000066969769567e-05 h 8.0343436647365387e-05 a 0.011194021019889731 b upper 0.015920046575924086
+depth 38 pass 2 open 0
+depth 39 pass 12 open 0
+depth 40 pass 21 open 0
+depth 41 pass 82 open 0
+depth 42 pass 90 open 0
+depth 43 pass 137 open 0
+depth 44 pass 306 open 0
+depth 45 pass 947 open 0
+depth 46 pass 781 open 0
+depth 47 pass 1177 open 0
+depth 48 pass 5583 open 0
+depth 49 pass 10116 open 0
+depth 50 pass 3548 open 0
+depth 51 pass 4232 open 0
+depth 52 pass 17778 open 0
+depth 53 pass 6716 open 0
+FULL YES

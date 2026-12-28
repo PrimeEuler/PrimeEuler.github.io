@@ -1,0 +1,10 @@
+cone2968_projected_collar_results.txt pass/open volume 1 0 witnesses contained; full True
+ upper/lower ratio 1.1451125 max pair angle deg 10.131858514766552
+cone2969_projected_collar_stronger_results.txt pass/open volume 8388593/8388608 15/8388608 witnesses contained; full False
+cone2970_projected_collar_closed_results.txt pass/open volume 1 0 witnesses contained; full True
+ upper/lower ratio 1.0777529411764706 max pair angle deg 10.131858514766552
+cone2972_inner_collar_results.txt pass/open volume 1047775/1048576 801/1048576 witnesses contained; full False
+cone2973_inner_collar_closed_results.txt pass/open volume 1 0 witnesses contained; full True
+ upper/lower ratio 1.029314606741573 max pair angle deg 3.581131946280521
+outer local band 6.2e-06 retained 0.5037432470588236 ratio global half-band 7.654320987654321
+inner local band 6.5e-06 retained 0.5002741573033708 ratio global half-band 8.024691358024691
