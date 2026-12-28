@@ -1,0 +1,9 @@
+cone2949_weighted_target_results.txt new cover 2059414829/2147483648 remaining 88068819/2147483648 frontier boxes 103
+cone2951_weighted_resume1_results.txt new cover 21821141433/549755813888 remaining 724476231/549755813888 frontier boxes 102
+cone2953_weighted_resume2_results.txt new cover 710716923669/562949953421312 remaining 31146736875/562949953421312 frontier boxes 160
+cone2955_weighted_resume3_results.txt new cover 242928153407/4503599627370496 remaining 6245741593/4503599627370496 frontier boxes 143
+cone2958_weighted_resume4_results.txt new cover 6245741593/4503599627370496 remaining 0 frontier boxes 0
+tests 9442830 passed 4723257 combined covered 1 remaining 0
+smallest reported lower 1.0000001850356147e-05
+GLOBAL weighted floor 1/100000 status of new target FULL
+full quotient halfwidth 8.1e-07 retained 0.505496944 ratio to prior 3.5526315789473686

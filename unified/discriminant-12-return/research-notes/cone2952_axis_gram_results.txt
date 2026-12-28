@@ -1,0 +1,11 @@
+N rank 3 3-readout tilt determinant a*r four-readout tilt-null row Matrix([[-1, 1, -a, -r]])
+static C plus: (2*D**4*h**3 - 3*D**2*L**2*h + 8*D**2*h**3 + 2*L**3 + 3*L**2*h - 2*h**3)/3
+static C cross: 2*D*h*(D**4*h**2 - 6*D**2*L*h - 6*D**2*h**2 + 3*L**2 + 6*L*h + 5*h**2)/3
+local derivative Gram complete
+stack tangent Gram complete
+sample lower max tangent axis operator 4.896661635848575 proposed strict upper 26/5
+Bernstein degrees [(20, 20), (40, 40)]
+axis Gram trace/det certificate False (4, 0, 3, 2)
+Bernstein degrees [(20, 20), (40, 40)]
+axis Gram trace/det certificate True (4, 0, 3, 2)
+uniform strict full-stack tangent axis Frobenius derivative operator bound 26/5

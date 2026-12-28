@@ -1,0 +1,7 @@
+compact first-moment square slack 103/400
+audited fallback g 1/1240000 omega 6.6e-08 loss 0.491740026624 retained 0.508259973376 weighted pair gain 4.098870753032258e-07
+previous new unweighted floor g 1/310000 omega 2.65e-07 loss 0.4957213596 retained 0.5042786404 weighted pair gain 1.6267052916129031e-06
+direct weighted target g 1/100000 omega 8.1e-07 loss 0.494503056 retained 0.505496944 weighted pair gain 5.05496944e-06
+direct weighted tighter edge g 1/100000 omega 8.18e-07 loss 0.49947184704 retained 0.50052815296 weighted pair gain 5.0052815296e-06
+direct target ratio previous 3.5526315789473686 initial 900.0
+direct new weighted target conditional before full certificate; prior 1/10000 floor pending external audit
