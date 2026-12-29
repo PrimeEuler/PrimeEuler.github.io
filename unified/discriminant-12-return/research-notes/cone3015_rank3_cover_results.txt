@@ -1,0 +1,14 @@
+target 0.0050000000000000001 splitratio 16
+tasks 128 cap 20000 maxdepth 62 tests 197878 passed 99003
+covered fraction 1 unresolved fraction 0 certified sigma lower (covered only) 0.0050000196700293736
+depth 12 pass 4 open 0
+depth 13 pass 686 open 0
+depth 14 pass 9905 open 0
+depth 15 pass 24481 open 0
+depth 16 pass 22875 open 0
+depth 17 pass 18975 open 0
+depth 18 pass 15141 open 0
+depth 19 pass 5739 open 0
+depth 20 pass 1135 open 0
+depth 21 pass 62 open 0
+FULL YES

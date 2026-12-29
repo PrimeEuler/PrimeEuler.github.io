@@ -1,0 +1,8 @@
+N rank 3 3-readout tilt determinant a*r four-readout tilt-null row Matrix([[-1, 1, -a, -r]])
+static C plus: (2*D**4*h**3 - 3*D**2*L**2*h + 8*D**2*h**3 + 2*L**3 + 3*L**2*h - 2*h**3)/3
+static C cross: 2*D*h*(D**4*h**2 - 6*D**2*L*h - 6*D**2*h**2 + 3*L**2 + 6*L*h + 5*h**2)/3
+static Gram cross-check max interval error 5.344882709105965e-38
+fixed root direct second coefficient (0.008482160448855268, 0.008482160448855268)
+fixed root mixing subtraction (0.00463437323385872, 0.00463437323385872)
+lambda omega^2 coefficient (0.0038477872149965484, 0.0038477872149965484) integer endpoints / 2^160 5623547314818370212010156701883748003105518571 5623547314818370212010156701883785219892996648
+frequency curvature sign positive
