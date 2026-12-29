@@ -1,0 +1,58 @@
+resuming boxes 39 input fraction 0.00078764238196527003
+componentwise accepted 165156
+row factors numerators 3007 5960 3007 5960 3007 5960 2126 5960 denominator 65536
+target 8.0000000000000007e-05 splitratio 16
+tasks 312 cap 80000 maxdepth 64 tests 341623 passed 170961
+covered fraction 0.00078744313896095264 unresolved fraction 1.9924300431739539e-07 certified sigma lower (covered only) 8.0000474287926417e-05
+depth 18 pass 84 open 0
+depth 19 pass 202 open 0
+depth 20 pass 293 open 0
+depth 21 pass 404 open 0
+depth 22 pass 539 open 1
+depth 23 pass 846 open 1
+depth 24 pass 857 open 0
+depth 25 pass 1335 open 1
+depth 26 pass 2054 open 0
+depth 27 pass 2470 open 1
+depth 28 pass 3285 open 0
+depth 29 pass 3905 open 1
+depth 30 pass 4089 open 1
+depth 31 pass 4818 open 1
+depth 32 pass 5200 open 1
+depth 33 pass 4771 open 0
+depth 34 pass 3763 open 1
+depth 35 pass 5428 open 1
+depth 36 pass 6034 open 1
+depth 37 pass 4799 open 1
+depth 38 pass 3460 open 1
+depth 39 pass 3816 open 0
+depth 40 pass 7609 open 0
+depth 41 pass 8370 open 0
+depth 42 pass 6899 open 0
+depth 43 pass 7106 open 0
+depth 44 pass 10314 open 0
+depth 45 pass 10131 open 0
+depth 46 pass 11459 open 0
+depth 47 pass 13284 open 0
+depth 48 pass 7040 open 0
+depth 49 pass 5773 open 0
+depth 50 pass 7655 open 0
+depth 51 pass 11192 open 0
+depth 52 pass 639 open 0
+depth 53 pass 294 open 0
+depth 54 pass 744 open 0
+FULL NO
+unresolved task 292 chart 2 tested 80000 frontier 13
+box 38 0x1.04p-4 -0x1.bcp-4 -0x1.6fp-1 0x1.ffp-1 0x1p-10 0x1p-10 0x1p-9 0x1p-9
+box 37 0x1.04p-4 -0x1.b4p-4 -0x1.6fp-1 0x1.fep-1 0x1p-10 0x1p-10 0x1p-9 0x1p-8
+box 36 0x1.0cp-4 -0x1.b8p-4 -0x1.6fp-1 0x1.fep-1 0x1p-10 0x1p-9 0x1p-9 0x1p-8
+box 35 0x1.08p-4 -0x1.b8p-4 -0x1.6dp-1 0x1.fep-1 0x1p-9 0x1p-9 0x1p-9 0x1p-8
+box 34 0x1.08p-4 -0x1.a8p-4 -0x1.6ep-1 0x1.fep-1 0x1p-9 0x1p-9 0x1p-8 0x1p-8
+box 32 0x1.18p-4 -0x1.bp-4 -0x1.6ep-1 0x1.fcp-1 0x1p-9 0x1p-8 0x1p-8 0x1p-7
+box 31 0x1.1p-4 -0x1.bp-4 -0x1.6ap-1 0x1.fcp-1 0x1p-8 0x1p-8 0x1p-8 0x1p-7
+box 30 0x1.1p-4 -0x1.9p-4 -0x1.6cp-1 0x1.fcp-1 0x1p-8 0x1p-8 0x1p-7 0x1p-7
+box 29 0x1.3p-4 -0x1.ap-4 -0x1.6cp-1 0x1.fcp-1 0x1p-8 0x1p-7 0x1p-7 0x1p-7
+box 27 0x1.2p-4 -0x1.ap-4 -0x1.64p-1 0x1.f8p-1 0x1p-7 0x1p-7 0x1p-7 0x1p-6
+box 25 0x1.6p-4 -0x1.cp-4 -0x1.68p-1 0x1.f8p-1 0x1p-7 0x1p-6 0x1p-6 0x1p-6
+box 23 0x1.4p-4 -0x1.4p-4 -0x1.68p-1 0x1.fp-1 0x1p-6 0x1p-6 0x1p-6 0x1p-5
+box 22 0x1.cp-4 -0x1.8p-4 -0x1.68p-1 0x1.fp-1 0x1p-6 0x1p-5 0x1p-6 0x1p-5

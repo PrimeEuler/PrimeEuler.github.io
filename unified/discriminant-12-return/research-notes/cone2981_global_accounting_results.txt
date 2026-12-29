@@ -1,0 +1,7 @@
+cone2976_componentwise_cover_results.txt new cover 490531905/536870912 remaining 46339007/536870912 frontier boxes 218
+cone2978_componentwise_resume_results.txt new cover 23524631131/274877906944 remaining 200940453/274877906944 frontier boxes 29
+cone2979_componentwise_resume2_results.txt new cover 200940453/274877906944 remaining 0 frontier boxes 0
+tests 1340341 passed 670663 componentwise accepted 212772 combined covered 1 remaining 0
+smallest reported lower 4.0000623506558385e-05
+GLOBAL weighted floor 1/25000 status of new target FULL
+full quotient halfwidth 3.1e-06 retained 0.5038636 ratio to prior 3.8271604938271606
