@@ -1,0 +1,5 @@
+cone3008_boundary_results.txt face 1 accepted 3371 tests 6678 exact fraction 1 unresolved 0
+cone3009_interior_results.txt face 0 accepted 36773 tests 73482 exact fraction 1 unresolved 0
+half-band 6.67e-06 loss 4.578576144e-05 retained >= 0.5001977012113613 half-retained True
+half-band 6.68e-06 loss 4.586306304e-05 retained >= 0.4993538686274986 half-retained False
+Exact minimum bracket conditional on previous root/complement and new determinant covers 9160774480423575633192279039 9160774480423575633192279040 /10^32

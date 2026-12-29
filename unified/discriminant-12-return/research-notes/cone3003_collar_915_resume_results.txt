@@ -1,0 +1,35 @@
+resuming boxes 24 input fraction 2.8885019376367893e-12
+componentwise accepted 178787
+row factors numerators 3007 5960 3007 5960 3007 5960 2126 5960 denominator 65536
+target 9.1500000000000001e-05 splitratio 16
+tasks 192 cap 100000 maxdepth 88 tests 357386 passed 178789
+covered fraction 2.8885019376367893e-12 unresolved fraction 0 certified sigma lower (covered only) 9.1500001403289799e-05
+depth 42 pass 5 open 0
+depth 43 pass 11 open 0
+depth 44 pass 17 open 0
+depth 45 pass 20 open 0
+depth 46 pass 14 open 0
+depth 47 pass 5 open 0
+depth 48 pass 78 open 0
+depth 49 pass 145 open 0
+depth 50 pass 278 open 0
+depth 51 pass 410 open 0
+depth 52 pass 538 open 0
+depth 53 pass 813 open 0
+depth 54 pass 1616 open 0
+depth 55 pass 7113 open 0
+depth 56 pass 1846 open 0
+depth 57 pass 1849 open 0
+depth 58 pass 15604 open 0
+depth 59 pass 29980 open 0
+depth 60 pass 3316 open 0
+depth 61 pass 3095 open 0
+depth 62 pass 29469 open 0
+depth 63 pass 35867 open 0
+depth 64 pass 2065 open 0
+depth 65 pass 8402 open 0
+depth 66 pass 20805 open 0
+depth 67 pass 11724 open 0
+depth 68 pass 3248 open 0
+depth 69 pass 456 open 0
+FULL YES

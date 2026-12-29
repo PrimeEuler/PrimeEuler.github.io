@@ -1,0 +1,4 @@
+u collar axis 0 actual enclosure -0.6012496852055819 0.3987503147944181 superset (Fraction(-5, 8), Fraction(1, 2))
+u collar axis 1 actual enclosure -0.9229914861065275 0.0770085138934725 superset (Fraction(-15, 16), Fraction(1, 8))
+u collar axis 2 actual enclosure -0.6056886223470899 0.39431137765291013 superset (Fraction(-5, 8), Fraction(1, 2))
+tails [0.0012793140241424716, 0.14306870042001069, 0.40883885467401215, 3.6757855078578228, 0.018279982805171666] output cone3007_stationary_polys_d6.txt

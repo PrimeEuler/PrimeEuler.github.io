@@ -1,0 +1,4 @@
+cone3002_collar_915_results.txt new cover 16360939/144115188075855872 remaining 416277/144115188075855872 frontier boxes 24
+cone3003_collar_915_resume_results.txt new cover 416277/144115188075855872 remaining 0 frontier boxes 0
+mode collar tests 525154 accepted 262693 componentwise accepted 262683 covered 1/8589934592 remaining 0 smallest lower 9.150000025554472e-05
+FULL with G3001 complement 183/2000000 half-band 6.6e-06 retention 0.5055150163934427

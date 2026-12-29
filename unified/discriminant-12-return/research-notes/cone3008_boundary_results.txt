@@ -1,0 +1,33 @@
+face 1 degree 6 tasks 64 tests 6678 cap 10000 maxdepth 60
+outside local positive stationary-excluded 383 8 2034 946 
+depth 6 pass 20 open 0
+depth 7 pass 40 open 0
+depth 8 pass 36 open 0
+depth 9 pass 40 open 0
+depth 10 pass 63 open 0
+depth 11 pass 71 open 0
+depth 12 pass 117 open 0
+depth 13 pass 98 open 0
+depth 14 pass 148 open 0
+depth 15 pass 131 open 0
+depth 16 pass 138 open 0
+depth 17 pass 269 open 0
+depth 18 pass 334 open 0
+depth 19 pass 244 open 0
+depth 20 pass 332 open 0
+depth 21 pass 407 open 0
+depth 22 pass 206 open 0
+depth 23 pass 227 open 0
+depth 24 pass 214 open 0
+depth 25 pass 69 open 0
+depth 26 pass 41 open 0
+depth 27 pass 44 open 0
+depth 28 pass 15 open 0
+depth 29 pass 16 open 0
+depth 30 pass 12 open 0
+depth 31 pass 8 open 0
+depth 32 pass 8 open 0
+depth 33 pass 10 open 0
+depth 34 pass 11 open 0
+depth 35 pass 2 open 0
+FULL YES
