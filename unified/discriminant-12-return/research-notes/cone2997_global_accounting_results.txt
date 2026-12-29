@@ -1,0 +1,7 @@
+cone2987_global_9e5_results.txt new cover 122543351/134217728 remaining 11674377/134217728 frontier boxes 190
+cone2989_global_9e5_resume_results.txt new cover 758163395999/8796093022208 remaining 6928575073/8796093022208 frontier boxes 39
+cone2990_global_9e5_resume2_results.txt new cover 442756332915/562949953421312 remaining 672471757/562949953421312 frontier boxes 34
+cone2993_global_9e5_resume3_results.txt new cover 1354396182349/1152921504606846976 remaining 22825975987/1152921504606846976 frontier boxes 13
+cone2994_global_9e5_resume4_results.txt new cover 22825975987/1152921504606846976 remaining 0 frontier boxes 0
+mode global tests 2317062 accepted 1159181 componentwise accepted 698219 covered 1 remaining 0 smallest lower 9.000001821432829e-05
+FULL global floor 9/100000 half-band 6.5e-06 retained 0.5058266666666666 ratio previous 1.1016949152542372

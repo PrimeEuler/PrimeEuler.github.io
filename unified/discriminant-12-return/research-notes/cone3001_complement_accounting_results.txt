@@ -1,0 +1,6 @@
+cone2992_complement_results.txt new cover 2061330821209429/2251799813685248 remaining 190468992213675/2251799813685248 frontier boxes 295
+cone2996_complement_resume_results.txt new cover 3097800577824768455/36893488147419103232 remaining 22843390604082745/36893488147419103232 frontier boxes 342
+cone2998_complement_deeper_results.txt new cover 22608938026772113/36893488147419103232 remaining 29306572163829/4611686018427387904 frontier boxes 78
+cone2999_complement_resume2_results.txt new cover 29306572163829/4611686018427387904 remaining 0 frontier boxes 0
+mode complement tests 2744265 accepted 1373345 componentwise accepted 912295 covered 8589934591/8589934592 remaining 0 smallest lower 9.160900495212857e-05
+FULL complement: all global minima in chart2 collar (up to covering chart symmetries); strict local root gives upper below threshold

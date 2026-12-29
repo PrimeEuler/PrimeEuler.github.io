@@ -1,0 +1,4 @@
+lambda_t at exact root (-5.474927756446383e-07, -5.474927756446383e-07)
+tangent Hessian lower >3e-6; shifted principal minors [(0.14239226767919894, 0.14239226767919894), (0.00014667389641330732, 0.00014667389641330732), (6.600196265309837e-11, 6.600196265309837e-11)]
+positive local half-angle coefficient A=-lambda_t (5.474927756446383e-07, 5.474927756446383e-07)
+IFT local stationary branch retains same first normal derivative after optimizing tangent coordinates

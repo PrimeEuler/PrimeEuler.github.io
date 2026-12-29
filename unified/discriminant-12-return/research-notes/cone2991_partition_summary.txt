@@ -1,0 +1,2 @@
+exact collar chart 2 center 17/256 -25/256 -183/256 255/256 halfwidth 1/256 relative volume 1/8589934592
+complement partition boxes 153 relative volume 8589934591/8589934592
