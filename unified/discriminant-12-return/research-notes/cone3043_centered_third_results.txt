@@ -1,0 +1,14 @@
+aligned third jet lower order point cross-check PASS
+separated third jet lower order point cross-check PASS
+aligned bits 10 radius 0.0009765625 residual 5340.026634841554 normal (-0.000445843371851589, 0.0004412173538932366) PASS False
+separated bits 10 radius 0.0009765625 residual 1000.0454146245557 normal (0.0, 0.0) PASS False
+aligned bits 12 radius 0.000244140625 residual 481.087054226906 normal (-0.00010473039298044001, 0.00010045784581157344) PASS False
+separated bits 12 radius 0.000244140625 residual 96.59340530101457 normal (0.0, 0.0) PASS False
+aligned bits 14 radius 6.103515625e-05 residual 73.46874878235465separated bits 14 radius 6.103515625e-05 residual 15.856269344515338 normal (0.0, 0.0) PASS False
+ normal (-2.7212967162781123e-05, 2.3122667422349345e-05) PASS False
+aligned bits 16 radius 1.52587890625e-05 residual 15.533417967616357 normal (-8.28175504047048e-06, 4.243192966838726e-06) PASS False
+separated bits 16 radius 1.52587890625e-05 residual 3.4629493995660834 normal (0.0, 0.0) PASS False
+aligned bits 18 radius 3.814697265625e-06 residual 3.7075130316275344 normal (-3.5764357501693423e-06, -4.4882639652163283e-07) PASS False
+separated bits 18 radius 3.814697265625e-06 residual 0.8358255272727404 normal (0.0, 0.0) PASS True
+aligned bits 20 radius 9.5367431640625e-07 residual 0.9171848720885063 normal (-2.4018371680367724e-06, -1.6201164870820721e-06) PASS True
+certified radius bits [20, 18]
