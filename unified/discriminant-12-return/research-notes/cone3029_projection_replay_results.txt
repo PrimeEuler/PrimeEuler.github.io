@@ -1,0 +1,6 @@
+N rank 3 3-readout tilt determinant a*r four-readout tilt-null row Matrix([[-1, 1, -a, -r]])
+static C plus: (2*D**4*h**3 - 3*D**2*L**2*h + 8*D**2*h**3 + 2*L**3 + 3*L**2*h - 2*h**3)/3
+static C cross: 2*D*h*(D**4*h**2 - 6*D**2*L*h - 6*D**2*h**2 + 3*L**2 + 6*L*h + 5*h**2)/3
+replayed 32 including both charts, exact endpoints, two minima
+max Gram discrepancy 2.0539125955565396e-15 max singular discrepancy 2.6922908347160046e-15 maximum Taylor entry remainder at zero width 5.596010077688974e-10
+candidate truncated gains 0.00037662044045879187 0.0003766204404608132

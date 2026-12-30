@@ -1,0 +1,3 @@
+slab uniform feasible upper (including polynomial tail) < 0.0003767 squared ratio enclosure 1.4184315447210457e-07
+cone3029_partial_cover_results.txt exact passed/reserved/open fractions 149195/8388608 0 8239413/8388608 percent excluded 1.7785429954528809 frontier leaves 1288 exact tree and volume pass
+cone3031_partial_cover_results.txt exact passed/reserved/open fractions 789663899/8589934592 0 7800270693/8589934592 percent excluded 9.192897693719715 frontier leaves 1142 exact tree and volume pass
