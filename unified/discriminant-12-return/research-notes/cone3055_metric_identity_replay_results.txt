@@ -1,0 +1,5 @@
+Christoffel R_nn minus local-expansion identity 0
+Christoffel N*(R_zz-R_xx) minus traceless identity 0
+Christoffel G_nn and R_nz constraints PASS
+wave divergence coefficients and transverse scalar backgrounds PASS
+spatial trace from Hamiltonian and trace-reversed normal-normal PASS

@@ -1,0 +1,19 @@
+raw exact E2 = -(-3*A*P*k**2 + 4*A*p + 15*P**2*k**2 + 24*X*k**2 - 24*Y*k**2 + 2*p**2 + 8*q)/6
+corrected E0 = -(27*k**6*p**2 + 81*k**4*p**2 + 24*k**4*p*v + 79*k**2*p**2 + 50*k**2*p*v + 4*k**2*v**2 + 24*p**2 + 24*p*v + 3*v**2)/(9*k**2*(k**2 + 1)**2*(4*k**2 + 1))
+p=0 control = -v**2*(4*k**2 + 3)/(9*k**2*(k**2 + 1)**2*(4*k**2 + 1)) v=0 control = -p**2*(27*k**6 + 81*k**4 + 79*k**2 + 24)/(9*k**2*(k**2 + 1)**2*(4*k**2 + 1))
+quadratic numerator discriminant 12*(k**2 + 1)**2*(3*k**2 + 8)*(4*k**2 + 3)
+q particular = (135*k**8*p**2 - 162*k**8*p*v + 405*k**6*p**2 - 342*k**6*p*v - 153*k**6*v**2 + 384*k**4*p**2 - 180*k**4*p*v - 309*k**4*v**2 + 106*k**2*p**2 - 16*k**2*p*v - 206*k**2*v**2 - 42*v**2)/(24*k**2*(k**2 + 1)**2*(3*k**2 + 1)*(3*k**2 + 7))
+C1 = (135*k**6 + 405*k**4 + 384*k**2 + 106)/(24*(k**2 + 1)**2*(3*k**2 + 1)*(3*k**2 + 7))
+C2 = -(3*k**2 + 2)*(3*k**2 + 4)*(9*k**2 + 1)/(12*(k**2 + 1)**2*(3*k**2 + 1)*(3*k**2 + 7))
+C3 = -(153*k**6 + 309*k**4 + 206*k**2 + 42)/(24*k**2*(k**2 + 1)**2*(3*k**2 + 1)*(3*k**2 + 7))
+H M traceless residuals 0 0 0
+independently expanded matter wave t^2 W = 0
+old coefficient negative control t^2 W = 8*(k**2*p - v)*(3*k**2*p + 4*p + v)/(3*(k**2 + 1)**2)
+R_nn first-order check 0
+trace-reversed normal-normal t^2 residual cos2k = 0
+PASS fixed-k 2k coefficient chain H,M,traceless,wave,R_nn; DC/other harmonics/IR/nonlinear not inferred
+direct exact H cos2k coefficient -(-27*Namp**2*k**2 - 36*Namp*Ps*k**2 + 3*Pamp**2*k**2 + 12*Pamp*U*k**2 - 9*Ps**2*k**2 + 36*Ps*U*k**2 + 12*Qamp*k**2 - Sv**2 + 99*U**2*k**4 + 36*U**2*k**2 + 144*Xamp*k**4 + 36*Xamp*k**2 + 36*Xs*k**2 + 36*Yamp*k**2)/(6*k**2)
+direct exact M sin2k coefficient (6*Namp**2*k**2 + 6*Namp*Ps*k**2 + Namp*Sv - Pamp*Sv - 12*Ps*U*k**2 - Sw - 12*Xs*k**2 - 12*Yamp*k**2)/(3*k)
+direct full dimensionless H,M residuals 0 0
+PASS direct full canonical Einstein-triplet constraints, not just eliminated F2/Q equations
+direct full metric trace-reversed R_nn cos2k residual 0 PASS
