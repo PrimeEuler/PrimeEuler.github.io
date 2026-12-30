@@ -1,0 +1,25 @@
+chart 0 roll 0 basis polys 196 basis monomials 1253960 t=10.5s
+chart 0 roll 0 accumulated t=21.7s
+chart 0 roll 1 basis polys 196 basis monomials 1110692 t=30.2s
+chart 0 roll 1 accumulated t=41.1s
+chart 0 roll 2 basis polys 196 basis monomials 1019030 t=48.0s
+chart 0 roll 2 accumulated t=58.5s
+chart 0 roll 3 basis polys 196 basis monomials 2590107 t=87.8s
+chart 0 roll 3 accumulated t=112.6s
+chart 0 entries done t=190.7s
+chart 2 roll 0 basis polys 196 basis monomials 1253960 t=205.0s
+chart 2 roll 0 accumulated t=221.0s
+chart 2 roll 1 basis polys 196 basis monomials 1110692 t=232.6s
+chart 2 roll 1 accumulated t=246.9s
+chart 2 roll 2 basis polys 196 basis monomials 1019030 t=256.8s
+chart 2 roll 2 accumulated t=269.9s
+chart 2 roll 3 basis polys 196 basis monomials 2590107 t=310.6s
+chart 2 roll 3 accumulated t=347.0s
+chart 2 entries done t=440.2s
+mode exact integer-pair construction (Z[h]/(h^2-1/2), dyadic scales; fixed-point 2^240 accumulation, outward)
+charts 0,2; entries 2*32*4*2 = 512 real polynomials
+distinct monomials (v0,v1,v2,t): 19481
+max total v-degree 20 ; max t-degree 10
+nonzero coefficients 3652832 ; max |coef| 5499.720170833577 ; max coef interval width 3.76e-05
+clearing power D^10 (max moment degree 8 + E degree 2 = 10, attained)
+build wall seconds 501.1

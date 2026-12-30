@@ -1,0 +1,14 @@
+pt chart0 v=(0.27, -0.18, 0.61) t=0.7  maxdiff 4.12e-08  max(diff-tol) -3.61e-06  smin mine 0.080559331807220788 ref 0.080559333227251659
+pt chart0 v=(0.0, 0.0, 0.0) t=1.0  maxdiff 2.1e-06  max(diff-tol) -0.000179  smin mine 0.18972196827213328 ref 0.18972164549555598
+pt chart0 v=(0.0, 0.0, 0.0) t=-1.0  maxdiff 9.87e-07  max(diff-tol) -0.000179  smin mine 0.051922381210040155 ref 0.051922600410413446
+pt chart0 v=(-0.9, 0.85, -0.4) t=-1.0  maxdiff 2.18e-10  max(diff-tol) -1.13e-08  smin mine 0.054960365929877651 ref 0.054960365974590877
+pt chart0 v=(0.99, -0.99, 0.99) t=1.0  maxdiff 2.19e-10  max(diff-tol) -1.3e-09  smin mine 0.070837422781464945 ref 0.070837422779749873
+pt chart2 v=(0.27, -0.18, 0.61) t=0.7  maxdiff 1.86e-08  max(diff-tol) -3.61e-06  smin mine 0.03432392528790712 ref 0.034323924909516815
+pt chart2 v=(0.0, 0.0, 0.0) t=1.0  maxdiff 1.31e-06  max(diff-tol) -0.000179  smin mine 0.043966514884397304 ref 0.043966504888801397
+pt chart2 v=(0.08, -0.077, -0.897) t=1.0  maxdiff 7.42e-09  max(diff-tol) -4.59e-07  smin mine 0.00037661833600305004 ref 0.0003766204404587909
+pt chart2 v=(-0.04, -0.119, 0.922) t=0.91171582  maxdiff 4.96e-09  max(diff-tol) -3.5e-07  smin mine 0.00037662134871120845 ref 0.00037662044046080144
+ALL POINTS: max |A_poly - A_G3028center| = 2.1e-06 ; max excess over tolerance = 0
+seam q=(2.0, 1.0, 2.0, -1.0) t=0.3 max |A_chart0 - A_chart2| = 3.52e-16
+seam q=(1.0, -2.0, 1.0, 0.5) t=-0.6 max |A_chart0 - A_chart2| = 2.22e-16
+seam q=(0.3, 0.9, -1.7, 2.2) t=1.0 max |A_chart0 - A_chart2| = 1.28e-15
+check done

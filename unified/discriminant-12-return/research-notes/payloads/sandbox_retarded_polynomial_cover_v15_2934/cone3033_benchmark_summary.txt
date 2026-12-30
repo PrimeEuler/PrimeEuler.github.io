@@ -1,0 +1,110 @@
+G3033-SB benchmark summary (this machine: 4 threads used, OpenMP, g++ -O3
+-std=c++17 -fopenmp -ffp-contract=off -fno-fast-math; G3029/G3031 used
+OMP_NUM_THREADS=7 on Gravity's machine, so wall times are indicative,
+per-test user times are the cleaner comparison).
+
+Frozen-input verification: SHA-256 of every frozen input used matches the
+v15.2930 manifest (cone3027_projected_moments.py 3636ac9f...,
+cone3027_projected_moments6.txt 6bf6e0bb..., cone3028_taylor_cover.cpp
+e4b2d1e2..., cone3029_projection_replay.py eab498d4...,
+cone3029_partial_cover_results.txt 1629e207..., cone3030_parametric_
+branches.py cb51096a..., cone3031_partial_cover_results.txt cbc4f712...,
+cone3031_frontier_2000.txt 9437262c..., cone3032_upper_and_accounting.py
+2d06260f..., cone3032_upper_and_accounting_results.txt bcb0decd...).
+
+G3028 reference reproduction (before benchmarking against it):
+  ./cone3028_taylor_cover probe  -> byte-identical to deposited
+  cone3028_probe_results.txt.
+  Matched run below: tests 38400 pass 18620 reserved 0 unresolved 1288,
+  min accepted 0.00037714482989388445, passed volume
+  0.017785429954528809 (= 149195/8388608), and the produced frontier is
+  BYTE-IDENTICAL to deposited cone3029_frontier_300.txt
+  (SHA-256 e99ae0441fd3f78a2ae1ac7901e1b9a7536b354f895ba5ac4ea62f78846e7848).
+  cone3032_upper_and_accounting.py on the rerun: exact tree and volume
+  pass; feasible upper reproduced (squared ratio 1.4184315447210457e-07).
+
+Polynomial construction (cone3033_build_poly.py, single-thread Python):
+  clearing power: max moment degree x+y+z = 8 attained in the frozen
+  table, +2 from the E factors => D^10 is the least valid common power.
+  distinct monomials (v0,v1,v2,t): 19481; max total v-degree 20;
+  max t-degree 10; nonzero coefficients 3652832; max |coef|
+  5499.720170833577; max coefficient interval width 3.76e-05;
+  build wall 501.1 s (basis phase dominates; see cone3033_build_log.txt).
+  cone3033_poly_coeffs.txt SHA-256
+  de9f98e985c39c6fe81690c955b059bcf311ab721ef23610c4966e6b19e55820
+  (regenerate rather than commit, following the G3027 n6-table precedent;
+  construction is exact-integer and byte-deterministic).
+Prune (cone3033_prune.py, tau = 1e-6): kept 1615768 coefficients,
+dropped 2037064, max per-entry remainder 0.00094534130350524214.
+  cone3033_poly_coeffs_pruned.txt SHA-256
+  b7c7097eed7e6859a67deebb3cf95c7793722a3fd29d0c622a18cfc77ebe5a1d
+
+Cross-checks (cone3033_check.py, diagnostic, not enclosure proofs):
+  22 points (both charts; t = -1, 0, +1; both crossing candidates;
+  10 seeded random interior points): max |A_poly - A_G3028 center|
+  = 2.1e-06, and at every point the difference is inside the G3028
+  Taylor remainder + polynomial coefficient radii + prune remainder/D^10.
+  Seam checks (same quaternion in chart 0 and chart 2, three points
+  incl. t = 1): max |A_chart0 - A_chart2| = 1.28e-15.
+  Candidate smallest singular values from the polynomial:
+  aligned   0.00037661833600305004  (G3028 center 0.0003766204404587909)
+  separated 0.00037662134871120845  (G3028 center 0.00037662044046080144)
+
+Probe comparison at (0.27,-0.18,0.61,0.7), Hermitian error e / lower:
+  width    G3028 chart0 e      G3033 chart0 e      G3028 chart2 e   G3033 chart2 e
+  0        1.53e-08 / .07490   5.83e-04 / .07486   3.77e-08 / .02984  1.40e-03 / .02980
+  0.001    1.98e-02 / .07342   3.15e-01 / .05056   2.05e-02 / .02923  6.22e-01 / .01111
+  0.002    3.99e-02 / .07192   6.35e-01 / .02653   4.13e-02 / .02861  1.25e+00 / 0
+  0.016    3.65e-01 / .04753   5.74e+00 / 0        4.18e-01 / .01736  1.14e+01 / 0
+  Zero-width lowers agree to ~5e-05 (mine carry the prune remainder and
+  coefficient radii on the D^10-scaled matrix).  Error growth with width
+  is ~16-30x steeper for monomial-range restriction: the expanded
+  monomial basis has large cancelling coefficients (sum |coef*mono| up
+  to ~1e3-1e4 against entry values ~1e-1..1e1), so interval ranges lose
+  the cancellation that G3028's factored degree-2 Taylor model keeps.
+
+Matched benchmark (identical roots: 128 tasks at depth 6, cap 300 tests
+per task, max depth 50, target 0.000377, reserve halfwidth 0.03):
+                          G3028 (reference)     G3033 (this return)
+  tests                   38400                 38400
+  pass                    18620                 17718
+  reserved                0                     0
+  unresolved              1288                  3092
+  accepted volume         1.77854299545 %       0.00277880854 %
+  min accepted lower      0.00037714482989388445 0.00037708777369937189
+  wall (4 threads)        77.9 s                112.3 s
+  user time per test      2.98 ms               4.32 ms
+  typical accept depths   15-26                 20-40
+Verdict: as implemented (monomial-range restriction of the expanded
+D^10 numerator), the polynomial cover is ~1.45x slower per box than
+G3028 and accepts ~640x less volume at matched cap, because it needs
+roughly 10-14 additional split levels.  This is a negative result for
+this evaluator design; it is not a defect in the polynomial, whose
+point values cross-check against G3028/G3014-lineage data (above).
+The proposed improvement (not implemented here): G2939-style dyadic
+coefficient restriction in a shifted local basis with certified tail
+truncation, so cancellation is resolved once per parent box instead of
+being re-lost at every box by global monomial ranges; or factored-form
+high-order Taylor models with the static part separated (G3031's own
+alternative suggestion).
+
+Frontier resume (cone3033_poly_cover resume on cone3031_frontier_2000.txt,
+cap 500 tests per leaf, max depth 50, target 0.000377, reserve 0.03):
+  resume tests 571000 (every leaf exhausted its cap), pass 276309,
+  reserved 0, unresolved 19524 open leaves, min accepted
+  0.00037701540846898267, wall 1539.6 s (4 threads).
+  Resume accepted volume 6.4797398509064408e-05 of the two-chart total.
+  Combined exact accounting (cone3033_accounting.py, tree identity and
+  frontier uniqueness/volume verified):
+    passed   103575781954673/1125899906842624 = 9.199377433570621 %
+             (G3031 alone: 9.192897693719715 %; gain +0.0064797399 pp)
+    reserved 0
+    open     1022324124887951/1125899906842624 = 90.80062256642938 %
+  The exterior cover is NOT closed.  Bottleneck, measured: the open
+  volume sits in shallow leaves (depths 8-21) whose widths are far above
+  the monomial-range evaluator's useful range (Hermitian error there is
+  10-100x the acceptance threshold), while the budget is consumed by
+  deep splitting (acceptances at depths 22-49) on boxes of negligible
+  volume.  571000 additional tests bought +0.0065 pp of exclusion.
+  No reserved boxes were reached (same as G3029/G3031): no explored box
+  was wholly contained in a candidate neighborhood.

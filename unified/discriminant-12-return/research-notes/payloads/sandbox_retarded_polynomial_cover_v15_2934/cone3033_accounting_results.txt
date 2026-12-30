@@ -1,0 +1,4 @@
+combined exact passed fraction 103575781954673/1125899906842624 = 0.09199377433570621
+combined exact reserved fraction 0 = 0.0
+combined exact open fraction 1022324124887951/1125899906842624 = 0.9080062256642938
+combined percent excluded 9.199377433570621 resume tests 571000 resume pass/reserve/open 276309 0 19524 exact tree and volume pass
