@@ -1,0 +1,90 @@
+==============================================================================
+PART 1 -- Exact split of the G2779 per-arm tail cap; lapse cancellation
+==============================================================================
+path slot sum (nonzero q + homogeneous)      = 11919/200 = 59.595
+path coefficient  a_cap*slots*2              = 76.2816
+lapse coefficient a_cap*|phi|*2              = 60.672
+reconstructed per-arm coefficient            = 136.9536  (ledgered outward cap: 140; consistent: True)
+ledgered differential coefficient (2 x cap)  = 280
+differential coefficient, lapse cancelled    = 152.5632
+shrink factor                                = 1.835305
+J23: E_J = 1.0988684021e-02;  ledgered differential cap = 6.1536630520e-03;  lapse-cancelled cap = 3.3529375962e-03
+      cap/|band N48 difference| : ledgered 1.2284e+06,  lapse-cancelled 6.6932e+05
+      cap/|band N24 difference| : ledgered 3.4398e+04,  lapse-cancelled 1.8743e+04
+J255: E_J = 5.4682921429e-05;  ledgered differential cap = 3.0622436000e-05;  lapse-cancelled cap = 1.6685202957e-05
+      cap/|band N48 difference| : ledgered 6.1129e+03,  lapse-cancelled 3.3307e+03
+      cap/|band N24 difference| : ledgered 1.7118e+02,  lapse-cancelled 9.3268e+01
+E_J required for cap to reach |N48 sample|   = 1.641775e-08  (E_J23/E_J_required = 6.6932e+05)
+NOTE: the N48 sample is a retained-band value, not a lower bound on the
+continuum |difference|; the required-E_J figure is a scale statement only.
+
+==============================================================================
+PART 2 -- Out-and-back path kernel of one metric-slot Fourier mode
+==============================================================================
+closed-form vs quadrature max error (4 generic (mu,m)): 1.48e-52
+
+Arm-difference kernel kappa_+(mu;q) = I_+(mu,q_x) - I_+(mu,q_y)  (scalar/TT slot)
+kappa_-(mu;q) = I_-(mu,q_x) - I_-(mu,q_y)  (shift slot)
+full path-kernel scale 2X = 0.004
+tail axial   j=(50,0,0)   q=(25.0,0.0,0.0) mu=14.4453: |kappa_+| = 9.99861e-5   |kappa_-| = 9.62935e-7
+tail axial   j=(0,50,0)   q=(0.0,25.0,0.0) mu=14.4453: |kappa_+| = 9.99861e-5   |kappa_-| = 9.62935e-7
+tail mixed   j=(50,26,0)  q=(25.0,13.0,0.0) mu=16.2788: |kappa_+| = 4.79933e-5   |kappa_-| = 5.20872e-7
+tail mixed   j=(62,10,24) q=(31.0,5.0,12.0) mu=19.4165: |kappa_+| = 0.000103977   |kappa_-| = 1.34602e-6
+symmetric    j=(37,37,0)  q=(18.5,18.5,0.0) mu=15.1162: |kappa_+| = 0.0   |kappa_-| = 0.0
+retained ax. j=(16,0,0)   q=(8.0,0.0,0.0) mu=4.65475: |kappa_+| = 3.19995e-5   |kappa_-| = 9.93004e-8
+symmetric mode q_x = q_y: kappa_+ = 0 exactly (cancellation subset).
+damped axial tail mode j=(50,0,0): |kappa_+| = 9.98707e-5  (e^{-s} envelope does not create a zero)
+mu-scan [0,40] for axial tail mode: sign changes of Re kappa_+ on grid = 0 (kappa_+ is analytic in mu and not identically zero, so any zeros are isolated)
+
+PART 2b -- Leading order of kappa_+ in X: kappa_+ = i (q_x - q_y) X^2 + O(X^3)
+The tent path min(u, 2X-u) has first moment int_0^{2X} tent(u) du = X^2 exactly;
+differencing the arms converts each mode's monopole (2X) contribution into a
+dipole ((q_x-q_y) X^2) contribution -- suppressed per mode, never cancelled
+off the symmetric subset, and growing with |q_x - q_y| until mX ~ 1.
+X=0.002 q=(25.0,0.0): kappa_+ = (-4.55355e-6 + 9.98824e-5j), i(q_x-q_y)X^2 = (0.0 + 0.0001j), ratio = (0.998824 + 0.0455355j)
+X=0.0002 q=(25.0,0.0): kappa_+ = (-4.5557e-9 + 9.99988e-7j), i(q_x-q_y)X^2 = (0.0 + 1.0e-6j), ratio = (0.999988 + 0.0045557j)
+X=2.0e-5 q=(25.0,0.0): kappa_+ = (-4.55573e-12 + 1.0e-8j), i(q_x-q_y)X^2 = (0.0 + 1.0e-8j), ratio = (1.0 + 0.000455573j)
+X=0.002 q=(25.0,13.0): kappa_+ = (-2.77687e-6 + 4.79129e-5j), i(q_x-q_y)X^2 = (0.0 + 4.8e-5j), ratio = (0.998185 + 0.0578514j)
+tail axial   j=(50,0,0)  : |kappa_+|/(2X) = 0.025  (per-mode suppression vs trivial bound; no exact cancellation)
+tail axial   j=(0,50,0)  : |kappa_+|/(2X) = 0.025  (per-mode suppression vs trivial bound; no exact cancellation)
+tail mixed   j=(50,26,0) : |kappa_+|/(2X) = 0.012  (per-mode suppression vs trivial bound; no exact cancellation)
+tail mixed   j=(62,10,24): |kappa_+|/(2X) = 0.02599  (per-mode suppression vs trivial bound; no exact cancellation)
+
+==============================================================================
+PART 3 -- Sign is not determined by any finite exact coefficient
+==============================================================================
+retained N48/J23 difference           = -5.009488e-09
+lapse-cancelled differential tail cap = 3.352938e-03
+continuum difference consistent with retained band + envelope class:
+  [-3.352943e-03, 3.352933e-03]  -- spans both signs: True
+The difference functional has nonzero kernel components at arbitrarily
+high |q| (Part 2), hence infinite rank on the source spectrum: sources in
+the G2779 envelope class agreeing on ANY finite set of exact coefficients
+(in particular on any single coefficient) but differing in one tail mode
+with kappa != 0 have different delays; at envelope scale the induced
+change exceeds the retained difference by the cap ratio of Part 1.
+
+PART 3b -- Optimistic kernel-aware cap (gifted uniform suppression)
+The smallest per-mode suppression |kappa_+|/(2X) observed at the band edge
+in Part 2b is 0.012. Gifting EVERY omitted mode that suppression (not a
+bound: deeper-tail modes have larger ratios, growing with |q_x - q_y|):
+J23: gifted cap = 4.023525e-05;  ratio to |N48 sample| = 8.0318e+03  (still > 1: no certification)
+J255: gifted cap = 2.002224e-07;  ratio to |N48 sample| = 3.9969e+01  (still > 1: no certification)
+
+==============================================================================
+PART 4 -- The difference is a residual of near-cancellation, not a coefficient
+==============================================================================
+N16: |deltaT_x| = 1.844193e-06, |deltaT_y| = 1.785342e-06, |x-y|/|arm| ~ 3.191e-02, sign(x-y) = +
+N24: |deltaT_x| = 3.625658e-06, |deltaT_y| = 3.446763e-06, |x-y|/|arm| ~ 4.934e-02, sign(x-y) = +
+N32: |deltaT_x| = 3.682523e-06, |deltaT_y| = 3.593412e-06, |x-y|/|arm| ~ 2.420e-02, sign(x-y) = +
+N48: |deltaT_x| = 3.552727e-06, |deltaT_y| = 3.557737e-06, |x-y|/|arm| ~ 1.410e-03, sign(x-y) = -
+Partial sums are not sign-stable under band refinement (N32 + -> N48 -).
+
+==============================================================================
+PART 5 -- Godel side, for contrast
+==============================================================================
+g_phiphi ~ sinh^2 r (1 - sinh^2 r): zero at sinh r = 1, r_c = ln(1+sqrt2) = asinh(1) = 0.88137358702
+One closed-form coefficient of one variable; sign decided pointwise,
+no integral, no tail, no estimation. The K4 clock functional has no
+stationary Killing congruence and no pointwise coefficient: the delay
+is a two-pass retarded integral of a time-dependent prescribed field.
