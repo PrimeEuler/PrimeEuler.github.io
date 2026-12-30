@@ -1,0 +1,27 @@
+trial scalar Bernstein 1.0
+PASS Bernstein (-1, -1, -1, -1) rho 1.0 nodes 55 accepted 24 inner 4 maxdepth 12
+FAIL Bernstein (-1, -1, 1, -1) rho 1.0 nodes 445 accepted 195 inner 12 depth 44 pending 30 gap -6.002309637443597e-12 box [[0.05517578125, 0.055419921875], [0.00830078125, 0.0087890625], [0.873046875, 0.875], [0.0, 0.000244140625]]
+trial scalar Bernstein 0.96875
+PASS Bernstein (-1, -1, -1, -1) rho 0.96875 nodes 53 accepted 23 inner 4 maxdepth 11
+FAIL Bernstein (-1, -1, 1, -1) rho 0.96875 nodes 393 accepted 171 inner 11 depth 44 pending 28 gap -2.1428773660252272e-12 box [[0.0589599609375, 0.05908203125], [0.0185546875, 0.01953125], [0.869140625, 0.87109375], [0.0, 0.000244140625]]
+trial scalar Bernstein 0.875
+PASS Bernstein (-1, -1, -1, -1) rho 0.875 nodes 47 accepted 21 inner 3 maxdepth 11
+FAIL Bernstein (-1, -1, 1, -1) rho 0.875 nodes 289 accepted 123 inner 7 depth 44 pending 28 gap -2.5377334671156863e-12 box [[0.06591796875, 0.066162109375], [0.01708984375, 0.017578125], [0.998046875, 1.0], [0.0, 0.000244140625]]
+trial scalar Bernstein 0.8125
+PASS Bernstein (-1, -1, -1, -1) rho 0.8125 nodes 47 accepted 21 inner 3 maxdepth 11
+PASS Bernstein (-1, -1, 1, -1) rho 0.8125 nodes 513 accepted 240 inner 17 maxdepth 36
+PASS Bernstein (-1, 1, -1, -1) rho 0.8125 nodes 19 accepted 9 inner 1 maxdepth 9
+PASS Bernstein (-1, 1, 1, -1) rho 0.8125 nodes 61 accepted 26 inner 5 maxdepth 18
+PASS Bernstein (1, -1, -1, -1) rho 0.8125 nodes 71 accepted 31 inner 5 maxdepth 18
+PASS Bernstein (1, -1, 1, -1) rho 0.8125 nodes 19 accepted 9 inner 1 maxdepth 9
+FAIL Bernstein (1, 1, -1, -1) rho 0.8125 nodes 334 accepted 141 inner 12 depth 44 pending 27 gap -8.36438416909946e-13 box [[0.081298828125, 0.08154296875], [0.037353515625, 0.03759765625], [0.99609375, 1.0], [0.0, 0.000244140625]]
+trial scalar Bernstein 0.75
+PASS Bernstein (-1, -1, -1, -1) rho 0.75 nodes 39 accepted 19 inner 1 maxdepth 11
+PASS Bernstein (-1, -1, 1, -1) rho 0.75 nodes 199 accepted 81 inner 19 maxdepth 22
+PASS Bernstein (-1, 1, -1, -1) rho 0.75 nodes 19 accepted 9 inner 1 maxdepth 9
+PASS Bernstein (-1, 1, 1, -1) rho 0.75 nodes 57 accepted 23 inner 6 maxdepth 18
+PASS Bernstein (1, -1, -1, -1) rho 0.75 nodes 63 accepted 26 inner 6 maxdepth 17
+PASS Bernstein (1, -1, 1, -1) rho 0.75 nodes 19 accepted 9 inner 1 maxdepth 9
+PASS Bernstein (1, 1, -1, -1) rho 0.75 nodes 185 accepted 76 inner 17 maxdepth 21
+PASS Bernstein (1, 1, 1, -1) rho 0.75 nodes 43 accepted 20 inner 2 maxdepth 12
+FULL PASS Bernstein rho 0.75 nodes 624 growth 3.254454315818225e-10 minimum margin 6.9501081215720766e-12

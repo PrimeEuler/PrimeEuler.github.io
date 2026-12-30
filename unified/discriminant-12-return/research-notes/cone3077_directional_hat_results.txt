@@ -1,0 +1,6 @@
+trial direction 0.75
+FAIL directional aligned rho 0.75 nodes 1503 depth 10 psd 72 direction 675 pending 8 vertices 2056 tail 0.2535356014821525 failed box [[-0.375, 0.0], [-0.75, -0.375], [-0.75, -0.65625], [-0.5625, -0.375]]
+trial direction 0.6875
+FAIL directional aligned rho 0.6875 nodes 1501 depth 18 psd 243 direction 503 pending 8 vertices 2488 tail 0.1266404762660102 failed box [[-0.4296875, -0.34375], [-0.6015625, -0.515625], [0.623046875, 0.64453125], [-0.55859375, -0.515625]]
+trial direction 0.625
+PASS directional aligned rho 0.625 nodes 143 psd 57 direction 15 depth 22 vertices 432 max interp 0.25615536665804645 tail 0.059947216755918104 growth 8.568982275400575e-09

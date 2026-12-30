@@ -1,0 +1,2 @@
+direct canonical trial 1.0
+PASS physical separated rho 1.0 nodes 861 leaves 431 depth 15 vertices 1456 max interp 0.393102722808549 tail 0.3218971445486635 growth 5.7278427618962866e-08

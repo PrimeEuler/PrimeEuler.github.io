@@ -1,0 +1,25 @@
+orthant (-1, -1, -1, -1) rho 1.0
+FAIL directional aligned rho 1.0 nodes 1002 depth 13 psd 0 direction 496 pending 9 vertices 1552 tail 3.8409152458534095 failed box [[-0.5, -0.25], [-0.75, -0.625], [-0.96875, -0.9375], [-0.875, -0.75]]
+orthant (-1, -1, -1, -1) rho 0.875
+FAIL directional aligned rho 0.875 nodes 1000 depth 18 psd 2 direction 492 pending 11 vertices 1507 tail 1.239802637836121 failed box [[-0.328125, -0.21875], [-0.65625, -0.6015625], [-0.833984375, -0.8203125], [-0.73828125, -0.7109375]]
+orthant (-1, -1, -1, -1) rho 0.75
+PASS directional aligned rho 0.75 nodes 9 psd 5 direction 0 depth 4 vertices 48 max interp 0.19237323484090307 tail 0.35118022742329236 growth 6.200539761022101e-09
+orthant (-1, -1, 1, -1) rho 0.75
+FAIL directional aligned rho 0.75 nodes 1000 depth 13 psd 148 direction 348 pending 7 vertices 1705 tail 0.4181858684422271 failed box [[-0.5625, -0.375], [-0.75, -0.65625], [0.7265625, 0.75], [-0.75, -0.65625]]
+orthant (-1, -1, -1, -1) rho 0.6875
+PASS directional aligned rho 0.6875 nodes 3 psd 2 direction 0 depth 1 vertices 24 max interp 0.1540440296727329 tail 0.17539462410665363 growth 6.203967562247582e-09
+orthant (-1, -1, 1, -1) rho 0.6875
+PASS directional aligned rho 0.6875 nodes 17 psd 9 direction 0 depth 7 vertices 76 max interp 0.1561255568953442 tail 0.20889061521224356 growth 5.2164808700136875e-09
+orthant (-1, 1, -1, -1) rho 0.6875
+PASS directional aligned rho 0.6875 nodes 3 psd 2 direction 0 depth 1 vertices 24 max interp 0.14753891314500242 tail 0.18711180477853714 growth 5.818694248439633e-09
+orthant (-1, 1, 1, -1) rho 0.6875
+PASS directional aligned rho 0.6875 nodes 3 psd 2 direction 0 depth 1 vertices 24 max interp 0.14873934717528473 tail 0.19269953707218943 growth 5.651313422199156e-09
+orthant (1, -1, -1, -1) rho 0.6875
+PASS directional aligned rho 0.6875 nodes 7 psd 4 direction 0 depth 3 vertices 40 max interp 0.14570748684321422 tail 0.19305747631732073 growth 5.64091605439966e-09
+orthant (1, -1, 1, -1) rho 0.6875
+PASS directional aligned rho 0.6875 nodes 9 psd 5 direction 0 depth 4 vertices 48 max interp 0.14298670337329394 tail 0.18678247909362355 growth 5.828870400789441e-09
+orthant (1, 1, -1, -1) rho 0.6875
+PASS directional aligned rho 0.6875 nodes 7 psd 4 direction 0 depth 3 vertices 40 max interp 0.15224870863756929 tail 0.2092696601072972 growth 5.20712690530916e-09
+orthant (1, 1, 1, -1) rho 0.6875
+PASS directional aligned rho 0.6875 nodes 3 psd 2 direction 0 depth 1 vertices 24 max interp 0.1485165293350455 tail 0.17509447944551162 growth 6.2145497583518434e-09
+FULL PASS orthants 0.6875 52 30 0

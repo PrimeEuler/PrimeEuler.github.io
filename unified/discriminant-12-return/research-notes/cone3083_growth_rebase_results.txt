@@ -1,0 +1,6 @@
+aligned source gate 3081 moving radius 0.025390625 fixed homogeneous radius 0.025390618804359832 fixed canonical radius 0.025390618804359832 canonical improvement 1663.999593962526
+aligned B lower 0.48187187800830994 B upper 1.5181281219919476 Schur growth 5.813436339996598e-12 eigenvalue growth exact lower numerator / 2^160 16066387048235168147367061960940628 approx 1.099306811422855e-14
+separated source gate 3080, moving radius 0.03125 fixed canonical radius 0.03124999992804268
+separated B lower 0.4279183497039773 B upper 1.5720816502960238 Schur growth 1.474231857175479e-08 eigenvalue growth lower numerator / 2^160 33696535006695751385158309474964152518 approx 2.305610486228037e-11
+G3028 original separated reserve contained, extra margin 0.0012499913453268138
+G3028 original separated reserve contained, extra margin 0.001249991345326817
