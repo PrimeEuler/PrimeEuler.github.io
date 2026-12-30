@@ -1,0 +1,2 @@
+separated seconds 42.14151484300001 lines 1397 maximum integral jet tail 4.89882473524e-32
+aligned seconds 42.235178063999996 lines 1397 maximum integral jet tail 7.71557438306e-32

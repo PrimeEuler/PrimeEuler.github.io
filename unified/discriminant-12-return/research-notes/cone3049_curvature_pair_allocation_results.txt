@@ -1,0 +1,11 @@
+separatedaligned  frame inverse norm upper 1.4922763258598313 center residual 0.4531383409176089
+frame inverse norm upper 1.6634854472677403 center residual 0.001024171543342264
+separated rho 1.0 radius about actual root 0.00390625 residual 1.1471773330759294 B lower 0.9524189303311525 PASS False
+aligned rho 1.0 radius about actual root 0.00390625 residual 10.220636699120544 B lower 0.936793676679915 PASS False
+separated rho 0.75 radius about actual root 0.0029296875 residual 0.4689108060723155 B lower 0.964648494749902 PASS True
+separated det lower quadratic coefficient 2.872815880987394e-06
+aligned rho 0.75 radius about actual root 0.0029296875 residual 3.6858261883748873 B lower 0.9531021730622009 PASS False
+aligned rho 0.5 radius about actual root 0.001953125 residual 1.1990954821842692 B lower 0.9690696794819771 PASS False
+aligned rho 0.375 radius about actual root 0.00146484375 residual 0.7521885921526493 B lower 0.976926937452775 PASS True
+aligned det lower quadratic coefficient 2.655157650803797e-07
+certified actual-root radii [Fraction(3, 8), Fraction(3, 4)]

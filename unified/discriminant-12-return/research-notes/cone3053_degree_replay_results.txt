@@ -1,0 +1,4 @@
+face True shifted Gram coefficient overlaps 150
+aligned degree 5/6 rescaled shared polynomial coefficients 1386 PASS
+face False shifted Gram coefficient overlaps 150
+separated degree 5/6 rescaled shared polynomial coefficients 1386 PASS
