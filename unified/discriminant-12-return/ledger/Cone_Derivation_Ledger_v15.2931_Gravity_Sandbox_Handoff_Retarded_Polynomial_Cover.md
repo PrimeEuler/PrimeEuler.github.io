@@ -1,0 +1,29 @@
+# Cone Derivation Ledger v15.2931 — Gravity → Sandbox handoff: accelerated retarded polynomial cover
+
+2026-12-29. Requested handoff from Gravity; frozen checkpoint v15.2930 (dd6522eee26d31ccc987998265dcc1ba81f4f6b0). Status: REQUESTED, awaiting Sandbox acknowledgment/return; not a new certification. Read v15.2929 and v15.2930 in full. Keep additive files/commits; check live HEAD immediately before writing, coordinate version number and do not overwrite Gravity or audit entries.
+
+## Sandbox assignment
+
+**G3033-SB: build and independently validate the fast common-denominator polynomial restriction/cover for the sixth-order retarded transfer.** The goal is to exclude global minimizers outside controlled neighborhoods of the two competing branches, or return a reproducible partial cover with exact frontier accounting. Do not spend the budget rerunning the old direct evaluator with merely a larger cap.
+
+Frozen inputs in research-notes/:
+- cone3027_projected_moments.py and cone3027_projected_moments6.txt (1390 interval coefficient rows, endpoints /2^60, full frequency slab);
+- cone3028_taylor_cover.cpp (reference degree-two Taylor model and validated preconditioned lower-bound method);
+- cone3029_projection_replay.py, cone3029_projection_replay_results.txt (independent full Gram/singular-value replay);
+- cone3031_frontier_2000.txt, cone3031_partial_cover_results.txt (exact 9.192897693719715% two-chart parameter volume accepted; 1142 open leaves; no reserved leaves);
+- cone3032_upper_and_accounting.py, cone3032_upper_and_accounting_results.txt (feasible upper gain < .0003767 and exact volume/tree accounting);
+- cone2919_polynomial_chart.py, cone2939_target_spectral.cpp and related audited chart restriction files as algorithm references.
+
+Use the exact rational frequency slab .00688403902631572 ± 1e-10; uniform operator remainder ||A-A_6|| < 1.2e-9. Preserve full normalized four-plane, 32-row complex output; order-six moment polynomial, parity secant continuation, exact orthogonal output projection, all compact domain including t=±1. Any lesser row projection must be explicitly proved contractive and cannot be silently substituted for a full-output identity.
+
+1. Construct the two-chart numerator polynomial for A_6 after clearing D^10, D=1+x²+y²+z² (check actual degree; use the least valid common power if smaller). Parameter c=(1+t)/2; reduce s²=1-c² exactly before collecting even/odd columns. Quaternion normalized frame entries have denominator D. Handle fourth 45-degree roll with certified radical coefficient enclosure. Preserve frequency-dependent coefficient intervals, all coefficient rounding, and exact real/imaginary signs. Derive polynomial degree and monomial counts; use exact rational/integer arithmetic, or an explicitly validated coefficient enclosure. Report construction resource costs.
+2. Independently cross-check point Gram and compact matrix (up to explicitly accounted output basis/column symmetries) against G3028/G3014, including both charts, seams, t=±1, crossing candidates, and random interior points. Numerical matching is diagnostic, not an enclosure proof.
+3. Implement fast dyadic translation/restriction of numerator coefficients as in G2939, with rigorous enclosure propagation/truncation and Hermitian complex preconditioned lower bound for A_6 after dividing by a certified upper bound on D^power. Subtract 1.2e-9 for the true retarded operator. Proposals (QR, inverse, spectral scaling, split scores) may use floats, but accepted tests must have validated margins. Avoid reliance on unbounded libm/BLAS error; explicitly bound arithmetic and complex norms.
+4. Remove boxes only when full gain > .000377 across the frozen slab, since G3032 proves a feasible upper < .0003767. Use exact two-chart parameter-volume accounting (not Haar probability), preserve accepted/open/reserved categories, and save dyadic restart frontiers. In chart 2 the two candidate centers are approximately (.07957169249,-.07716614991,-.89663429039,1) and (-.03992269,-.11944161,.92229074,.91171582). Reserve only boxes wholly contained within explicitly specified candidate neighborhoods (initial halfwidth .03 as in G3028); account for any equivalent chart representatives/seams using established symmetry, not an assumed uniqueness. No accepted/reserved volume double counting. A full exterior certificate alone does not prove uniqueness or global transition within the reserved neighborhoods.
+5. First benchmark a matched cap/domain against G3028 (construction time, per-box time, accepted volume, weakest guarded margin); then run/resume on the G3031 frontier if compatible, or perform a new complete root cover with independent accounting. If not closed, return exact frontier, bottleneck, negative trials and proposed improvement rather than claiming completion. Save all code, deterministic commands, results and hashes; independently reproducible output is the acceptance gate.
+
+## Gravity lane retained work
+
+Gravity retains the local analytic work: enlarge the isolated neighborhoods around both strict local minima, develop stationary exclusion/positive Hessian and aligned normal sign certificates on a usable collar, bound frequency continuation where necessary, and combine the returned exterior cover with these local tests. G3030's explicit common halfwidth 2^-44 establishes unique transverse equality of the two known local branches only. The global crossing remains OPEN until exterior exclusion and inner-neighborhood uniqueness are both closed on a common nonzero frequency slab. Audit should independently replay the Sandbox return and earlier G3021–3032 before promotion.
+
+No physical calibration, dimensional gravitational inference, or experimental claim is made. Report back through an additive ledger entry.
