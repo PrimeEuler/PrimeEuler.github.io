@@ -1,0 +1,9 @@
+face True halfwidth bits 25 radius 2.9802322387695312e-08 Hessian congruence error 3.7594553399232438 normal lambda slope (-2.0598755803902614e-06, -1.96096363985129e-06) max parametric displacement bound 6.19564016813317e-09 pass False
+face False halfwidth bits 23 radius 1.1920928955078125e-07 Hessian congruence error 3.7330761977509845 normal lambda slope (-1.515696234913243e-07, 1.515643708327992e-07) max parametric displacement bound 7.195731845806653e-11 pass False
+face True halfwidth bits 26 radius 1.4901161193847656e-08 Hessian congruence error 1.8798453377521342 normal lambda slope (-2.035140548004279e-06, -1.985680046507901e-06) max parametric displacement bound 6.19564016813317e-09 pass False
+face False halfwidth bits 24 radius 5.960464477539063e-08 Hessian congruence error 1.8664707626610089 normal lambda slope (-7.578281690649729e-08, 7.578150372422668e-08) max parametric displacement bound 7.195731845806653e-11 pass False
+face True halfwidth bits 27 radius 7.450580596923828e-09 Hessian congruence error 0.9400883029771545 normal lambda slope (-2.022773188390542e-06, -1.998038143262462e-06) max parametric displacement bound 6.19564016813317e-09 pass True
+certified full-slab collar True 2^-27
+face False halfwidth bits 25 radius 2.9802322387695312e-08 Hessian congruence error 0.9332641515739014 normal lambda slope (-3.7892260553655e-08, 3.7891932242178695e-08) max parametric displacement bound 7.195731845806653e-11 pass True
+certified full-slab collar False 2^-25
+local uniqueness theorem across the entire frozen frequency slab; two collars 27 25 global exterior OPEN

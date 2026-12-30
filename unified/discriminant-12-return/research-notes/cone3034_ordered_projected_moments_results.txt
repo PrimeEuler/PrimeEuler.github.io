@@ -1,0 +1,2 @@
+nonzero ordered moment coefficients 2367 per order {0: 17, 1: 64, 2: 153, 3: 297, 4: 447, 5: 608, 6: 781}
+ordered coefficient slab replay max midpoint discrepancy 8.673617379884035e-19
