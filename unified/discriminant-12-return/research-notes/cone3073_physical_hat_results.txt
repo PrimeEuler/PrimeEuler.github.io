@@ -1,0 +1,6 @@
+physical separated rho 1.0
+physical aligned rho 0.625
+FAIL physical aligned rho 0.625 nodes 58 depth 24 accepted 20 pending 17 vertices 184 tail 0.059947216755918104
+physical aligned rho 0.5625
+PASS physical aligned rho 0.5625 nodes 19 leaves 10 depth 6 vertices 88 max interp 0.19685853462994557 tail 0.026569272477726533 growth 8.574634672156826e-09
+PASS physical separated rho 1.0 nodes 417 leaves 209 depth 12 vertices 811 max interp 0.4477255561895298 tail 0.1963098360504074 growth 4.2260084232235526e-08

@@ -1,0 +1,2 @@
+FAIL scalar aligned rho 0.75 nodes 2173 depth 32 pending 10 accepted 922 old 17 disjoint 142 rl 0.75 low -5.1943788027242863e-11 tail 1.252396041523174e-10
+FAIL scalar aligned rho 0.6875 nodes 1565 depth 32 pending 10 accepted 640 old 19 disjoint 118 rl 0.6875 low -1.4801112776248455e-11 tail 6.561383635778034e-11

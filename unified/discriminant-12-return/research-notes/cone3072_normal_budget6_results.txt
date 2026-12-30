@@ -1,0 +1,6 @@
+aligned degree6 extra normal rho 0.75
+FAIL budget/depth 32 depth 22 vertices 10 pending 13 accepted 0 skipped 9 tail 0.8216694591866873
+aligned degree6 extra normal rho 0.6875
+FAIL budget/depth 457 depth 22 vertices 794 pending 12 accepted 116 skipped 106 tail 0.5122851764963555
+aligned degree6 extra normal rho 0.65625
+PASS aligned rho 0.65625 cells 35 accepted 18 disjoint 0 depth 5 vertices 102 max interpolation 0.08344475548480834 tail 0.39859514029154086 growth 8.599043913796731e-09

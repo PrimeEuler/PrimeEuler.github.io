@@ -1,0 +1,12 @@
+separated cross-scale/degree coefficient overlaps 2310
+aligned cross-scale/degree coefficient overlaps 2310
+separated degree8 rho 1.0 entry/poly remainder 1.1670186852875855e-09
+aligned degree8 rho 0.625 entry/poly remainder 1.7437194357903482e-09
+FAIL budget/depth 152 depth 22 vertices 350 pending 11 accepted 42 skipped 28 tail 0.059947216755918104
+aligned degree8 rho 0.5 entry/poly remainder 1.5044036858809133e-09
+PASS aligned rho 0.5 cells 63 accepted 32 disjoint 0 depth 7 vertices 153 max interpolation 0.2126727409938988 tail 0.010845080058558004 growth 8.58061869831614e-09
+FAIL budget/depth 800 depth 8 vertices 1133 pending 5 accepted 258 skipped 139 tail 0.1963098360504074
+separated degree8 rho 0.875 entry/poly remainder 1.0082441771873525e-09
+FAIL budget/depth 800 depth 8 vertices 1137 pending 3 accepted 276 skipped 122 tail 0.06660185792414282
+separated degree8 rho 0.75 entry/poly remainder 8.831307031152552e-10
+PASS separated rho 0.75 cells 531 accepted 201 disjoint 65 depth 12 vertices 823 max interpolation 0.2813889116568183 tail 0.01982978832227014 growth 4.2260084232235526e-08

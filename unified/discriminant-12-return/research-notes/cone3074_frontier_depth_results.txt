@@ -1,0 +1,10 @@
+max depth 8 cumulative leaves 128 global volume 1/4 percentage points 25.0 share of open 27.532850869728453
+max depth 9 cumulative leaves 383 global volume 511/1024 percentage points 49.90234375 share of open 54.958151540747025
+max depth 10 cumulative leaves 736 global volume 1375/2048 percentage points 67.138671875 share of open 73.94076161304028
+max depth 11 cumulative leaves 1158 global volume 793/1024 percentage points 77.44140625 share of open 85.28730757693226
+max depth 12 cumulative leaves 1647 global volume 6833/8192 percentage points 83.41064453125 share of open 91.8613134730735
+max depth 13 cumulative leaves 2186 global volume 14205/16384 percentage points 86.700439453125 share of open 95.48441079211246
+max depth 14 cumulative leaves 2796 global volume 7255/8192 percentage points 88.56201171875 share of open 97.5345864550195
+max depth 16 cumulative leaves 4199 global volume 7385/8192 percentage points 90.14892578125 share of open 99.28227718405499
+max depth 20 cumulative leaves 7792 global volume 951603/1048576 percentage points 90.75193405151367 share of open 99.94637865519029
+max depth 50 cumulative leaves 19524 global volume 1022324124887951/1125899906842624 percentage points 90.80062256642938 share of open 100.0
