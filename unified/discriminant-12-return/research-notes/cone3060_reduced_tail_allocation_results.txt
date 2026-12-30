@@ -1,0 +1,22 @@
+separated rho 1.0 normal fraction 0.0 row cap 1.2999255035828952 PASS False
+aligned rho 1.0 normal fraction 0.0 row cap 1.4875203805565536 PASS False
+aligned rho 1.0 normal fraction 0.25 row cap 1.1196959464240477 PASS False
+separated rho 0.9375 normal fraction 0.0 row cap 1.1891486683622199 PASS False
+aligned rho 1.0 normal fraction 0.5 row cap 1.0885226425897785 PASS False
+separated rho 0.875 normal fraction 0.0 row cap 1.0825561575981457 PASS False
+aligned rho 1.0 normal fraction 0.75 row cap 1.073765480336 PASS False
+separated rho 0.8125 normal fraction 0.0 row cap 0.9800879732579428 PASS False
+aligned rho 1.0 normal fraction 1.0 row cap 1.0663919174460232 PASS False
+separated rho 0.75 normal fraction 0.0 row cap 0.881686996323718 PASS True
+separated radius 0.005859375 cap 0.881686996323718
+aligned rho 0.9375 normal fraction 0.0 row cap 1.3607842962469257 PASS False
+aligned rho 0.9375 normal fraction 0.25 row cap 1.0410090341634288 PASS False
+aligned rho 0.9375 normal fraction 0.5 row cap 1.013461050803871 PASS False
+aligned rho 0.9375 normal fraction 0.75 row cap 1.0015878223646089 PASS False
+aligned rho 0.9375 normal fraction 1.0 row cap 0.993042219677508 PASS False
+aligned rho 0.875 normal fraction 0.0 row cap 1.2391410936886105 PASS False
+aligned rho 0.875 normal fraction 0.25 row cap 0.971007481148166 PASS False
+aligned rho 0.875 normal fraction 0.5 row cap 0.9468843881903581 PASS True
+aligned rho 0.875 normal fraction 0.75 row cap 0.9376716604345836 PASS True
+aligned rho 0.875 normal fraction 1.0 row cap 0.9268407022343583 PASS True
+aligned radius 0.0068359375 cap 0.9268407022343583

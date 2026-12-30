@@ -1,0 +1,2 @@
+PASS aligned rho 1.0 cells 1 accepted 1 disjoint 0 depth 0 vertices 16 max interpolation 0.18056323992620574 tail 0.09032929718498203 growth 8.608532401975437e-09
+PASS separated rho 1.0 cells 1 accepted 1 disjoint 0 depth 0 vertices 16 max interpolation 0.4032870505048776 tail 0.00896224532929659 growth 4.2260084232235526e-08

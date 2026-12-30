@@ -1,0 +1,14 @@
+aligned scale replay overlaps 2310
+separated scale replay overlaps 2310
+separated rho 1.0 tail gains 73.95983837035064
+aligned rho 1.0 tail gains 77.39689952514192
+FAIL budget/depth 37 depth 22 vertices 12 pending 12 accepted 0 skipped 12 tail 4.059429290353613
+aligned rho 0.875 tail gains 83.9531632572789
+FAIL budget/depth 37 depth 22 vertices 12 pending 12 accepted 0 skipped 12 tail 1.9193865150989138
+aligned rho 0.75 tail gains 90.72717063172472
+FAIL budget/depth 32 depth 22 vertices 10 pending 13 accepted 0 skipped 9 tail 0.8216694591866873
+aligned rho 0.625 tail gains 97.67114212960112
+PASS aligned rho 0.625 cells 73 accepted 35 disjoint 2 depth 9 vertices 191 max interpolation 0.07489959498111666 tail 0.3067108049193849 growth 8.600880569908267e-09
+FAIL budget/depth 500 depth 21 vertices 773 pending 9 accepted 91 skipped 154 tail 0.3748132663613828
+separated rho 0.875 tail gains 78.86143021478661
+PASS separated rho 0.875 cells 69 accepted 34 disjoint 1 depth 8 vertices 159 max interpolation 0.08992771976007903 tail 0.18029617930112854 growth 4.2260084232235526e-08

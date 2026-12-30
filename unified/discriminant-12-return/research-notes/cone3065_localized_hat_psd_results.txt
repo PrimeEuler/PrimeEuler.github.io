@@ -1,0 +1,8 @@
+aligned rho 0.75 localized matrix tail
+separated rho 1.0 localized matrix tail
+FAIL budget/depth 32 depth 22 vertices 10 pending 13 accepted 0 skipped 9 tail 0.8216694591866873
+aligned rho 0.6875 localized matrix tail
+PASS separated rho 1.0 cells 63 accepted 32 disjoint 0 depth 5 vertices 135 max interpolation 0.1217474953511871 tail 0.3748132663613828 growth 4.2260084232235526e-08
+FAIL budget/depth 569 depth 22 vertices 957 pending 12 accepted 145 skipped 133 tail 0.5122851764963555
+aligned rho 0.625 localized matrix tail
+PASS aligned rho 0.625 cells 7 accepted 4 disjoint 0 depth 2 vertices 36 max interpolation 0.11077591879640415 tail 0.3067108049193849 growth 8.600880569908267e-09
