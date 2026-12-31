@@ -1,0 +1,45 @@
+target 0.000377 reserve halfwidth 0.029999999999999999 tests 2858394 pass 1417917 reserved 0 unresolved 42084 min accepted 0.00037701200366516016
+depth 9 pass 0 reserve 0 open 58
+depth 10 pass 0 reserve 0 open 326
+depth 11 pass 0 reserve 0 open 859
+depth 12 pass 0 reserve 0 open 1288
+depth 13 pass 0 reserve 0 open 1652
+depth 14 pass 0 reserve 0 open 1921
+depth 15 pass 17 reserve 0 open 2184
+depth 16 pass 211 reserve 0 open 2188
+depth 17 pass 1572 reserve 0 open 2385
+depth 18 pass 6430 reserve 0 open 2456
+depth 19 pass 19131 reserve 0 open 2545
+depth 20 pass 37802 reserve 0 open 2578
+depth 21 pass 66385 reserve 0 open 2661
+depth 22 pass 92761 reserve 0 open 2694
+depth 23 pass 112305 reserve 0 open 2588
+depth 24 pass 120800 reserve 0 open 2335
+depth 25 pass 126333 reserve 0 open 2141
+depth 26 pass 122737 reserve 0 open 1856
+depth 27 pass 109054 reserve 0 open 1493
+depth 28 pass 90080 reserve 0 open 1247
+depth 29 pass 86312 reserve 0 open 948
+depth 30 pass 77438 reserve 0 open 783
+depth 31 pass 72793 reserve 0 open 652
+depth 32 pass 56718 reserve 0 open 548
+depth 33 pass 54152 reserve 0 open 444
+depth 34 pass 57357 reserve 0 open 379
+depth 35 pass 42113 reserve 0 open 244
+depth 36 pass 28930 reserve 0 open 137
+depth 37 pass 21581 reserve 0 open 75
+depth 38 pass 6297 reserve 0 open 46
+depth 39 pass 4777 reserve 0 open 27
+depth 40 pass 3788 reserve 0 open 10
+depth 41 pass 19 reserve 0 open 0
+depth 42 pass 4 reserve 0 open 0
+depth 43 pass 4 reserve 0 open 0
+depth 44 pass 4 reserve 0 open 0
+depth 45 pass 4 reserve 0 open 0
+depth 46 pass 3 reserve 0 open 0
+depth 47 pass 3 reserve 0 open 0
+depth 48 pass 1 reserve 0 open 0
+depth 49 pass 1 reserve 0 open 0
+depth 50 pass 0 reserve 0 open 336
+passed volume 0.09709646092480906 reserved volume 0.0 open volume 0.8109097647394847
+anchor translation total seconds 11534.070990987002 anchors built 2094 wall seconds (sum over chunk0 + 73 batches) 14370.166209867002

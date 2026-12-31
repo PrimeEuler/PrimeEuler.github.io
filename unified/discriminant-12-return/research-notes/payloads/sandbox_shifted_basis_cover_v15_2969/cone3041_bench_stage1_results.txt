@@ -1,0 +1,36 @@
+target 0.000377 reserve halfwidth 0.029999999999999999 tests 38400 pass 17718 reserved 0 unresolved 3092 min accepted 0.00037708777369937189
+depth 7 pass 0 reserve 0 open 128
+depth 8 pass 0 reserve 0 open 128
+depth 9 pass 0 reserve 0 open 128
+depth 10 pass 0 reserve 0 open 128
+depth 11 pass 0 reserve 0 open 128
+depth 12 pass 0 reserve 0 open 128
+depth 13 pass 0 reserve 0 open 128
+depth 14 pass 0 reserve 0 open 128
+depth 15 pass 0 reserve 0 open 128
+depth 16 pass 0 reserve 0 open 127
+depth 17 pass 0 reserve 0 open 127
+depth 18 pass 0 reserve 0 open 125
+depth 19 pass 0 reserve 0 open 124
+depth 20 pass 1 reserve 0 open 122
+depth 21 pass 11 reserve 0 open 124
+depth 22 pass 46 reserve 0 open 121
+depth 23 pass 99 reserve 0 open 120
+depth 24 pass 137 reserve 0 open 107
+depth 25 pass 200 reserve 0 open 94
+depth 26 pass 231 reserve 0 open 102
+depth 27 pass 472 reserve 0 open 84
+depth 28 pass 429 reserve 0 open 83
+depth 29 pass 807 reserve 0 open 72
+depth 30 pass 720 reserve 0 open 86
+depth 31 pass 1790 reserve 0 open 50
+depth 32 pass 2575 reserve 0 open 60
+depth 33 pass 912 reserve 0 open 50
+depth 34 pass 1905 reserve 0 open 51
+depth 35 pass 2492 reserve 0 open 37
+depth 36 pass 1159 reserve 0 open 53
+depth 37 pass 456 reserve 0 open 13
+depth 38 pass 1653 reserve 0 open 3
+depth 39 pass 1083 reserve 0 open 1
+depth 40 pass 540 reserve 0 open 4
+passed volume 2.7788085390056949e-05 reserved volume 0 open volume 0.99997221191460994

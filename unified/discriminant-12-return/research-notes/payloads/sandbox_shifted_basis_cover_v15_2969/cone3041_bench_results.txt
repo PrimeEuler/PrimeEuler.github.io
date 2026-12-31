@@ -1,0 +1,30 @@
+target 0.000377 reserve halfwidth 0.029999999999999999 tests 38400 pass 18214 reserved 0 unresolved 2100 min accepted 0.00037863589478852365
+depth 7 pass 0 reserve 0 open 63
+depth 8 pass 0 reserve 0 open 185
+depth 9 pass 0 reserve 0 open 187
+depth 10 pass 0 reserve 0 open 237
+depth 11 pass 0 reserve 0 open 228
+depth 12 pass 0 reserve 0 open 153
+depth 13 pass 0 reserve 0 open 132
+depth 14 pass 0 reserve 0 open 141
+depth 15 pass 0 reserve 0 open 100
+depth 16 pass 12 reserve 0 open 110
+depth 17 pass 131 reserve 0 open 74
+depth 18 pass 452 reserve 0 open 78
+depth 19 pass 1131 reserve 0 open 73
+depth 20 pass 1820 reserve 0 open 70
+depth 21 pass 2519 reserve 0 open 62
+depth 22 pass 2864 reserve 0 open 67
+depth 23 pass 2723 reserve 0 open 47
+depth 24 pass 2236 reserve 0 open 38
+depth 25 pass 1789 reserve 0 open 27
+depth 26 pass 1428 reserve 0 open 18
+depth 27 pass 793 reserve 0 open 7
+depth 28 pass 175 reserve 0 open 0
+depth 29 pass 2 reserve 0 open 1
+depth 30 pass 51 reserve 0 open 0
+depth 31 pass 80 reserve 0 open 2
+depth 32 pass 8 reserve 0 open 0
+passed volume 0.0046114050783216953 reserved volume 0 open volume 0.9953885949216783
+anchor translation total seconds 1425.7609770329993 anchors built 263 wall seconds 470.62704998499999 peak RSS bytes 646443008
+tests per second 81.593270087692375 passed volume per second 9.7984276051890181e-06

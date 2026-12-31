@@ -1,0 +1,8 @@
+cone3041_bench_results.txt exact passed/reserved/open fractions 9902917/2147483648 0 2137580731/2147483648 percent excluded 0.46114050783216953 frontier leaves 2100 exact tree and volume pass
+stage1 (G3031) exact passed fraction 789663899/8589934592 = 0.09192897693719715
+stage2 (G3033-SB resume) exact passed fraction 72955384945/1125899906842624 = 6.479739850906441e-05
+stage3 (G3041-SB resume) exact passed fraction 109320896309991/1125899906842624 = 0.09709646092480906
+combined exact passed fraction 26612084783083/140737488355328 = 0.18909023526051527
+combined exact reserved fraction 0 = 0.0
+combined exact open fraction 114125403572245/140737488355328 = 0.8109097647394847
+combined percent excluded 18.909023526051527 stage3 tests 2858394 stage3 pass/reserve/open 1417917 0 42084 exact tree and volume pass
