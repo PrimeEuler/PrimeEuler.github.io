@@ -1,0 +1,8 @@
+mode 8 roots 96 tests 5336 pass 2514 open 404 local 0 min 0.00038102806420879073 volume P 0.0019540190696716309 O 0.021391928195953369 L 0 seconds 1.8797023100000274
+order 0 calls 0 hits 0
+order 1 calls 0 hits 0
+order 2 calls 0 hits 0
+order 3 calls 5336 hits 2514
+order 4 calls 0 hits 0
+order 5 calls 0 hits 0
+order 6 calls 0 hits 0

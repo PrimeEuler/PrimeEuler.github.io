@@ -1,0 +1,8 @@
+mode 1 roots 96 tests 5365 pass 2517 open 427 local 0 min 0.00039575737180386656 volume P 0.0018066465854644775 O 0.021539300680160522 L 0 seconds 1.1640765660000056
+order 0 calls 0 hits 0
+order 1 calls 0 hits 0
+order 2 calls 5365 hits 2517
+order 3 calls 0 hits 0
+order 4 calls 0 hits 0
+order 5 calls 0 hits 0
+order 6 calls 0 hits 0

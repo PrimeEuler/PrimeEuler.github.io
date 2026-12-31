@@ -1,0 +1,1 @@
+points 132 exact interval difference bound maximum 4.637993228934384e-06 uniform analytic cap 0.0007534829129865481 sampled minimum full order6 gain on passed cells 0.018015612852714184
