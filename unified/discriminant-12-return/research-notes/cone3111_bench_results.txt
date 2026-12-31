@@ -1,0 +1,48 @@
+mode 10 roots 160 tests 13823 pass 6534 open 915 local 0 min 0.00037700000100000005 volume P 0.0089809894561767578 O 0.021292448043823242 L 0 alpha 0.5 seconds 3.5880930669999884
+order 0 calls 0 hits 0
+order 1 calls 0 hits 0
+order 2 calls 13823 hits 6534
+order 3 calls 0 hits 0
+order 4 calls 0 hits 0
+order 5 calls 0 hits 0
+order 6 calls 0 hits 0
+mode 10 roots 160 tests 13772 pass 6521 open 890 local 0 min 0.00037700000100000005 volume P 0.0091398954391479492 O 0.021133542060852051 L 0 alpha 0.5 seconds 3.3214918709999779
+order 0 calls 0 hits 0
+order 1 calls 0 hits 0
+order 2 calls 13772 hits 6521
+order 3 calls 0 hits 0
+order 4 calls 0 hits 0
+order 5 calls 0 hits 0
+order 6 calls 0 hits 0
+mode 11 roots 160 tests 13762 pass 6514 open 894 local 0 min 0.00037700000100000005 volume P 0.0091955661773681641 O 0.021077871322631836 L 0 alpha 0.5 seconds 4.8744458799999961
+order 0 calls 0 hits 0
+order 1 calls 0 hits 0
+order 2 calls 0 hits 0
+order 3 calls 13762 hits 6514
+order 4 calls 0 hits 0
+order 5 calls 0 hits 0
+order 6 calls 0 hits 0
+mode 15 roots 160 tests 14590 pass 6692 open 1366 local 0 min 0.00037700000100000005 volume P 0.0061333775520324707 O 0.024140059947967529 L 0 alpha 0.5 seconds 2.6781376650000084
+order 0 calls 0 hits 0
+order 1 calls 14590 hits 6692
+order 2 calls 0 hits 0
+order 3 calls 0 hits 0
+order 4 calls 0 hits 0
+order 5 calls 0 hits 0
+order 6 calls 0 hits 0
+mode 16 roots 160 tests 13772 pass 6521 open 890 local 0 min 0.00037700000100000005 volume P 0.0091398954391479492 O 0.021133542060852051 L 0 alpha 0.5 seconds 4.7727794019999976
+order 0 calls 0 hits 0
+order 1 calls 13772 hits 2253
+order 2 calls 11519 hits 4268
+order 3 calls 0 hits 0
+order 4 calls 0 hits 0
+order 5 calls 0 hits 0
+order 6 calls 0 hits 0
+mode 17 roots 160 tests 13762 pass 6514 open 894 local 0 min 0.00037700000100000005 volume P 0.0091955661773681641 O 0.021077871322631836 L 0 alpha 0.5 seconds 5.8331769510000129
+order 0 calls 0 hits 0
+order 1 calls 0 hits 0
+order 2 calls 13762 hits 6465
+order 3 calls 7297 hits 49
+order 4 calls 0 hits 0
+order 5 calls 0 hits 0
+order 6 calls 0 hits 0

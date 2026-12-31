@@ -1,0 +1,10 @@
+cone3111_new10_records.txt 7411 {'P': Fraction(76671, 8388608), 'O': Fraction(177281, 8388608)} 0.9139895439147949
+cone3111_new11_records.txt 7408 {'P': Fraction(38569, 4194304), 'O': Fraction(88407, 4194304)} 0.9195566177368164
+cone3111_new15_records.txt 8058 {'P': Fraction(102901, 16777216), 'O': Fraction(405003, 16777216)} 0.6133377552032471
+cone3111_new16_records.txt 7411 {'P': Fraction(76671, 8388608), 'O': Fraction(177281, 8388608)} 0.9139895439147949
+cone3111_new17_records.txt 7408 {'P': Fraction(38569, 4194304), 'O': Fraction(88407, 4194304)} 0.9195566177368164
+cone3111_old10_records.txt 7449 {'P': Fraction(37669, 4194304), 'O': Fraction(89307, 4194304)} 0.8980989456176758
+cone3114_bench_records.txt 7742 {'P': Fraction(12993, 2097152), 'O': Fraction(50495, 2097152)} 0.6195545196533203
+cone3117_bench10_records.txt 2018 {'P': Fraction(14989, 8388608), 'O': Fraction(1267, 8388608)} 0.17868280410766602
+cone3117_bench11_records.txt 2008 {'P': Fraction(15011, 8388608), 'O': Fraction(1245, 8388608)} 0.17894506454467773
+cone3117_bench17_records.txt 2008 {'P': Fraction(15011, 8388608), 'O': Fraction(1245, 8388608)} 0.17894506454467773
