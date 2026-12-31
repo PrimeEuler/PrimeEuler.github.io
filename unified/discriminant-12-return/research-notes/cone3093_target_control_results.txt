@@ -1,0 +1,9 @@
+weighted-only nominal target trial 0.9609375
+weighted high polynomial cap at 1 1.2293919358330058e-13 unweighted original 2.852248261206122e-10
+PASS Bernstein (-1, -1, -1, -1) rho 0.9609375 nodes 29 accepted 13 inner 2 maxdepth 9
+PASS Bernstein (-1, -1, 1, -1) rho 0.9609375 nodes 319 accepted 127 inner 33 maxdepth 31
+PASS Bernstein (-1, 1, -1, -1) rho 0.9609375 nodes 19 accepted 9 inner 1 maxdepth 9
+PASS Bernstein (-1, 1, 1, -1) rho 0.9609375 nodes 45 accepted 19 inner 4 maxdepth 16
+PASS Bernstein (1, -1, -1, -1) rho 0.9609375 nodes 59 accepted 24 inner 6 maxdepth 16
+PASS Bernstein (1, -1, 1, -1) rho 0.9609375 nodes 19 accepted 9 inner 1 maxdepth 9
+FAIL Bernstein (1, 1, -1, -1) rho 0.9609375 nodes 370 accepted 143 inner 27 depth 48 pending 29 gap -1.392684545909025e-13 box [[0.0821533203125, 0.082275390625], [0.037841796875, 0.0380859375], [0.9990234375, 1.0], [0.0, 0.0001220703125]]

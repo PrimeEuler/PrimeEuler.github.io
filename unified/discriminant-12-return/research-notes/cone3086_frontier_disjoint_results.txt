@@ -1,0 +1,3 @@
+chart 0 old 9366 new 20174 disjoint and contained in original open partition
+chart 2 old 10158 new 21910 disjoint and contained in original open partition
+new open volume 114125403572245/140737488355328 strict exclusion 26612084783083/140737488355328 18.909023526051527

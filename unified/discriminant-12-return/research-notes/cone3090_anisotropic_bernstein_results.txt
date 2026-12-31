@@ -1,0 +1,12 @@
+trial anisotropic Bernstein 1.0
+anisotropic coefficient overlaps 5445 entry epsilon ratios [((0, 0), 0.0008960129597298893), ((0, 1), 0.0008984245370417008), ((0, 2), 0.0009844168624165875), ((0, 3), 0.0009646302339403121), ((1, 1), 0.0010174218214567092), ((1, 2), 0.0010744181368206606), ((1, 3), 0.0011468093507943085), ((2, 2), 0.0011523718742962057), ((2, 3), 0.0012238258905226287), ((3, 3), 0.0013424804607585063)]
+weighted high polynomial cap at 1 1.2293919358330058e-13 unweighted original 2.852248261206122e-10
+PASS Bernstein (-1, -1, -1, -1) rho 1.0 nodes 35 accepted 16 inner 2 maxdepth 11
+PASS Bernstein (-1, -1, 1, -1) rho 1.0 nodes 123 accepted 48 inner 14 maxdepth 19
+PASS Bernstein (-1, 1, -1, -1) rho 1.0 nodes 19 accepted 9 inner 1 maxdepth 9
+PASS Bernstein (-1, 1, 1, -1) rho 1.0 nodes 45 accepted 19 inner 4 maxdepth 15
+PASS Bernstein (1, -1, -1, -1) rho 1.0 nodes 53 accepted 22 inner 5 maxdepth 14
+PASS Bernstein (1, -1, 1, -1) rho 1.0 nodes 19 accepted 9 inner 1 maxdepth 9
+PASS Bernstein (1, 1, -1, -1) rho 1.0 nodes 137 accepted 53 inner 16 maxdepth 18
+PASS Bernstein (1, 1, 1, -1) rho 1.0 nodes 33 accepted 15 inner 2 maxdepth 10
+FULL PASS Bernstein rho 1.0 nodes 464 growth 4.965903191861305e-15 minimum margin 2.329061404258205e-12

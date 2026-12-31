@@ -1,0 +1,15 @@
+trial scalar Bernstein 1.0
+weighted high polynomial cap at 1 1.2293919358330058e-13 unweighted original 2.852248261206122e-10
+PASS Bernstein (-1, -1, -1, -1) rho 1.0 nodes 35 accepted 16 inner 2 maxdepth 11
+FAIL Bernstein (-1, -1, 1, -1) rho 1.0 nodes 283 accepted 110 inner 16 depth 48 pending 30 gap -2.9535089114164155e-13 box [[0.0745849609375, 0.07470703125], [0.041015625, 0.04150390625], [0.9990234375, 1.0], [0.0, 6.103515625e-05]]
+trial scalar Bernstein 0.96875
+weighted high polynomial cap at 1 1.2293919358330058e-13 unweighted original 2.852248261206122e-10
+PASS Bernstein (-1, -1, -1, -1) rho 0.96875 nodes 35 accepted 16 inner 2 maxdepth 11
+PASS Bernstein (-1, -1, 1, -1) rho 0.96875 nodes 233 accepted 91 inner 26 maxdepth 26
+PASS Bernstein (-1, 1, -1, -1) rho 0.96875 nodes 19 accepted 9 inner 1 maxdepth 9
+PASS Bernstein (-1, 1, 1, -1) rho 0.96875 nodes 45 accepted 19 inner 4 maxdepth 16
+PASS Bernstein (1, -1, -1, -1) rho 0.96875 nodes 59 accepted 24 inner 6 maxdepth 16
+PASS Bernstein (1, -1, 1, -1) rho 0.96875 nodes 19 accepted 9 inner 1 maxdepth 9
+PASS Bernstein (1, 1, -1, -1) rho 0.96875 nodes 257 accepted 100 inner 29 maxdepth 27
+PASS Bernstein (1, 1, 1, -1) rho 0.96875 nodes 33 accepted 15 inner 2 maxdepth 10
+FULL PASS Bernstein rho 0.96875 nodes 700 growth 4.965903191861305e-15 minimum margin 3.1422991168999845e-12

@@ -1,0 +1,6 @@
+aligned source gate 3095 moving radius 0.03125 fixed homogeneous radius 0.031249993804359832 fixed canonical radius 0.031249993804359832 canonical improvement 2047.999593962526
+aligned B lower 0.3213997674378103 B upper 1.6786002325624472 Schur growth 6.880758934127594e-11 eigenvalue growth exact lower numerator / 2^160 189803347930661656192289159032627587 approx 1.298687206928443e-13
+aligned reserve center ['.07957169249', '-.07716614991', '-.89663429039', '1.'] containment True min extra margin 0.0 nonshared-boundary margin 0.0012499937998068707
+separated reserve center ['-.03992269', '-.11944161', '.92229074', '.91171582'] containment True min extra margin 0.0012499913453268138 nonshared-boundary margin 0.0012499913453268138
+separated reserve center ['-.03992269345652078', '-.11944161553886179', '.9222907314172841', '.9117158202393219'] containment True min extra margin 0.001249999928042641 nonshared-boundary margin 0.001249999928042641
+G3028 local reserves: aligned True separated True

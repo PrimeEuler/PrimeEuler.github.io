@@ -1,0 +1,4 @@
+weighted high polynomial cap at 1 1.2293919358330058e-13 unweighted original 2.852248261206122e-10
+rho 1.0 old cofactor error 1.3594813072450013e-09 weighted 6.583677363414621e-10
+rho 0.96875 old cofactor error 9.727783626638263e-10 weighted 4.872767851641945e-10
+rho 0.875 old cofactor error 3.374136849461763e-10 weighted 1.861918665125658e-10
