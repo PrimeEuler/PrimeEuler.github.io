@@ -1,0 +1,723 @@
+{
+  "S1_mirror_verification_N60": {
+    "Pi_squared_max_err": 0.0,
+    "rigid_mode_images": {
+      "tT": {
+        "plus_err": 0.0,
+        "minus_err": 2.0
+      },
+      "tX": {
+        "plus_err": 2.0,
+        "minus_err": 0.0
+      },
+      "rot": {
+        "plus_err": 2.0,
+        "minus_err": 0.0
+      }
+    },
+    "flex_image_residuals": {
+      "||R w||": 3.96802294720721e-15,
+      "||R Pi w||": 3.9682811289340845e-15
+    }
+  },
+  "S2_mode_anatomy": {
+    "N": 144,
+    "n_antisym_modes": 29,
+    "modes": [
+      {
+        "mode": 0,
+        "participation_ratio": 58.392350375512216,
+        "top_joint": [
+          1,
+          131
+        ],
+        "top_n": 131,
+        "top_n_class": "prime",
+        "top_joint_energy": 0.032616656870485
+      },
+      {
+        "mode": 1,
+        "participation_ratio": 39.9181868517158,
+        "top_joint": [
+          113,
+          1
+        ],
+        "top_n": 113,
+        "top_n_class": "prime",
+        "top_joint_energy": 0.0567992772001886
+      },
+      {
+        "mode": 2,
+        "participation_ratio": 24.555474396911887,
+        "top_joint": [
+          1,
+          107
+        ],
+        "top_n": 107,
+        "top_n_class": "prime",
+        "top_joint_energy": 0.10425880581133967
+      },
+      {
+        "mode": 3,
+        "participation_ratio": 47.88663897664919,
+        "top_joint": [
+          73,
+          1
+        ],
+        "top_n": 73,
+        "top_n_class": "prime",
+        "top_joint_energy": 0.059679108075583465
+      },
+      {
+        "mode": 4,
+        "participation_ratio": 15.992453297492736,
+        "top_joint": [
+          1,
+          103
+        ],
+        "top_n": 103,
+        "top_n_class": "prime",
+        "top_joint_energy": 0.14803855969675794
+      },
+      {
+        "mode": 5,
+        "participation_ratio": 28.23406598006399,
+        "top_joint": [
+          89,
+          1
+        ],
+        "top_n": 89,
+        "top_n_class": "prime",
+        "top_joint_energy": 0.11550725927628681
+      },
+      {
+        "mode": 6,
+        "participation_ratio": 57.48174291098754,
+        "top_joint": [
+          103,
+          1
+        ],
+        "top_n": 103,
+        "top_n_class": "prime",
+        "top_joint_energy": 0.05413184668020235
+      },
+      {
+        "mode": 7,
+        "participation_ratio": 34.96727890816061,
+        "top_joint": [
+          1,
+          131
+        ],
+        "top_n": 131,
+        "top_n_class": "prime",
+        "top_joint_energy": 0.07141206852730139
+      },
+      {
+        "mode": 8,
+        "participation_ratio": 25.16048201708941,
+        "top_joint": [
+          1,
+          139
+        ],
+        "top_n": 139,
+        "top_n_class": "prime",
+        "top_joint_energy": 0.1298946152460455
+      },
+      {
+        "mode": 9,
+        "participation_ratio": 28.561443289513598,
+        "top_joint": [
+          139,
+          1
+        ],
+        "top_n": 139,
+        "top_n_class": "prime",
+        "top_joint_energy": 0.11057104263680592
+      },
+      {
+        "mode": 10,
+        "participation_ratio": 81.93703000693353,
+        "top_joint": [
+          1,
+          137
+        ],
+        "top_n": 137,
+        "top_n_class": "prime",
+        "top_joint_energy": 0.03250259177893429
+      },
+      {
+        "mode": 11,
+        "participation_ratio": 47.861357529132846,
+        "top_joint": [
+          109,
+          1
+        ],
+        "top_n": 109,
+        "top_n_class": "prime",
+        "top_joint_energy": 0.056739932611489685
+      },
+      {
+        "mode": 12,
+        "participation_ratio": 36.128916654873656,
+        "top_joint": [
+          1,
+          107
+        ],
+        "top_n": 107,
+        "top_n_class": "prime",
+        "top_joint_energy": 0.08667931147641122
+      },
+      {
+        "mode": 13,
+        "participation_ratio": 41.6741606659076,
+        "top_joint": [
+          1,
+          113
+        ],
+        "top_n": 113,
+        "top_n_class": "prime",
+        "top_joint_energy": 0.08811602285871091
+      },
+      {
+        "mode": 14,
+        "participation_ratio": 55.9785356846844,
+        "top_joint": [
+          97,
+          1
+        ],
+        "top_n": 97,
+        "top_n_class": "prime",
+        "top_joint_energy": 0.06917901696875647
+      },
+      {
+        "mode": 15,
+        "participation_ratio": 52.00159886275882,
+        "top_joint": [
+          1,
+          101
+        ],
+        "top_n": 101,
+        "top_n_class": "prime",
+        "top_joint_energy": 0.05041544542488023
+      },
+      {
+        "mode": 16,
+        "participation_ratio": 45.69755593636654,
+        "top_joint": [
+          107,
+          1
+        ],
+        "top_n": 107,
+        "top_n_class": "prime",
+        "top_joint_energy": 0.05165151105549154
+      },
+      {
+        "mode": 17,
+        "participation_ratio": 13.963038471828648,
+        "top_joint": [
+          127,
+          1
+        ],
+        "top_n": 127,
+        "top_n_class": "prime",
+        "top_joint_energy": 0.15182138499172118
+      },
+      {
+        "mode": 18,
+        "participation_ratio": 43.52965025984162,
+        "top_joint": [
+          1,
+          109
+        ],
+        "top_n": 109,
+        "top_n_class": "prime",
+        "top_joint_energy": 0.07293772203401197
+      },
+      {
+        "mode": 19,
+        "participation_ratio": 47.034960224246106,
+        "top_joint": [
+          1,
+          79
+        ],
+        "top_n": 79,
+        "top_n_class": "prime",
+        "top_joint_energy": 0.04586291550772471
+      },
+      {
+        "mode": 20,
+        "participation_ratio": 50.631058509777006,
+        "top_joint": [
+          1,
+          73
+        ],
+        "top_n": 73,
+        "top_n_class": "prime",
+        "top_joint_energy": 0.055482893796525726
+      },
+      {
+        "mode": 21,
+        "participation_ratio": 33.7804357188284,
+        "top_joint": [
+          1,
+          127
+        ],
+        "top_n": 127,
+        "top_n_class": "prime",
+        "top_joint_energy": 0.055871592336124
+      },
+      {
+        "mode": 22,
+        "participation_ratio": 43.167501721663385,
+        "top_joint": [
+          1,
+          131
+        ],
+        "top_n": 131,
+        "top_n_class": "prime",
+        "top_joint_energy": 0.0849490658790209
+      },
+      {
+        "mode": 23,
+        "participation_ratio": 41.88032265552683,
+        "top_joint": [
+          127,
+          1
+        ],
+        "top_n": 127,
+        "top_n_class": "prime",
+        "top_joint_energy": 0.08166585739349794
+      },
+      {
+        "mode": 24,
+        "participation_ratio": 31.725889442597868,
+        "top_joint": [
+          73,
+          1
+        ],
+        "top_n": 73,
+        "top_n_class": "prime",
+        "top_joint_energy": 0.1003869814397583
+      },
+      {
+        "mode": 25,
+        "participation_ratio": 50.56298920394228,
+        "top_joint": [
+          109,
+          1
+        ],
+        "top_n": 109,
+        "top_n_class": "prime",
+        "top_joint_energy": 0.04376588558160045
+      },
+      {
+        "mode": 26,
+        "participation_ratio": 27.342248873599466,
+        "top_joint": [
+          137,
+          1
+        ],
+        "top_n": 137,
+        "top_n_class": "prime",
+        "top_joint_energy": 0.10630605095741921
+      },
+      {
+        "mode": 27,
+        "participation_ratio": 18.256798385226503,
+        "top_joint": [
+          101,
+          1
+        ],
+        "top_n": 101,
+        "top_n_class": "prime",
+        "top_joint_energy": 0.12639317144969317
+      },
+      {
+        "mode": 28,
+        "participation_ratio": 21.069919258390406,
+        "top_joint": [
+          1,
+          79
+        ],
+        "top_n": 79,
+        "top_n_class": "prime",
+        "top_joint_energy": 0.1286671255475228
+      }
+    ],
+    "modes_topped_by_prime_joint": 29,
+    "median_participation_ratio": 41.6741606659076
+  },
+  "S3_pinned_loads": {
+    "60": {
+      "A_hanging_minusT": {
+        "equilibrium_residual_norm_free": 7.329803490785496e-12,
+        "equilibrium_residual_relative_free": 4.545751152853163e-13,
+        "apex_reaction_T_X": [
+          260.9999999999971,
+          -5.684341886080801e-13
+        ],
+        "max_abs_force": 340.825468531874,
+        "total_compression": 22337.349583900294,
+        "by_class": {
+          "mesh": {
+            "compression_carried": 19954.63796202814,
+            "compression_share": 0.893330602499524,
+            "tension_carried": 1860.7908826173207,
+            "member_share": 0.6666666666666666
+          },
+          "prime-hyperbola": {
+            "compression_carried": 2.3656152356839355,
+            "compression_share": 0.00010590402530965264,
+            "tension_carried": 358.61195581359624,
+            "member_share": 0.028192371475953566
+          },
+          "composite-hyperbola": {
+            "compression_carried": 2380.346006636465,
+            "compression_share": 0.1065634934751662,
+            "tension_carried": 2641.022262237979,
+            "member_share": 0.30514096185737977
+          }
+        },
+        "most_compressed_member": {
+          "endpoints": [
+            [
+              30,
+              1
+            ],
+            [
+              31,
+              1
+            ]
+          ],
+          "class": "mesh",
+          "n": null,
+          "force": -340.825468531874
+        },
+        "prime_in_top10_most_compressed": false,
+        "top10_most_compressed_classes": [
+          "mesh",
+          "mesh",
+          "mesh",
+          "mesh",
+          "mesh",
+          "mesh",
+          "mesh",
+          "mesh",
+          "mesh",
+          "mesh"
+        ]
+      },
+      "B_flipped_plusT": {
+        "equilibrium_residual_norm_free": 7.329803490785496e-12,
+        "equilibrium_residual_relative_free": 4.545751152853163e-13,
+        "apex_reaction_T_X": [
+          -260.9999999999971,
+          5.684341886080801e-13
+        ],
+        "max_abs_force": 340.825468531874,
+        "total_compression": 4860.4251006688955,
+        "by_class": {
+          "mesh": {
+            "compression_carried": 1860.7908826173207,
+            "compression_share": 0.38284529523173544,
+            "tension_carried": 19954.63796202814,
+            "member_share": 0.6666666666666666
+          },
+          "prime-hyperbola": {
+            "compression_carried": 358.61195581359624,
+            "compression_share": 0.07378201461519153,
+            "tension_carried": 2.3656152356839355,
+            "member_share": 0.028192371475953566
+          },
+          "composite-hyperbola": {
+            "compression_carried": 2641.022262237979,
+            "compression_share": 0.5433726901530731,
+            "tension_carried": 2380.346006636465,
+            "member_share": 0.30514096185737977
+          }
+        },
+        "most_compressed_member": {
+          "endpoints": [
+            [
+              20,
+              3
+            ],
+            [
+              30,
+              2
+            ]
+          ],
+          "class": "composite-hyperbola",
+          "n": 60,
+          "force": -120.54460546781065
+        },
+        "prime_in_top10_most_compressed": true,
+        "top10_most_compressed_classes": [
+          "composite-hyperbola",
+          "composite-hyperbola",
+          "prime-hyperbola",
+          "composite-hyperbola",
+          "composite-hyperbola",
+          "composite-hyperbola",
+          "composite-hyperbola",
+          "composite-hyperbola",
+          "composite-hyperbola",
+          "composite-hyperbola"
+        ]
+      }
+    },
+    "144": {
+      "A_hanging_minusT": {
+        "equilibrium_residual_norm_free": 9.738855284059901e-11,
+        "equilibrium_residual_relative_free": 3.5680405060575346e-12,
+        "apex_reaction_T_X": [
+          745.9999999999541,
+          -3.3367086871294305e-11
+        ],
+        "max_abs_force": 1872.418756582667,
+        "total_compression": 222313.26135085663,
+        "by_class": {
+          "mesh": {
+            "compression_carried": 201821.4307278113,
+            "compression_share": 0.907824524283754,
+            "tension_carried": 21618.17060357079,
+            "member_share": 0.6666666666666666
+          },
+          "prime-hyperbola": {
+            "compression_carried": 98.72746043574419,
+            "compression_share": 0.00044409163823984257,
+            "tension_carried": 1950.0065372484971,
+            "member_share": 0.018826135105204873
+          },
+          "composite-hyperbola": {
+            "compression_carried": 20393.103162609572,
+            "compression_share": 0.09173138407800607,
+            "tension_carried": 19206.913822704526,
+            "member_share": 0.31450719822812845
+          }
+        },
+        "most_compressed_member": {
+          "endpoints": [
+            [
+              1,
+              72
+            ],
+            [
+              1,
+              73
+            ]
+          ],
+          "class": "mesh",
+          "n": null,
+          "force": -1872.418756582667
+        },
+        "prime_in_top10_most_compressed": false,
+        "top10_most_compressed_classes": [
+          "mesh",
+          "mesh",
+          "mesh",
+          "mesh",
+          "mesh",
+          "mesh",
+          "mesh",
+          "mesh",
+          "mesh",
+          "mesh"
+        ]
+      },
+      "B_flipped_plusT": {
+        "equilibrium_residual_norm_free": 9.738855284059901e-11,
+        "equilibrium_residual_relative_free": 3.5680405060575346e-12,
+        "apex_reaction_T_X": [
+          -745.9999999999541,
+          3.3367086871294305e-11
+        ],
+        "max_abs_force": 1872.418756582667,
+        "total_compression": 42775.09096352382,
+        "by_class": {
+          "mesh": {
+            "compression_carried": 21618.17060357079,
+            "compression_share": 0.5053915752512494,
+            "tension_carried": 201821.4307278113,
+            "member_share": 0.6666666666666666
+          },
+          "prime-hyperbola": {
+            "compression_carried": 1950.0065372484971,
+            "compression_share": 0.04558743168802031,
+            "tension_carried": 98.72746043574419,
+            "member_share": 0.018826135105204873
+          },
+          "composite-hyperbola": {
+            "compression_carried": 19206.913822704526,
+            "compression_share": 0.44902099306073007,
+            "tension_carried": 20393.103162609572,
+            "member_share": 0.31450719822812845
+          }
+        },
+        "most_compressed_member": {
+          "endpoints": [
+            [
+              2,
+              72
+            ],
+            [
+              3,
+              48
+            ]
+          ],
+          "class": "composite-hyperbola",
+          "n": 144,
+          "force": -607.858789930078
+        },
+        "prime_in_top10_most_compressed": false,
+        "top10_most_compressed_classes": [
+          "composite-hyperbola",
+          "composite-hyperbola",
+          "mesh",
+          "mesh",
+          "composite-hyperbola",
+          "composite-hyperbola",
+          "composite-hyperbola",
+          "composite-hyperbola",
+          "composite-hyperbola",
+          "composite-hyperbola"
+        ]
+      }
+    },
+    "252": {
+      "A_hanging_minusT": {
+        "equilibrium_residual_norm_free": 5.456339734923852e-10,
+        "equilibrium_residual_relative_free": 1.4378717708365628e-11,
+        "apex_reaction_T_X": [
+          1441.0000000000337,
+          1.6393641999457031e-10
+        ],
+        "max_abs_force": 5635.641046059407,
+        "total_compression": 1032919.7943273464,
+        "by_class": {
+          "mesh": {
+            "compression_carried": 957278.6946448288,
+            "compression_share": 0.9267696290671085,
+            "tension_carried": 72145.85514635182,
+            "member_share": 0.6666666666666666
+          },
+          "prime-hyperbola": {
+            "compression_carried": 245.769738943253,
+            "compression_share": 0.00023793690496879492,
+            "tension_carried": 4735.576471815259,
+            "member_share": 0.015138772077375946
+          },
+          "composite-hyperbola": {
+            "compression_carried": 75395.32994357427,
+            "compression_share": 0.07299243402792266,
+            "tension_carried": 70512.70015378746,
+            "member_share": 0.3181945612559574
+          }
+        },
+        "most_compressed_member": {
+          "endpoints": [
+            [
+              1,
+              126
+            ],
+            [
+              1,
+              127
+            ]
+          ],
+          "class": "mesh",
+          "n": null,
+          "force": -5635.641046059407
+        },
+        "prime_in_top10_most_compressed": false,
+        "top10_most_compressed_classes": [
+          "mesh",
+          "mesh",
+          "mesh",
+          "mesh",
+          "mesh",
+          "mesh",
+          "mesh",
+          "mesh",
+          "mesh",
+          "mesh"
+        ]
+      },
+      "B_flipped_plusT": {
+        "equilibrium_residual_norm_free": 5.456339734923852e-10,
+        "equilibrium_residual_relative_free": 1.4378717708365628e-11,
+        "apex_reaction_T_X": [
+          -1441.0000000000337,
+          -1.6393641999457031e-10
+        ],
+        "max_abs_force": 5635.641046059407,
+        "total_compression": 147394.13177195453,
+        "by_class": {
+          "mesh": {
+            "compression_carried": 72145.85514635182,
+            "compression_share": 0.4894757632412025,
+            "tension_carried": 957278.6946448288,
+            "member_share": 0.6666666666666666
+          },
+          "prime-hyperbola": {
+            "compression_carried": 4735.576471815259,
+            "compression_share": 0.032128663569470015,
+            "tension_carried": 245.769738943253,
+            "member_share": 0.015138772077375946
+          },
+          "composite-hyperbola": {
+            "compression_carried": 70512.70015378746,
+            "compression_share": 0.4783955731893275,
+            "tension_carried": 75395.32994357427,
+            "member_share": 0.3181945612559574
+          }
+        },
+        "most_compressed_member": {
+          "endpoints": [
+            [
+              2,
+              126
+            ],
+            [
+              3,
+              84
+            ]
+          ],
+          "class": "composite-hyperbola",
+          "n": 252,
+          "force": -1768.6056375526534
+        },
+        "prime_in_top10_most_compressed": false,
+        "top10_most_compressed_classes": [
+          "composite-hyperbola",
+          "composite-hyperbola",
+          "composite-hyperbola",
+          "composite-hyperbola",
+          "composite-hyperbola",
+          "composite-hyperbola",
+          "composite-hyperbola",
+          "mesh",
+          "mesh",
+          "mesh"
+        ]
+      }
+    }
+  },
+  "prime_joint_baseline": {
+    "60": {
+      "prime_joints": 34,
+      "total_joints": 261,
+      "prime_joint_share": 0.13026819923371646
+    },
+    "144": {
+      "prime_joints": 68,
+      "total_joints": 746,
+      "prime_joint_share": 0.09115281501340483
+    },
+    "252": {
+      "prime_joints": 108,
+      "total_joints": 1441,
+      "prime_joint_share": 0.07494795281054822
+    }
+  }
+}
