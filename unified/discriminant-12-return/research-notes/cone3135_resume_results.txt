@@ -1,0 +1,8 @@
+mode 10 roots 875 tests 875 pass 875 open 0 local 0 min 0.0024437698235985046 volume P 4.9332484763908724e-09 O 0 L 0 alpha 0.5 seconds 0.17309080399996901
+order 0 calls 0 hits 0
+order 1 calls 0 hits 0
+order 2 calls 875 hits 875
+order 3 calls 0 hits 0
+order 4 calls 0 hits 0
+order 5 calls 0 hits 0
+order 6 calls 0 hits 0

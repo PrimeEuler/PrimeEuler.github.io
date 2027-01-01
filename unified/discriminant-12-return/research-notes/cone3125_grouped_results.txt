@@ -1,0 +1,24 @@
+mode 10 roots 224 tests 4066 pass 2083 open 124 local 0 min 0.00037700000100000005 volume P 0.0018301308155059814 O 0.00010773539543151855 L 0 alpha 0.5 seconds 1.2175332850000018
+order 0 calls 0 hits 0
+order 1 calls 0 hits 0
+order 2 calls 4066 hits 2083
+order 3 calls 0 hits 0
+order 4 calls 0 hits 0
+order 5 calls 0 hits 0
+order 6 calls 0 hits 0
+mode 30 roots 224 tests 3216 pass 1680 open 80 local 0 min 0.00037700000100000005 volume P 0.0018886029720306396 O 4.9263238906860352e-05 L 0 alpha 0.5 seconds 1.8941587070000026
+order 0 calls 0 hits 0
+order 1 calls 0 hits 0
+order 2 calls 3216 hits 1680
+order 3 calls 0 hits 0
+order 4 calls 0 hits 0
+order 5 calls 0 hits 0
+order 6 calls 0 hits 0
+mode 50 roots 224 tests 3200 pass 1671 open 82 local 0 min 0.00037700000100000005 volume P 0.0018888413906097412 O 4.9024820327758789e-05 L 0 alpha 0.5 seconds 1.9015639220000082
+order 0 calls 0 hits 0
+order 1 calls 0 hits 0
+order 2 calls 3200 hits 1671
+order 3 calls 0 hits 0
+order 4 calls 0 hits 0
+order 5 calls 0 hits 0
+order 6 calls 0 hits 0

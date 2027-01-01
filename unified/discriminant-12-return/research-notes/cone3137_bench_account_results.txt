@@ -1,0 +1,14 @@
+cone3124_bench10_records.txt 2207 {'P': Fraction(61409, 33554432), 'O': Fraction(3615, 33554432)} 0.18301308155059814
+cone3124_bench30_records.txt 2207 {'P': Fraction(61409, 33554432), 'O': Fraction(3615, 33554432)} 0.18301308155059814
+cone3125_grouped10_records.txt 2207 {'P': Fraction(61409, 33554432), 'O': Fraction(3615, 33554432)} 0.18301308155059814
+cone3125_grouped30_records.txt 1760 {'P': Fraction(63371, 33554432), 'O': Fraction(1653, 33554432)} 0.18886029720306396
+cone3125_grouped50_records.txt 1753 {'P': Fraction(63379, 33554432), 'O': Fraction(1645, 33554432)} 0.18888413906097412
+cone3125_narrow10_records.txt 198 {'P': Fraction(765, 67108864)} 0.0011399388313293457
+cone3125_narrow11_records.txt 198 {'P': Fraction(765, 67108864)} 0.0011399388313293457
+cone3125_narrow12_records.txt 198 {'P': Fraction(765, 67108864)} 0.0011399388313293457
+cone3125_narrow17_records.txt 198 {'P': Fraction(765, 67108864)} 0.0011399388313293457
+cone3125_narrow18_records.txt 198 {'P': Fraction(765, 67108864)} 0.0011399388313293457
+cone3130_shallow10_records.txt 9657 {'P': Fraction(35559, 4194304), 'O': Fraction(52505, 4194304)} 0.8477926254272461
+cone3130_shallow50_records.txt 9392 {'P': Fraction(93199, 8388608), 'O': Fraction(82929, 8388608)} 1.1110186576843262
+cone3130_shallow70_records.txt 9394 {'P': Fraction(93151, 8388608), 'O': Fraction(82977, 8388608)} 1.1104464530944824
+cone3130_shallow90_records.txt 9394 {'P': Fraction(93151, 8388608), 'O': Fraction(82977, 8388608)} 1.1104464530944824

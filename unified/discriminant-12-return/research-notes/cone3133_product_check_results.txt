@@ -1,0 +1,1 @@
+exact full-polynomial residual tests 1280 max certified fraction of output radius by mode [0.9999999999992001, 0.9999999999996589, 0.9999999999996597, 0.9999999999996597]
