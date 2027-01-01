@@ -1,0 +1,8 @@
+mode 70 roots 94 tests 143060 pass 60303 open 22548 local 0 min 0.00037700000100000005 volume P 0.0012781616751453839 O 1.2636512110475451e-05 L 0 alpha 0.5 seconds 60.181563563999987
+order 0 calls 0 hits 0
+order 1 calls 0 hits 0
+order 2 calls 143060 hits 60303
+order 3 calls 0 hits 0
+order 4 calls 0 hits 0
+order 5 calls 0 hits 0
+order 6 calls 0 hits 0

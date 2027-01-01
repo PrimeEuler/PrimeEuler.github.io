@@ -1,0 +1,54 @@
+mode 10 roots 373 tests 6181 pass 2050 open 2283 local 171 min 0.00037700000100000005 volume P 2.8460681278374977e-07 O 3.1267700251191854e-07 L 1.3272710930323228e-08 alpha 0.5 seconds 1.945438648999982
+gram calls 0 hits 0
+order 0 calls 0 hits 0
+order 1 calls 0 hits 0
+order 2 calls 6181 hits 2050
+order 3 calls 0 hits 0
+order 4 calls 0 hits 0
+order 5 calls 0 hits 0
+order 6 calls 0 hits 0
+mode 11 roots 373 tests 5499 pass 1911 open 1884 local 166 min 0.00037700000100000005 volume P 2.9468118611930549e-07 O 3.0264401118529349e-07 L 1.323132892139256e-08 alpha 0.5 seconds 2.1785473540000453
+gram calls 0 hits 0
+order 0 calls 0 hits 0
+order 1 calls 0 hits 0
+order 2 calls 0 hits 0
+order 3 calls 5499 hits 1911
+order 4 calls 0 hits 0
+order 5 calls 0 hits 0
+order 6 calls 0 hits 0
+mode 30 roots 373 tests 6169 pass 2046 open 2279 local 171 min 0.00037700000100000005 volume P 2.8460695489229693e-07 O 3.1267686040337139e-07 L 1.3272710930323228e-08 alpha 0.5 seconds 1.7323679390000279
+gram calls 4131 hits 8
+order 0 calls 0 hits 0
+order 1 calls 0 hits 0
+order 2 calls 6169 hits 2046
+order 3 calls 0 hits 0
+order 4 calls 0 hits 0
+order 5 calls 0 hits 0
+order 6 calls 0 hits 0
+mode 31 roots 373 tests 5499 pass 1911 open 1884 local 166 min 0.00037700000100000005 volume P 2.9468118611930549e-07 O 3.0264401118529349e-07 L 1.323132892139256e-08 alpha 0.5 seconds 2.3507229230000348
+gram calls 3588 hits 0
+order 0 calls 0 hits 0
+order 1 calls 0 hits 0
+order 2 calls 0 hits 0
+order 3 calls 5499 hits 1911
+order 4 calls 0 hits 0
+order 5 calls 0 hits 0
+order 6 calls 0 hits 0
+mode 37 roots 373 tests 5499 pass 1911 open 1884 local 166 min 0.00037700000100000005 volume P 2.9468118611930549e-07 O 3.0264401118529349e-07 L 1.323132892139256e-08 alpha 0.5 seconds 3.0619860709999784
+gram calls 7880 hits 0
+order 0 calls 0 hits 0
+order 1 calls 0 hits 0
+order 2 calls 5499 hits 1207
+order 3 calls 4292 hits 704
+order 4 calls 0 hits 0
+order 5 calls 0 hits 0
+order 6 calls 0 hits 0
+mode 38 roots 373 tests 5495 pass 1911 open 1881 local 165 min 0.00037700000100000005 volume P 2.9471665641267464e-07 O 3.0261217887073144e-07 L 1.3227690942585468e-08 alpha 0.5 seconds 8.220583554999962
+gram calls 15054 hits 0
+order 0 calls 0 hits 0
+order 1 calls 0 hits 0
+order 2 calls 5495 hits 1200
+order 3 calls 4295 hits 704
+order 4 calls 3591 hits 7
+order 5 calls 0 hits 0
+order 6 calls 3584 hits 0

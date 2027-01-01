@@ -1,0 +1,4 @@
+I count 29 sample gains min/max 0.001013464232560162 0.0029680666007391946 below target 0
+X count 88 sample gains min/max 0.0005617672810620268 0.004389882886007144 below target 0
+E count 256 sample gains min/max 0.0005146133614258107 0.007010342276010054 below target 0
+outside numerically subthreshold centers tested 0

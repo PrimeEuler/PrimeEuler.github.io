@@ -1,0 +1,8 @@
+mode 10 roots 25302 tests 115051 pass 66356 open 7641 local 0 min 0.00037700000100000005 volume P 0.026311513967812061 O 0.00020873825997114182 L 0 alpha 0.5 seconds 29.463182058000001
+order 0 calls 0 hits 0
+order 1 calls 0 hits 0
+order 2 calls 115051 hits 66356
+order 3 calls 0 hits 0
+order 4 calls 0 hits 0
+order 5 calls 0 hits 0
+order 6 calls 0 hits 0
